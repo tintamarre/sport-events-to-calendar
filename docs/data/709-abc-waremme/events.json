@@ -6,63 +6,13 @@
   },
   "events": [
     {
-      "code": "762037",
-      "date": "2026-11-28",
-      "time": "11:30",
-      "team1": "ROYAL MOSA AC 1941",
+      "code": "760062",
+      "date": "2026-12-15",
+      "time": "21:00",
+      "team1": "THEUX BC A",
       "team2": "ABC WAREMME A",
-      "category": "CPE PROV CADETS",
-      "location": "ROYAL MOSA AC 1941",
-      "other": ""
-    },
-    {
-      "code": "772011",
-      "date": "2026-11-28",
-      "time": "14:00",
-      "team1": "ABC WAREMME A",
-      "team2": "RBC WELKENRAEDT",
-      "category": "CPE PROV CADETTES",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
-      "code": "760528",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "team1": "ABC WAREMME A",
-      "team2": "RBC BLEGNY A",
-      "category": "CPE PROV DAMES",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
-      "code": "760053",
-      "date": "2026-11-28",
-      "time": "18:00",
-      "team1": "ABC WAREMME A",
-      "team2": "ESL UNITED D (+ 5)",
       "category": "CPE PROV MESSIEURS",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
-      "code": "774011",
-      "date": "2026-11-28",
-      "time": "14:00",
-      "team1": "ABC WAREMME",
-      "team2": "BC VERLAINE",
-      "category": "CPE PROV PUPILLES DD",
-      "location": "ABC WAREMME",
-      "other": ""
-    },
-    {
-      "code": "764043",
-      "date": "2026-11-28",
-      "time": "16:00",
-      "team1": "ABC WAREMME B",
-      "team2": "BC COINTE A",
-      "category": "CPE PROV PUPILLES MM",
-      "location": "ABC WAREMME B",
+      "location": "THEUX BC A",
       "other": ""
     },
     {
@@ -686,6 +636,16 @@
       "other": ""
     },
     {
+      "code": "403125",
+      "date": "2026-12-09",
+      "time": "21:00",
+      "team1": "ABC WAREMME B",
+      "team2": "RB TILFF B",
+      "category": "MM - DIVISION 2 B",
+      "location": "ABC WAREMME B",
+      "other": ""
+    },
+    {
       "code": "403153",
       "date": "2026-12-12",
       "time": "17:30",
@@ -1096,16 +1056,6 @@
       "other": ""
     },
     {
-      "code": "522021",
-      "date": "2026-11-29",
-      "time": "11:00",
-      "team1": "LA VILLERSOISE A",
-      "team2": "ABC WAREMME A",
-      "category": "U 10 - MM C",
-      "location": "LA VILLERSOISE A",
-      "other": ""
-    },
-    {
       "code": "522142",
       "date": "2026-12-05",
       "time": "10:30",
@@ -1128,7 +1078,7 @@
     {
       "code": "522195",
       "date": "2027-01-09",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC COINTE A",
       "team2": "ABC WAREMME A",
       "category": "U 10 - MM C",
@@ -1138,7 +1088,7 @@
     {
       "code": "522204",
       "date": "2027-01-16",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "ROYAL BC WANZE A",
       "category": "U 10 - MM C",
@@ -1148,7 +1098,7 @@
     {
       "code": "522214",
       "date": "2027-01-23",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "RB TILFF B",
       "category": "U 10 - MM C",
@@ -1158,7 +1108,7 @@
     {
       "code": "522224",
       "date": "2027-01-30",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "LA VILLERSOISE A",
       "category": "U 10 - MM C",
@@ -1168,7 +1118,7 @@
     {
       "code": "522234",
       "date": "2027-02-06",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "CONDROZ MODAVE BB",
       "category": "U 10 - MM C",
@@ -1178,7 +1128,7 @@
     {
       "code": "522242",
       "date": "2027-02-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME B",
       "team2": "ABC WAREMME A",
       "category": "U 10 - MM C",
@@ -1198,7 +1148,7 @@
     {
       "code": "522304",
       "date": "2027-03-27",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "ROYAL ANS BC A",
       "category": "U 10 - MM C",
@@ -1218,7 +1168,7 @@
     {
       "code": "522334",
       "date": "2027-04-17",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "BC CRISNEE",
       "category": "U 10 - MM C",
@@ -1288,7 +1238,7 @@
     {
       "code": "527241",
       "date": "2027-02-14",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "GIANTS BRAIVES A",
       "team2": "ABC WAREMME C",
       "category": "U 10 - MM H",
@@ -1343,16 +1293,6 @@
       "team2": "RBC HANEFFE A",
       "category": "U 10 - MM H",
       "location": "ABC WAREMME C",
-      "other": ""
-    },
-    {
-      "code": "528142",
-      "date": "2026-11-29",
-      "time": "09:00",
-      "team1": "BC BELLEFLAMME C",
-      "team2": "ABC WAREMME B",
-      "category": "U 10 - MM I",
-      "location": "BC BELLEFLAMME C",
       "other": ""
     },
     {
@@ -1438,7 +1378,7 @@
     {
       "code": "528296",
       "date": "2027-03-20",
-      "time": "09:30",
+      "time": "9:30",
       "team1": "CRISTAL SGH C",
       "team2": "ABC WAREMME B",
       "category": "U 10 - MM I",
@@ -1458,7 +1398,7 @@
     {
       "code": "528334",
       "date": "2027-04-17",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME B",
       "team2": "BC BELLEFLAMME C",
       "category": "U 10 - MM I",
@@ -1478,7 +1418,7 @@
     {
       "code": "503154",
       "date": "2026-12-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "GIANTS BRAIVES B",
       "team2": "ABC WAREMME B",
       "category": "U 12 - MM D",
@@ -1548,7 +1488,7 @@
     {
       "code": "503283",
       "date": "2027-03-14",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC ALLEUR B",
       "team2": "ABC WAREMME B",
       "category": "U 12 - MM D",
@@ -1568,7 +1508,7 @@
     {
       "code": "503302",
       "date": "2027-03-28",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "HARIMALIA BC A",
       "team2": "ABC WAREMME B",
       "category": "U 12 - MM D",
@@ -1838,7 +1778,7 @@
     {
       "code": "481164",
       "date": "2026-12-19",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "HENRI-CHAPELLE A",
       "category": "U 14 - ELITES MM B",
@@ -1858,7 +1798,7 @@
     {
       "code": "481214",
       "date": "2027-01-23",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "RBC ESNEUX A",
       "category": "U 14 - ELITES MM B",
@@ -1868,7 +1808,7 @@
     {
       "code": "481224",
       "date": "2027-01-30",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "ATLAS A JUPILLE",
       "category": "U 14 - ELITES MM B",
@@ -1878,7 +1818,7 @@
     {
       "code": "481234",
       "date": "2027-02-06",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "COLLEGE S LOUIS",
       "category": "U 14 - ELITES MM B",
@@ -1918,7 +1858,7 @@
     {
       "code": "481304",
       "date": "2027-03-27",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "BC SPRIMONT A",
       "category": "U 14 - ELITES MM B",
@@ -1928,7 +1868,7 @@
     {
       "code": "481326",
       "date": "2027-04-11",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ALL. FLEMALLE A",
       "team2": "ABC WAREMME A",
       "category": "U 14 - ELITES MM B",
@@ -2176,16 +2116,6 @@
       "other": ""
     },
     {
-      "code": "451031",
-      "date": "2026-11-28",
-      "time": "16:00",
-      "team1": "ABC WAREMME A",
-      "team2": "ALL. FLEMALLE A",
-      "category": "U 16 - ELITES MM B",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
       "code": "451141",
       "date": "2026-12-05",
       "time": "13:00",
@@ -2286,16 +2216,6 @@
       "other": ""
     },
     {
-      "code": "430026",
-      "date": "2026-11-28",
-      "time": "17:00",
-      "team1": "ALL. FLEMALLE",
-      "team2": "ABC WAREMME A",
-      "category": "U 18 - ELITES MM A",
-      "location": "ALL. FLEMALLE",
-      "other": ""
-    },
-    {
       "code": "430143",
       "date": "2026-12-05",
       "time": "13:00",
@@ -2368,7 +2288,7 @@
     {
       "code": "430235",
       "date": "2027-02-06",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "RBC ALLEUR",
       "category": "U 18 - ELITES MM A",
@@ -2563,16 +2483,6 @@
       "team2": "HARIMALIA BC",
       "category": "U 18 - ELITES MM B",
       "location": "ABC WAREMME B",
-      "other": ""
-    },
-    {
-      "code": "580134",
-      "date": "2026-11-29",
-      "time": "10:15",
-      "team1": "RBC AUBEL",
-      "team2": "ABC WAREMME B",
-      "category": "U 19 - DD",
-      "location": "RBC AUBEL",
       "other": ""
     },
     {
@@ -2838,7 +2748,7 @@
     {
       "code": "580281",
       "date": "2027-04-03",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC AWANS B",
       "team2": "ABC WAREMME B",
       "category": "U 19 - DD",
@@ -2858,7 +2768,7 @@
     {
       "code": "580317",
       "date": "2027-04-04",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "LA VILLERSOISE",
       "team2": "ABC WAREMME B",
       "category": "U 19 - DD",
@@ -2918,7 +2828,7 @@
     {
       "code": "552144",
       "date": "2026-12-05",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "BC COINTE A",
       "category": "U 7 - MM C",
@@ -2928,7 +2838,7 @@
     {
       "code": "552154",
       "date": "2026-12-12",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "CRISTAL SGH A",
       "category": "U 7 - MM C",
@@ -2938,7 +2848,7 @@
     {
       "code": "552161",
       "date": "2026-12-20",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC AWANS",
       "team2": "ABC WAREMME A",
       "category": "U 7 - MM C",
@@ -2948,7 +2858,7 @@
     {
       "code": "552194",
       "date": "2027-01-09",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "RB TILFF",
       "category": "U 7 - MM C",
@@ -2958,7 +2868,7 @@
     {
       "code": "552204",
       "date": "2027-01-16",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "ABC WAREMME A",
       "category": "U 7 - MM C",
@@ -2968,7 +2878,7 @@
     {
       "code": "552215",
       "date": "2027-01-23",
-      "time": "09:30",
+      "time": "9:30",
       "team1": "CRISTAL SGH A",
       "team2": "ABC WAREMME A",
       "category": "U 7 - MM C",
@@ -2988,7 +2898,7 @@
     {
       "code": "552233",
       "date": "2027-02-06",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ROYAL BC NINANE A",
       "team2": "ABC WAREMME A",
       "category": "U 7 - MM C",
@@ -2998,7 +2908,7 @@
     {
       "code": "552244",
       "date": "2027-02-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "ROYAL BC WANZE",
       "category": "U 7 - MM C",
@@ -3008,7 +2918,7 @@
     {
       "code": "552284",
       "date": "2027-03-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "RBC AWANS",
       "category": "U 7 - MM C",
@@ -3018,7 +2928,7 @@
     {
       "code": "552294",
       "date": "2027-03-20",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME A",
       "team2": "BC SPRIMONT A",
       "category": "U 7 - MM C",
@@ -3038,7 +2948,7 @@
     {
       "code": "553144",
       "date": "2026-12-05",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME B",
       "team2": "ROYAL BC NINANE B",
       "category": "U 7 - MM D",
@@ -3058,7 +2968,7 @@
     {
       "code": "553161",
       "date": "2026-12-19",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RSW LIEGE BASKET",
       "team2": "ABC WAREMME B",
       "category": "U 7 - MM D",
@@ -3068,7 +2978,7 @@
     {
       "code": "553194",
       "date": "2027-01-09",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME B",
       "team2": "ROYAL ANS BC",
       "category": "U 7 - MM D",
@@ -3078,7 +2988,7 @@
     {
       "code": "553204",
       "date": "2027-01-17",
-      "time": "09:30",
+      "time": "9:30",
       "team1": "BC VERLAINE",
       "team2": "ABC WAREMME B",
       "category": "U 7 - MM D",
@@ -3108,7 +3018,7 @@
     {
       "code": "553233",
       "date": "2027-02-06",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "LA VILLERSOISE",
       "team2": "ABC WAREMME B",
       "category": "U 7 - MM D",
@@ -3118,7 +3028,7 @@
     {
       "code": "553244",
       "date": "2027-02-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME B",
       "team2": "UN HUY BASKET",
       "category": "U 7 - MM D",
@@ -3128,7 +3038,7 @@
     {
       "code": "553284",
       "date": "2027-03-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME B",
       "team2": "RSW LIEGE BASKET",
       "category": "U 7 - MM D",
@@ -3138,7 +3048,7 @@
     {
       "code": "553294",
       "date": "2027-03-20",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME B",
       "team2": "BC SPRIMONT B",
       "category": "U 7 - MM D",
@@ -3188,7 +3098,7 @@
     {
       "code": "542161",
       "date": "2026-12-20",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC AWANS",
       "team2": "ABC WAREMME A",
       "category": "U 8 - MM C",
@@ -3208,7 +3118,7 @@
     {
       "code": "542204",
       "date": "2027-01-16",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "ABC WAREMME A",
       "category": "U 8 - MM C",
@@ -3218,7 +3128,7 @@
     {
       "code": "542215",
       "date": "2027-01-23",
-      "time": "09:30",
+      "time": "9:30",
       "team1": "CRISTAL SGH A",
       "team2": "ABC WAREMME A",
       "category": "U 8 - MM C",
@@ -3228,7 +3138,7 @@
     {
       "code": "542221",
       "date": "2027-01-30",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ROYAL HERVE-BATTICE B",
       "team2": "ABC WAREMME A",
       "category": "U 8 - MM C",
@@ -3298,7 +3208,7 @@
     {
       "code": "543154",
       "date": "2026-12-12",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME B",
       "team2": "BC SPRIMONT A",
       "category": "U 8 - MM D",
@@ -3338,7 +3248,7 @@
     {
       "code": "543215",
       "date": "2027-01-24",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC SPRIMONT A",
       "team2": "ABC WAREMME B",
       "category": "U 8 - MM D",

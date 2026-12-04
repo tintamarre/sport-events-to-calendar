@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "761010",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "team1": "R 4A AYWAILLE-HAMOIR",
-      "team2": "BC SPRIMONT",
-      "category": "CPE PROV JUNIORS",
-      "location": "R 4A AYWAILLE-HAMOIR",
-      "other": ""
-    },
-    {
       "code": "415145",
       "date": "2026-12-06",
       "time": "17:30",
@@ -176,16 +166,6 @@
       "other": ""
     },
     {
-      "code": "417156",
-      "date": "2026-11-28",
-      "time": "17:00",
-      "team1": "R 4A AYWAILLE-HAMOIR B",
-      "team2": "HENRI-CHAPELLE C",
-      "category": "DD - DIVISION 3 B",
-      "location": "R 4A AYWAILLE-HAMOIR B",
-      "other": ""
-    },
-    {
       "code": "417166",
       "date": "2026-12-19",
       "time": "17:00",
@@ -203,6 +183,16 @@
       "team2": "R 4A AYWAILLE-HAMOIR B",
       "category": "DD - DIVISION 3 B",
       "location": "DF BC MALMEDY",
+      "other": ""
+    },
+    {
+      "code": "417116",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "team1": "R 4A AYWAILLE-HAMOIR B",
+      "team2": "BCM HERSTAL",
+      "category": "DD - DIVISION 3 B",
+      "location": "R 4A AYWAILLE-HAMOIR B",
       "other": ""
     },
     {
@@ -303,16 +293,6 @@
       "team2": "R 4A AYWAILLE-HAMOIR B",
       "category": "DD - DIVISION 3 B",
       "location": "MAIL. COMBLAIN",
-      "other": ""
-    },
-    {
-      "code": "403164",
-      "date": "2026-11-28",
-      "time": "19:00",
-      "team1": "RBC HANEFFE A",
-      "team2": "R 4A AYWAILLE-HAMOIR A",
-      "category": "MM - DIVISION 2 B",
-      "location": "RBC HANEFFE A",
       "other": ""
     },
     {
@@ -646,16 +626,6 @@
       "other": ""
     },
     {
-      "code": "407105",
-      "date": "2026-11-29",
-      "time": "17:00",
-      "team1": "RB TILFF E",
-      "team2": "R 4A AYWAILLE-HAMOIR D",
-      "category": "MM - DIVISION 4 A",
-      "location": "RB TILFF E",
-      "other": ""
-    },
-    {
       "code": "407147",
       "date": "2026-12-06",
       "time": "10:00",
@@ -794,16 +764,6 @@
       "category": "MM - DIVISION 4 A",
       "location": "R 4A AYWAILLE-HAMOIR D",
       "other": "(Hall d'Hamoir)"
-    },
-    {
-      "code": "411105",
-      "date": "2026-11-29",
-      "time": "13:00",
-      "team1": "RB TILFF D",
-      "team2": "R 4A AYWAILLE-HAMOIR C",
-      "category": "MM - DIVISION 4 E",
-      "location": "RB TILFF D",
-      "other": ""
     },
     {
       "code": "411147",
@@ -1686,13 +1646,13 @@
       "other": ""
     },
     {
-      "code": "420151",
-      "date": "2026-12-13",
+      "code": "420337",
+      "date": "2026-12-12",
       "time": "15:00",
-      "team1": "ROYAL SPA BC",
-      "team2": "R 4A AYWAILLE-HAMOIR",
+      "team1": "R 4A AYWAILLE-HAMOIR",
+      "team2": "ROYAL SPA BC",
       "category": "U 21 - MM",
-      "location": "ROYAL SPA BC",
+      "location": "R 4A AYWAILLE-HAMOIR",
       "other": ""
     },
     {
@@ -1766,13 +1726,13 @@
       "other": ""
     },
     {
-      "code": "420337",
+      "code": "420151",
       "date": "2027-02-27",
-      "time": "13:00",
-      "team1": "R 4A AYWAILLE-HAMOIR",
-      "team2": "ROYAL SPA BC",
+      "time": "15:00",
+      "team1": "ROYAL SPA BC",
+      "team2": "R 4A AYWAILLE-HAMOIR",
       "category": "U 21 - MM",
-      "location": "R 4A AYWAILLE-HAMOIR",
+      "location": "ROYAL SPA BC",
       "other": ""
     },
     {
@@ -1833,16 +1793,6 @@
       "team2": "BC COINTE",
       "category": "U 21 - MM",
       "location": "R 4A AYWAILLE-HAMOIR",
-      "other": ""
-    },
-    {
-      "code": "550066",
-      "date": "2026-11-28",
-      "time": "11:30",
-      "team1": "R 4A AYWAILLE-HAMOIR A",
-      "team2": "HENRI-CHAPELLE A",
-      "category": "U 7 - MM A",
-      "location": "R 4A AYWAILLE-HAMOIR A",
       "other": ""
     },
     {

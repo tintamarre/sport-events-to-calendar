@@ -6,46 +6,6 @@
   },
   "events": [
     {
-      "code": "760055",
-      "date": "2026-11-28",
-      "time": "20:30",
-      "team1": "HENRI-CHAPELLE A",
-      "team2": "R.UN.BELLAIRE A (+ 5)",
-      "category": "CPE PROV MESSIEURS",
-      "location": "HENRI-CHAPELLE A",
-      "other": ""
-    },
-    {
-      "code": "773010",
-      "date": "2026-11-28",
-      "time": "12:30",
-      "team1": "HENRI-CHAPELLE",
-      "team2": "ATLAS A JUPILLE",
-      "category": "CPE PROV MINIMES DD",
-      "location": "HENRI-CHAPELLE",
-      "other": ""
-    },
-    {
-      "code": "763039",
-      "date": "2026-11-28",
-      "time": "14:30",
-      "team1": "HENRI-CHAPELLE",
-      "team2": "LA VILLERSOISE",
-      "category": "CPE PROV MINIMES MM",
-      "location": "HENRI-CHAPELLE",
-      "other": ""
-    },
-    {
-      "code": "764042",
-      "date": "2026-11-28",
-      "time": "16:30",
-      "team1": "HENRI-CHAPELLE A",
-      "team2": "ETOILE JUPILLE",
-      "category": "CPE PROV PUPILLES MM",
-      "location": "HENRI-CHAPELLE A",
-      "other": ""
-    },
-    {
       "code": "413146",
       "date": "2026-12-06",
       "time": "15:00",
@@ -206,16 +166,6 @@
       "other": ""
     },
     {
-      "code": "415166",
-      "date": "2026-11-29",
-      "time": "11:00",
-      "team1": "HENRI-CHAPELLE B",
-      "team2": "RBC WELKENRAEDT",
-      "category": "DD - DIVISION 2 B",
-      "location": "HENRI-CHAPELLE B",
-      "other": ""
-    },
-    {
       "code": "415147",
       "date": "2026-12-06",
       "time": "17:00",
@@ -373,16 +323,6 @@
       "team2": "AVENIR JUPILLE",
       "category": "DD - DIVISION 2 B",
       "location": "HENRI-CHAPELLE B",
-      "other": ""
-    },
-    {
-      "code": "417156",
-      "date": "2026-11-28",
-      "time": "17:00",
-      "team1": "R 4A AYWAILLE-HAMOIR B",
-      "team2": "HENRI-CHAPELLE C",
-      "category": "DD - DIVISION 3 B",
-      "location": "R 4A AYWAILLE-HAMOIR B",
       "other": ""
     },
     {
@@ -676,16 +616,6 @@
       "other": ""
     },
     {
-      "code": "404025",
-      "date": "2026-11-29",
-      "time": "15:00",
-      "team1": "ROYAL BC WANZE C",
-      "team2": "HENRI-CHAPELLE B",
-      "category": "MM - DIVISION 3 A",
-      "location": "ROYAL BC WANZE C",
-      "other": ""
-    },
-    {
       "code": "404147",
       "date": "2026-12-05",
       "time": "18:30",
@@ -846,16 +776,6 @@
       "other": ""
     },
     {
-      "code": "407072",
-      "date": "2026-11-27",
-      "time": "20:30",
-      "team1": "DF BC MALMEDY",
-      "team2": "HENRI-CHAPELLE D",
-      "category": "MM - DIVISION 4 A",
-      "location": "DF BC MALMEDY",
-      "other": ""
-    },
-    {
       "code": "407145",
       "date": "2026-12-05",
       "time": "17:00",
@@ -993,16 +913,6 @@
       "team2": "HENRI-CHAPELLE D",
       "category": "MM - DIVISION 4 A",
       "location": "RABC ENSIVAL D",
-      "other": ""
-    },
-    {
-      "code": "410077",
-      "date": "2026-11-28",
-      "time": "18:30",
-      "team1": "HENRI-CHAPELLE C",
-      "team2": "RBC ALLEUR E",
-      "category": "MM - DIVISION 4 D",
-      "location": "HENRI-CHAPELLE C",
       "other": ""
     },
     {
@@ -1646,16 +1556,6 @@
       "other": ""
     },
     {
-      "code": "506142",
-      "date": "2026-12-05",
-      "time": "14:30",
-      "team1": "HENRI-CHAPELLE C",
-      "team2": "RABC ENSIVAL B",
-      "category": "U 12 - MM G",
-      "location": "HENRI-CHAPELLE C",
-      "other": ""
-    },
-    {
       "code": "506152",
       "date": "2026-12-12",
       "time": "14:30",
@@ -1751,6 +1651,16 @@
       "time": "14:30",
       "team1": "HENRI-CHAPELLE C",
       "team2": "RBC DISON-ANDRIMONT B",
+      "category": "U 12 - MM G",
+      "location": "HENRI-CHAPELLE C",
+      "other": ""
+    },
+    {
+      "code": "506142",
+      "date": "2027-04-10",
+      "time": "14:30",
+      "team1": "HENRI-CHAPELLE C",
+      "team2": "RABC ENSIVAL B",
       "category": "U 12 - MM G",
       "location": "HENRI-CHAPELLE C",
       "other": ""
@@ -2393,16 +2303,6 @@
       "team2": "HENRI-CHAPELLE",
       "category": "U 21 - MM",
       "location": "RBC AWANS",
-      "other": ""
-    },
-    {
-      "code": "550066",
-      "date": "2026-11-28",
-      "time": "11:30",
-      "team1": "R 4A AYWAILLE-HAMOIR A",
-      "team2": "HENRI-CHAPELLE A",
-      "category": "U 7 - MM A",
-      "location": "R 4A AYWAILLE-HAMOIR A",
       "other": ""
     },
     {

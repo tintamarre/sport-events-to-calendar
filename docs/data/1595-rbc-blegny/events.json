@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "760528",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "team1": "ABC WAREMME A",
-      "team2": "RBC BLEGNY A",
-      "category": "CPE PROV DAMES",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
       "code": "413147",
       "date": "2026-12-04",
       "time": "19:00",
@@ -176,16 +166,6 @@
       "other": ""
     },
     {
-      "code": "414075",
-      "date": "2026-12-01",
-      "time": "20:00",
-      "team1": "CRISTAL SGH A",
-      "team2": "RBC BLEGNY B",
-      "category": "DD - DIVISION 2 A",
-      "location": "CRISTAL SGH A",
-      "other": "(18 Bonniers)"
-    },
-    {
       "code": "414141",
       "date": "2026-12-06",
       "time": "17:00",
@@ -333,16 +313,6 @@
       "team2": "RBC BLEGNY B",
       "category": "DD - DIVISION 2 A",
       "location": "ROYAL HERVE-BATTICE D",
-      "other": ""
-    },
-    {
-      "code": "418144",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "team1": "RBC BLEGNY C",
-      "team2": "ROYAL SPA BC B",
-      "category": "DD - DIVISION 3 C",
-      "location": "RBC BLEGNY C",
       "other": ""
     },
     {
@@ -613,16 +583,6 @@
       "team2": "RBC BLEGNY B",
       "category": "MM - DIVISION 3 B",
       "location": "HARIMALIA BC C",
-      "other": ""
-    },
-    {
-      "code": "406027",
-      "date": "2026-11-29",
-      "time": "13:00",
-      "team1": "FLERON BBC B",
-      "team2": "RBC BLEGNY A",
-      "category": "MM - DIVISION 3 C",
-      "location": "FLERON BBC B",
       "other": ""
     },
     {
@@ -938,7 +898,7 @@
     {
       "code": "524205",
       "date": "2027-01-16",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY A",
       "team2": "RBC DISON-ANDRIMONT B",
       "category": "U 10 - MM E",
@@ -948,7 +908,7 @@
     {
       "code": "524225",
       "date": "2027-01-30",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY A",
       "team2": "BC SPRIMONT C",
       "category": "U 10 - MM E",
@@ -958,7 +918,7 @@
     {
       "code": "524235",
       "date": "2027-02-06",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY A",
       "team2": "ROYAL HERVE-BATTICE C",
       "category": "U 10 - MM E",
@@ -978,7 +938,7 @@
     {
       "code": "524285",
       "date": "2027-03-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY A",
       "team2": "BC VERVIERS",
       "category": "U 10 - MM E",
@@ -988,7 +948,7 @@
     {
       "code": "524292",
       "date": "2027-03-20",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "PEPINSTER EAST BELG C",
       "team2": "RBC BLEGNY A",
       "category": "U 10 - MM E",
@@ -998,7 +958,7 @@
     {
       "code": "524305",
       "date": "2027-03-27",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY A",
       "team2": "ROYAL BC NINANE B",
       "category": "U 10 - MM E",
@@ -1038,7 +998,7 @@
     {
       "code": "525205",
       "date": "2027-01-16",
-      "time": "09:30",
+      "time": "9:30",
       "team1": "CRISTAL SGH D",
       "team2": "RBC BLEGNY B",
       "category": "U 10 - MM F",
@@ -1048,7 +1008,7 @@
     {
       "code": "525226",
       "date": "2027-01-31",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RABC ENSIVAL B",
       "team2": "RBC BLEGNY B",
       "category": "U 10 - MM F",
@@ -1188,7 +1148,7 @@
     {
       "code": "506241",
       "date": "2027-02-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC STAVELOT B",
       "team2": "RBC BLEGNY",
       "category": "U 12 - MM G",
@@ -1428,7 +1388,7 @@
     {
       "code": "491285",
       "date": "2027-03-14",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC ESNEUX B",
       "team2": "RBC BLEGNY",
       "category": "U 14 - PROV MM B",
@@ -1498,7 +1458,7 @@
     {
       "code": "591205",
       "date": "2027-01-16",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ORP JAUCHE",
       "team2": "RBC BLEGNY",
       "category": "U 16 - DD B",
@@ -1518,7 +1478,7 @@
     {
       "code": "591236",
       "date": "2027-02-07",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ALL. FLEMALLE B",
       "team2": "RBC BLEGNY",
       "category": "U 16 - DD B",
@@ -1688,7 +1648,7 @@
     {
       "code": "551145",
       "date": "2026-12-05",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY",
       "team2": "ROYAL HERVE-BATTICE A",
       "category": "U 7 - MM B",
@@ -1708,7 +1668,7 @@
     {
       "code": "551165",
       "date": "2026-12-19",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY",
       "team2": "RBC ALLEUR",
       "category": "U 7 - MM B",
@@ -1718,7 +1678,7 @@
     {
       "code": "551195",
       "date": "2027-01-09",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY",
       "team2": "BC BELLEFLAMME B",
       "category": "U 7 - MM B",
@@ -1728,7 +1688,7 @@
     {
       "code": "551215",
       "date": "2027-01-23",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY",
       "team2": "CRISTAL SGH B",
       "category": "U 7 - MM B",
@@ -1738,7 +1698,7 @@
     {
       "code": "551226",
       "date": "2027-01-31",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "HENRI-CHAPELLE B",
       "team2": "RBC BLEGNY",
       "category": "U 7 - MM B",
@@ -1758,7 +1718,7 @@
     {
       "code": "551245",
       "date": "2027-02-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY",
       "team2": "ALL. FLEMALLE",
       "category": "U 7 - MM B",
@@ -1768,7 +1728,7 @@
     {
       "code": "551283",
       "date": "2027-03-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC ALLEUR",
       "team2": "RBC BLEGNY",
       "category": "U 7 - MM B",
@@ -1778,7 +1738,7 @@
     {
       "code": "551295",
       "date": "2027-03-20",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY",
       "team2": "PEPINSTER EAST BELG B",
       "category": "U 7 - MM B",
@@ -1798,7 +1758,7 @@
     {
       "code": "551325",
       "date": "2027-04-10",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY",
       "team2": "RBC VISE B",
       "category": "U 7 - MM B",
@@ -1808,7 +1768,7 @@
     {
       "code": "551333",
       "date": "2027-04-17",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ROYAL HERVE-BATTICE A",
       "team2": "RBC BLEGNY",
       "category": "U 7 - MM B",
@@ -1848,7 +1808,7 @@
     {
       "code": "540205",
       "date": "2027-01-16",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC DISON-ANDRIMONT",
       "team2": "RBC BLEGNY",
       "category": "U 8 - MM A",
@@ -1868,7 +1828,7 @@
     {
       "code": "540226",
       "date": "2027-01-30",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BBC EUPEN",
       "team2": "RBC BLEGNY",
       "category": "U 8 - MM A",
@@ -1878,7 +1838,7 @@
     {
       "code": "540236",
       "date": "2027-02-07",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "HENRI-CHAPELLE A",
       "team2": "RBC BLEGNY",
       "category": "U 8 - MM A",
@@ -1918,7 +1878,7 @@
     {
       "code": "540302",
       "date": "2027-03-27",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "THEUX BC A",
       "team2": "RBC BLEGNY",
       "category": "U 8 - MM A",

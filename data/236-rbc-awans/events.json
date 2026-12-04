@@ -6,66 +6,6 @@
   },
   "events": [
     {
-      "code": "762035",
-      "date": "2026-11-29",
-      "time": "10:00",
-      "team1": "ROYAL BC NINANE",
-      "team2": "RBC AWANS A",
-      "category": "CPE PROV CADETS",
-      "location": "ROYAL BC NINANE",
-      "other": ""
-    },
-    {
-      "code": "772009",
-      "date": "2026-11-29",
-      "time": "16:00",
-      "team1": "ROYAL BC NINANE A",
-      "team2": "RBC AWANS A",
-      "category": "CPE PROV CADETTES",
-      "location": "ROYAL BC NINANE A",
-      "other": ""
-    },
-    {
-      "code": "761009",
-      "date": "2026-11-28",
-      "time": "11:00",
-      "team1": "BBC EUPEN",
-      "team2": "RBC AWANS",
-      "category": "CPE PROV JUNIORS",
-      "location": "BBC EUPEN",
-      "other": ""
-    },
-    {
-      "code": "760050",
-      "date": "2026-11-27",
-      "time": "21:00",
-      "team1": "ETOILE JUPILLE A",
-      "team2": "RBC AWANS A (+ 5)",
-      "category": "CPE PROV MESSIEURS",
-      "location": "ETOILE JUPILLE A",
-      "other": ""
-    },
-    {
-      "code": "763038",
-      "date": "2026-11-28",
-      "time": "11:00",
-      "team1": "RBC AWANS A",
-      "team2": "GIANTS BRAIVES A",
-      "category": "CPE PROV MINIMES MM",
-      "location": "RBC AWANS A",
-      "other": ""
-    },
-    {
-      "code": "774013",
-      "date": "2026-11-28",
-      "time": "13:00",
-      "team1": "RBC AWANS",
-      "team2": "RBC ESNEUX",
-      "category": "CPE PROV PUPILLES DD",
-      "location": "RBC AWANS",
-      "other": ""
-    },
-    {
       "code": "416141",
       "date": "2026-12-05",
       "time": "19:00",
@@ -208,7 +148,7 @@
     {
       "code": "417165",
       "date": "2026-12-19",
-      "time": "18:30",
+      "time": "17:30",
       "team1": "BCM HERSTAL",
       "team2": "RBC AWANS B",
       "category": "DD - DIVISION 3 B",
@@ -333,6 +273,16 @@
       "team2": "RBC AWANS A",
       "category": "MM - DIVISION 2 B",
       "location": "R 4A AYWAILLE-HAMOIR A",
+      "other": ""
+    },
+    {
+      "code": "403061",
+      "date": "2026-12-15",
+      "time": "20:30",
+      "team1": "RBC AWANS A",
+      "team2": "RBC DISON-ANDRIMONT A",
+      "category": "MM - DIVISION 2 B",
+      "location": "RBC AWANS A",
       "other": ""
     },
     {
@@ -966,16 +916,6 @@
       "other": ""
     },
     {
-      "code": "504193",
-      "date": "2026-11-28",
-      "time": "17:00",
-      "team1": "THUNDER CONDROZ",
-      "team2": "RBC AWANS",
-      "category": "U 12 - MM E",
-      "location": "THUNDER CONDROZ",
-      "other": ""
-    },
-    {
       "code": "504151",
       "date": "2026-12-12",
       "time": "9:00",
@@ -1413,7 +1353,7 @@
       "team2": "RBC AWANS A",
       "category": "U 16 - ELITES MM B",
       "location": "GIANTS BRAIVES A",
-      "other": ""
+      "other": "(Ho Helecine)"
     },
     {
       "code": "451161",
@@ -1753,16 +1693,6 @@
       "team2": "UN HUY BASKET",
       "category": "U 18 - PROV MM B",
       "location": "RBC AWANS",
-      "other": ""
-    },
-    {
-      "code": "580136",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "team1": "RBC AWANS A",
-      "team2": "ATLAS A JUPILLE",
-      "category": "U 19 - DD",
-      "location": "RBC AWANS A",
       "other": ""
     },
     {

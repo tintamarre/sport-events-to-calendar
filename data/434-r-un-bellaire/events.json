@@ -6,26 +6,6 @@
   },
   "events": [
     {
-      "code": "AW237010",
-      "date": "2026-11-29",
-      "time": "13:00",
-      "team1": "R.UN.BELLAIRE",
-      "team2": "RE PONT-DE-LOUP A",
-      "category": "COUPE AWBB DAMES",
-      "location": "R.UN.BELLAIRE",
-      "other": ""
-    },
-    {
-      "code": "760055",
-      "date": "2026-11-28",
-      "time": "20:30",
-      "team1": "HENRI-CHAPELLE A",
-      "team2": "R.UN.BELLAIRE A (+ 5)",
-      "category": "CPE PROV MESSIEURS",
-      "location": "HENRI-CHAPELLE A",
-      "other": ""
-    },
-    {
       "code": "413143",
       "date": "2026-12-06",
       "time": "10:00",
@@ -186,16 +166,6 @@
       "other": ""
     },
     {
-      "code": "414055",
-      "date": "2026-11-29",
-      "time": "17:00",
-      "team1": "CRISTAL SGH A",
-      "team2": "R.UN.BELLAIRE B",
-      "category": "DD - DIVISION 2 A",
-      "location": "CRISTAL SGH A",
-      "other": "(Salle de la Renaissance)"
-    },
-    {
       "code": "414146",
       "date": "2026-12-05",
       "time": "19:00",
@@ -346,26 +316,6 @@
       "other": ""
     },
     {
-      "code": "403103",
-      "date": "2026-11-27",
-      "time": "20:15",
-      "team1": "R.UN.BELLAIRE A",
-      "team2": "ROYAL SPA BC B",
-      "category": "MM - DIVISION 2 B",
-      "location": "R.UN.BELLAIRE A",
-      "other": ""
-    },
-    {
-      "code": "403056",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "team1": "RBC DISON-ANDRIMONT A",
-      "team2": "R.UN.BELLAIRE A",
-      "category": "MM - DIVISION 2 B",
-      "location": "RBC DISON-ANDRIMONT A",
-      "other": ""
-    },
-    {
       "code": "403143",
       "date": "2026-12-05",
       "time": "17:30",
@@ -513,16 +463,6 @@
       "team2": "R.UN.BELLAIRE A",
       "category": "MM - DIVISION 2 B",
       "location": "ABC WAREMME B",
-      "other": ""
-    },
-    {
-      "code": "406071",
-      "date": "2026-11-28",
-      "time": "18:00",
-      "team1": "R.UN.BELLAIRE B",
-      "team2": "RBC STAVELOT B",
-      "category": "MM - DIVISION 3 C",
-      "location": "R.UN.BELLAIRE B",
       "other": ""
     },
     {
@@ -686,16 +626,6 @@
       "other": ""
     },
     {
-      "code": "410153",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "team1": "R.UN.BELLAIRE D",
-      "team2": "BCM HERSTAL B",
-      "category": "MM - DIVISION 4 D",
-      "location": "R.UN.BELLAIRE D",
-      "other": ""
-    },
-    {
       "code": "410143",
       "date": "2026-12-06",
       "time": "11:00",
@@ -713,7 +643,7 @@
       "team2": "R.UN.BELLAIRE D",
       "category": "MM - DIVISION 4 D",
       "location": "GIANTS BRAIVES B",
-      "other": ""
+      "other": "(IPES)"
     },
     {
       "code": "410193",
@@ -743,6 +673,16 @@
       "team2": "R.UN.BELLAIRE D",
       "category": "MM - DIVISION 4 D",
       "location": "BC BELLEFLAMME E",
+      "other": ""
+    },
+    {
+      "code": "410153",
+      "date": "2027-02-07",
+      "time": "11:00",
+      "team1": "R.UN.BELLAIRE D",
+      "team2": "BCM HERSTAL B",
+      "category": "MM - DIVISION 4 D",
+      "location": "R.UN.BELLAIRE D",
       "other": ""
     },
     {

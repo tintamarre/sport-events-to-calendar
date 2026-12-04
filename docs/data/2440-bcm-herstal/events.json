@@ -28,7 +28,7 @@
     {
       "code": "417165",
       "date": "2026-12-19",
-      "time": "18:30",
+      "time": "17:30",
       "team1": "BCM HERSTAL",
       "team2": "RBC AWANS B",
       "category": "DD - DIVISION 3 B",
@@ -43,6 +43,16 @@
       "team2": "BCM HERSTAL",
       "category": "DD - DIVISION 3 B",
       "location": "MAIL. COMBLAIN",
+      "other": ""
+    },
+    {
+      "code": "417116",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "team1": "R 4A AYWAILLE-HAMOIR B",
+      "team2": "BCM HERSTAL",
+      "category": "DD - DIVISION 3 B",
+      "location": "R 4A AYWAILLE-HAMOIR B",
       "other": ""
     },
     {
@@ -306,16 +316,6 @@
       "other": ""
     },
     {
-      "code": "410153",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "team1": "R.UN.BELLAIRE D",
-      "team2": "BCM HERSTAL B",
-      "category": "MM - DIVISION 4 D",
-      "location": "R.UN.BELLAIRE D",
-      "other": ""
-    },
-    {
       "code": "410142",
       "date": "2026-12-06",
       "time": "14:00",
@@ -333,7 +333,7 @@
       "team2": "RSW LIEGE BASKET C",
       "category": "MM - DIVISION 4 D",
       "location": "BCM HERSTAL B",
-      "other": ""
+      "other": "(Hall Michel Daerden)"
     },
     {
       "code": "410194",
@@ -353,6 +353,16 @@
       "team2": "BCM HERSTAL B",
       "category": "MM - DIVISION 4 D",
       "location": "RBC BLEGNY C",
+      "other": ""
+    },
+    {
+      "code": "410153",
+      "date": "2027-02-07",
+      "time": "11:00",
+      "team1": "R.UN.BELLAIRE D",
+      "team2": "BCM HERSTAL B",
+      "category": "MM - DIVISION 4 D",
+      "location": "R.UN.BELLAIRE D",
       "other": ""
     },
     {
@@ -586,16 +596,6 @@
       "other": ""
     },
     {
-      "code": "501035",
-      "date": "2026-11-28",
-      "time": "13:00",
-      "team1": "BCM HERSTAL",
-      "team2": "VAIL. JUPILLE",
-      "category": "U 12 - MM B",
-      "location": "BCM HERSTAL",
-      "other": "(Hall michel Daerden)"
-    },
-    {
       "code": "501142",
       "date": "2026-12-06",
       "time": "12:00",
@@ -618,12 +618,12 @@
     {
       "code": "501165",
       "date": "2026-12-19",
-      "time": "10:30",
+      "time": "9:30",
       "team1": "BCM HERSTAL",
       "team2": "ROYAL MOSA AC 1941 A",
       "category": "U 12 - MM B",
       "location": "BCM HERSTAL",
-      "other": ""
+      "other": "(Ho rue de l'abattoir)"
     },
     {
       "code": "501194",
@@ -858,12 +858,12 @@
     {
       "code": "590164",
       "date": "2026-12-19",
-      "time": "14:30",
+      "time": "13:30",
       "team1": "BCM HERSTAL",
       "team2": "ROYAL SPA BC",
       "category": "U 16 - DD A",
       "location": "BCM HERSTAL",
-      "other": ""
+      "other": "(Ho rue de labattoir)"
     },
     {
       "code": "590195",

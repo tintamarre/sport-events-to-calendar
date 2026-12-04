@@ -6,26 +6,6 @@
   },
   "events": [
     {
-      "code": "761011",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "team1": "ROYAL SPA BC",
-      "team2": "RBC ESNEUX",
-      "category": "CPE PROV JUNIORS",
-      "location": "ROYAL SPA BC",
-      "other": ""
-    },
-    {
-      "code": "418144",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "team1": "RBC BLEGNY C",
-      "team2": "ROYAL SPA BC B",
-      "category": "DD - DIVISION 3 C",
-      "location": "RBC BLEGNY C",
-      "other": ""
-    },
-    {
       "code": "418156",
       "date": "2026-12-12",
       "time": "19:00",
@@ -456,16 +436,6 @@
       "other": ""
     },
     {
-      "code": "403103",
-      "date": "2026-11-27",
-      "time": "20:15",
-      "team1": "R.UN.BELLAIRE A",
-      "team2": "ROYAL SPA BC B",
-      "category": "MM - DIVISION 2 B",
-      "location": "R.UN.BELLAIRE A",
-      "other": ""
-    },
-    {
       "code": "403141",
       "date": "2026-12-05",
       "time": "19:00",
@@ -626,16 +596,6 @@
       "other": ""
     },
     {
-      "code": "407141",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "team1": "ROYAL SPA BC D",
-      "team2": "ETOILE JUPILLE D",
-      "category": "MM - DIVISION 4 A",
-      "location": "ROYAL SPA BC D",
-      "other": ""
-    },
-    {
       "code": "407151",
       "date": "2026-12-13",
       "time": "17:00",
@@ -763,16 +723,6 @@
       "team2": "ROYAL BC NINANE E",
       "category": "MM - DIVISION 4 A",
       "location": "ROYAL SPA BC D",
-      "other": ""
-    },
-    {
-      "code": "412103",
-      "date": "2026-11-29",
-      "time": "17:00",
-      "team1": "ROYAL ANS BC B",
-      "team2": "ROYAL SPA BC E",
-      "category": "MM - DIVISION 4 F",
-      "location": "ROYAL ANS BC B",
       "other": ""
     },
     {
@@ -1046,16 +996,6 @@
       "other": ""
     },
     {
-      "code": "520012",
-      "date": "2026-11-29",
-      "time": "09:00",
-      "team1": "PEPINSTER EAST BELG A",
-      "team2": "ROYAL SPA BC A",
-      "category": "U 10 - MM A",
-      "location": "PEPINSTER EAST BELG A",
-      "other": "(Hall du Paire)"
-    },
-    {
       "code": "520141",
       "date": "2026-12-05",
       "time": "09:00",
@@ -1296,16 +1236,6 @@
       "other": ""
     },
     {
-      "code": "525125",
-      "date": "2026-11-28",
-      "time": "09:30",
-      "team1": "CRISTAL SGH D",
-      "team2": "ROYAL SPA BC C",
-      "category": "U 10 - MM F",
-      "location": "CRISTAL SGH D",
-      "other": ""
-    },
-    {
       "code": "525141",
       "date": "2026-12-05",
       "time": "11:00",
@@ -1413,16 +1343,6 @@
       "team2": "ROYAL SPA BC C",
       "category": "U 10 - MM F",
       "location": "RABC ENSIVAL B",
-      "other": ""
-    },
-    {
-      "code": "503024",
-      "date": "2026-11-28",
-      "time": "13:00",
-      "team1": "GIANTS BRAIVES B",
-      "team2": "ROYAL SPA BC",
-      "category": "U 12 - MM D",
-      "location": "GIANTS BRAIVES B",
       "other": ""
     },
     {
@@ -1568,12 +1488,12 @@
     {
       "code": "590164",
       "date": "2026-12-19",
-      "time": "14:30",
+      "time": "13:30",
       "team1": "BCM HERSTAL",
       "team2": "ROYAL SPA BC",
       "category": "U 16 - DD A",
       "location": "BCM HERSTAL",
-      "other": ""
+      "other": "(Ho rue de labattoir)"
     },
     {
       "code": "590201",
@@ -2016,13 +1936,13 @@
       "other": ""
     },
     {
-      "code": "420151",
-      "date": "2026-12-13",
+      "code": "420337",
+      "date": "2026-12-12",
       "time": "15:00",
-      "team1": "ROYAL SPA BC",
-      "team2": "R 4A AYWAILLE-HAMOIR",
+      "team1": "R 4A AYWAILLE-HAMOIR",
+      "team2": "ROYAL SPA BC",
       "category": "U 21 - MM",
-      "location": "ROYAL SPA BC",
+      "location": "R 4A AYWAILLE-HAMOIR",
       "other": ""
     },
     {
@@ -2096,13 +2016,13 @@
       "other": ""
     },
     {
-      "code": "420337",
+      "code": "420151",
       "date": "2027-02-27",
-      "time": "13:00",
-      "team1": "R 4A AYWAILLE-HAMOIR",
-      "team2": "ROYAL SPA BC",
+      "time": "15:00",
+      "team1": "ROYAL SPA BC",
+      "team2": "R 4A AYWAILLE-HAMOIR",
       "category": "U 21 - MM",
-      "location": "R 4A AYWAILLE-HAMOIR",
+      "location": "ROYAL SPA BC",
       "other": ""
     },
     {
