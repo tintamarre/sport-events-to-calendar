@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "413147",
-      "date": "2026-12-04",
-      "time": "19:00",
-      "team1": "RBC BLEGNY A",
-      "team2": "ROYAL HERVE-BATTICE C",
-      "category": "DD - DIVISION 1",
-      "location": "RBC BLEGNY A",
-      "other": ""
-    },
-    {
       "code": "413152",
       "date": "2026-12-12",
       "time": "19:00",
@@ -163,16 +153,6 @@
       "team2": "RABC ENSIVAL",
       "category": "DD - DIVISION 1",
       "location": "ROYAL HERVE-BATTICE C",
-      "other": ""
-    },
-    {
-      "code": "414147",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "team1": "RBC VISE A",
-      "team2": "ROYAL HERVE-BATTICE D",
-      "category": "DD - DIVISION 2 A",
-      "location": "RBC VISE A",
       "other": ""
     },
     {
@@ -406,16 +386,6 @@
       "other": ""
     },
     {
-      "code": "AW104055",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "team1": "LIEGE PANTHERS C",
-      "team2": "ROYAL HERVE-BATTICE A",
-      "category": "DD - REGIONALE 1",
-      "location": "LIEGE PANTHERS C",
-      "other": ""
-    },
-    {
       "code": "AW104036",
       "date": "2026-12-12",
       "time": "19:00",
@@ -546,16 +516,6 @@
       "other": ""
     },
     {
-      "code": "AW106060",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "team1": "ROYAL HERVE-BATTICE B",
-      "team2": "CASTORS BRAINE",
-      "category": "DD - REGIONALE 2 B",
-      "location": "ROYAL HERVE-BATTICE B",
-      "other": ""
-    },
-    {
       "code": "AW106042",
       "date": "2026-12-20",
       "time": "13:00",
@@ -683,16 +643,6 @@
       "team2": "ROYAL HERVE-BATTICE B",
       "category": "DD - REGIONALE 2 B",
       "location": "REBOND OTTIGNIES",
-      "other": ""
-    },
-    {
-      "code": "401147",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "team1": "HENRI-CHAPELLE A",
-      "team2": "ROYAL HERVE-BATTICE A",
-      "category": "MM - DIVISION 1",
-      "location": "HENRI-CHAPELLE A",
       "other": ""
     },
     {
@@ -843,16 +793,6 @@
       "team2": "ETOILE JUPILLE A",
       "category": "MM - DIVISION 1",
       "location": "ROYAL HERVE-BATTICE A",
-      "other": ""
-    },
-    {
-      "code": "404146",
-      "date": "2026-12-04",
-      "time": "21:00",
-      "team1": "ESL UNITED F",
-      "team2": "ROYAL HERVE-BATTICE B",
-      "category": "MM - DIVISION 3 A",
-      "location": "ESL UNITED F",
       "other": ""
     },
     {
@@ -1116,16 +1056,6 @@
       "other": ""
     },
     {
-      "code": "520141",
-      "date": "2026-12-05",
-      "time": "9:00",
-      "team1": "ROYAL SPA BC A",
-      "team2": "ROYAL HERVE-BATTICE A",
-      "category": "U 10 - MM A",
-      "location": "ROYAL SPA BC A",
-      "other": ""
-    },
-    {
       "code": "520156",
       "date": "2026-12-13",
       "time": "9:00",
@@ -1246,16 +1176,6 @@
       "other": ""
     },
     {
-      "code": "521141",
-      "date": "2026-12-05",
-      "time": "9:00",
-      "team1": "COLLEGE S LOUIS A",
-      "team2": "ROYAL HERVE-BATTICE B",
-      "category": "U 10 - MM B",
-      "location": "COLLEGE S LOUIS A",
-      "other": ""
-    },
-    {
       "code": "521156",
       "date": "2026-12-13",
       "time": "13:00",
@@ -1353,16 +1273,6 @@
       "team2": "COLLEGE S LOUIS A",
       "category": "U 10 - MM B",
       "location": "ROYAL HERVE-BATTICE B",
-      "other": ""
-    },
-    {
-      "code": "524141",
-      "date": "2026-12-05",
-      "time": "13:00",
-      "team1": "ROYAL SPA BC B",
-      "team2": "ROYAL HERVE-BATTICE C",
-      "category": "U 10 - MM E",
-      "location": "ROYAL SPA BC B",
       "other": ""
     },
     {
@@ -1573,26 +1483,6 @@
       "team2": "RBC BLEGNY B",
       "category": "U 10 - MM F",
       "location": "ROYAL HERVE-BATTICE D",
-      "other": ""
-    },
-    {
-      "code": "500147",
-      "date": "2026-12-05",
-      "time": "9:30",
-      "team1": "CONDROZ MODAVE BB",
-      "team2": "ROYAL HERVE-BATTICE A",
-      "category": "U 12 - MM A",
-      "location": "CONDROZ MODAVE BB",
-      "other": ""
-    },
-    {
-      "code": "500144",
-      "date": "2026-12-06",
-      "time": "10:30",
-      "team1": "BC BELLEFLAMME",
-      "team2": "ROYAL HERVE-BATTICE B",
-      "category": "U 12 - MM A",
-      "location": "BC BELLEFLAMME",
       "other": ""
     },
     {
@@ -1826,16 +1716,6 @@
       "other": ""
     },
     {
-      "code": "502146",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "team1": "ROYAL HERVE-BATTICE C",
-      "team2": "LA VILLERSOISE B",
-      "category": "U 12 - MM C",
-      "location": "ROYAL HERVE-BATTICE C",
-      "other": ""
-    },
-    {
       "code": "502156",
       "date": "2026-12-13",
       "time": "15:00",
@@ -1956,16 +1836,6 @@
       "other": ""
     },
     {
-      "code": "506146",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "team1": "ROYAL HERVE-BATTICE D",
-      "team2": "RBC STAVELOT B",
-      "category": "U 12 - MM G",
-      "location": "ROYAL HERVE-BATTICE D",
-      "other": ""
-    },
-    {
       "code": "506151",
       "date": "2026-12-12",
       "time": "13:00",
@@ -2066,16 +1936,6 @@
       "other": ""
     },
     {
-      "code": "601013",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "team1": "ROYAL HERVE-BATTICE",
-      "team2": "RBC ESNEUX",
-      "category": "U 14 - DD B",
-      "location": "ROYAL HERVE-BATTICE",
-      "other": ""
-    },
-    {
       "code": "601153",
       "date": "2026-12-12",
       "time": "17:00",
@@ -2162,16 +2022,6 @@
       "team1": "ROYAL HERVE-BATTICE",
       "team2": "RBC BLEGNY",
       "category": "U 14 - DD B",
-      "location": "ROYAL HERVE-BATTICE",
-      "other": ""
-    },
-    {
-      "code": "491141",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "team1": "ROYAL HERVE-BATTICE",
-      "team2": "RBC DISON-ANDRIMONT",
-      "category": "U 14 - PROV MM B",
       "location": "ROYAL HERVE-BATTICE",
       "other": ""
     },
@@ -2376,16 +2226,6 @@
       "other": ""
     },
     {
-      "code": "450143",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "team1": "ROYAL HERVE-BATTICE",
-      "team2": "RBC BLEGNY",
-      "category": "U 16 - ELITES MM A",
-      "location": "ROYAL HERVE-BATTICE",
-      "other": ""
-    },
-    {
       "code": "450153",
       "date": "2026-12-12",
       "time": "11:00",
@@ -2493,16 +2333,6 @@
       "team2": "ROYAL HERVE-BATTICE",
       "category": "U 16 - ELITES MM A",
       "location": "RBC BLEGNY",
-      "other": ""
-    },
-    {
-      "code": "580146",
-      "date": "2026-12-05",
-      "time": "13:00",
-      "team1": "PRAYON TROOZ",
-      "team2": "ROYAL HERVE-BATTICE",
-      "category": "U 19 - DD",
-      "location": "PRAYON TROOZ",
       "other": ""
     },
     {
@@ -2686,16 +2516,6 @@
       "other": ""
     },
     {
-      "code": "550146",
-      "date": "2026-12-05",
-      "time": "11:30",
-      "team1": "R 4A AYWAILLE-HAMOIR A",
-      "team2": "ROYAL HERVE-BATTICE B",
-      "category": "U 7 - MM A",
-      "location": "R 4A AYWAILLE-HAMOIR A",
-      "other": ""
-    },
-    {
       "code": "550156",
       "date": "2026-12-13",
       "time": "11:00",
@@ -2803,16 +2623,6 @@
       "team2": "R 4A AYWAILLE-HAMOIR A",
       "category": "U 7 - MM A",
       "location": "ROYAL HERVE-BATTICE B",
-      "other": ""
-    },
-    {
-      "code": "551145",
-      "date": "2026-12-05",
-      "time": "9:00",
-      "team1": "RBC BLEGNY",
-      "team2": "ROYAL HERVE-BATTICE A",
-      "category": "U 7 - MM B",
-      "location": "RBC BLEGNY",
       "other": ""
     },
     {
@@ -3023,16 +2833,6 @@
       "team2": "RBC AWANS",
       "category": "U 8 - MM C",
       "location": "ROYAL HERVE-BATTICE B",
-      "other": ""
-    },
-    {
-      "code": "543142",
-      "date": "2026-12-05",
-      "time": "9:00",
-      "team1": "ROYAL HERVE-BATTICE A",
-      "team2": "MAIL. COMBLAIN",
-      "category": "U 8 - MM D",
-      "location": "ROYAL HERVE-BATTICE A",
       "other": ""
     },
     {

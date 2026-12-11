@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "413145",
-      "date": "2026-12-05",
-      "time": "21:00",
-      "team1": "ABC WAREMME A",
-      "team2": "BC SPRIMONT A",
-      "category": "DD - DIVISION 1",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
       "code": "413157",
       "date": "2026-12-12",
       "time": "21:00",
@@ -176,16 +166,6 @@
       "other": ""
     },
     {
-      "code": "414145",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "team1": "ABC WAREMME B",
-      "team2": "BC SPRIMONT B",
-      "category": "DD - DIVISION 2 A",
-      "location": "ABC WAREMME B",
-      "other": ""
-    },
-    {
       "code": "414157",
       "date": "2026-12-12",
       "time": "17:00",
@@ -326,26 +306,6 @@
       "other": ""
     },
     {
-      "code": "416144",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "team1": "VAIL. JUPILLE",
-      "team2": "BC SPRIMONT C",
-      "category": "DD - DIVISION 3 A",
-      "location": "VAIL. JUPILLE",
-      "other": ""
-    },
-    {
-      "code": "416156",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "GIANTS BRAIVES",
-      "team2": "BC SPRIMONT C",
-      "category": "DD - DIVISION 3 A",
-      "location": "GIANTS BRAIVES",
-      "other": "(IPES)"
-    },
-    {
       "code": "416161",
       "date": "2026-12-20",
       "time": "18:00",
@@ -453,16 +413,6 @@
       "team2": "BC SPRIMONT C",
       "category": "DD - DIVISION 3 A",
       "location": "BC VERLAINE B",
-      "other": ""
-    },
-    {
-      "code": "403276",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "team1": "RBC DISON-ANDRIMONT A",
-      "team2": "BC SPRIMONT C",
-      "category": "MM - DIVISION 2 B",
-      "location": "RBC DISON-ANDRIMONT A",
       "other": ""
     },
     {
@@ -626,16 +576,6 @@
       "other": ""
     },
     {
-      "code": "405147",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "team1": "BC SPRIMONT D",
-      "team2": "R HT-PRE OUGREE A",
-      "category": "MM - DIVISION 3 B",
-      "location": "BC SPRIMONT D",
-      "other": ""
-    },
-    {
       "code": "405151",
       "date": "2026-12-13",
       "time": "15:00",
@@ -786,16 +726,6 @@
       "other": ""
     },
     {
-      "code": "409147",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "BC SPRIMONT E",
-      "team2": "GIANTS BRAIVES A",
-      "category": "MM - DIVISION 4 C",
-      "location": "BC SPRIMONT E",
-      "other": ""
-    },
-    {
       "code": "409151",
       "date": "2026-12-13",
       "time": "13:00",
@@ -913,16 +843,6 @@
       "team2": "RBC AWANS C",
       "category": "MM - DIVISION 4 C",
       "location": "BC SPRIMONT E",
-      "other": ""
-    },
-    {
-      "code": "AW101068",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "team1": "BC SAINT-HUBERT",
-      "team2": "BC SPRIMONT B",
-      "category": "MM - REGIONALE 2 A",
-      "location": "BC SAINT-HUBERT",
       "other": ""
     },
     {
@@ -1063,16 +983,6 @@
       "team2": "BC SPRIMONT B",
       "category": "MM - REGIONALE 2 A",
       "location": "UNITED B WOLUWE",
-      "other": ""
-    },
-    {
-      "code": "NAHSE21BAM",
-      "date": "2026-12-04",
-      "time": "21:00",
-      "team1": "CASTORS BRAINE",
-      "team2": "BC SPRIMONT A",
-      "category": "TOP DIVISION MEN 2 B",
-      "location": "CASTORS BRAINE",
       "other": ""
     },
     {
@@ -1326,16 +1236,6 @@
       "other": ""
     },
     {
-      "code": "521145",
-      "date": "2026-12-06",
-      "time": "10:30",
-      "team1": "BC SPRIMONT D",
-      "team2": "LA VILLERSOISE B",
-      "category": "U 10 - MM B",
-      "location": "BC SPRIMONT D",
-      "other": ""
-    },
-    {
       "code": "521154",
       "date": "2026-12-12",
       "time": "11:30",
@@ -1443,16 +1343,6 @@
       "team2": "BC SPRIMONT D",
       "category": "U 10 - MM B",
       "location": "LA VILLERSOISE B",
-      "other": ""
-    },
-    {
-      "code": "522146",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "team1": "BC SPRIMONT B",
-      "team2": "LA VILLERSOISE A",
-      "category": "U 10 - MM C",
-      "location": "BC SPRIMONT B",
       "other": ""
     },
     {
@@ -1566,16 +1456,6 @@
       "other": ""
     },
     {
-      "code": "524146",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "BC SPRIMONT C",
-      "team2": "RBC AWANS",
-      "category": "U 10 - MM E",
-      "location": "BC SPRIMONT C",
-      "other": ""
-    },
-    {
       "code": "524151",
       "date": "2026-12-13",
       "time": "13:00",
@@ -1683,16 +1563,6 @@
       "team2": "BC SPRIMONT C",
       "category": "U 10 - MM E",
       "location": "RBC AWANS",
-      "other": ""
-    },
-    {
-      "code": "502145",
-      "date": "2026-12-05",
-      "time": "10:30",
-      "team1": "RBC ESNEUX B",
-      "team2": "BC SPRIMONT A",
-      "category": "U 12 - MM C",
-      "location": "RBC ESNEUX B",
       "other": ""
     },
     {
@@ -1826,16 +1696,6 @@
       "other": ""
     },
     {
-      "code": "503146",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "team1": "FLERON BBC",
-      "team2": "BC SPRIMONT B",
-      "category": "U 12 - MM D",
-      "location": "FLERON BBC",
-      "other": ""
-    },
-    {
       "code": "503161",
       "date": "2026-12-20",
       "time": "10:30",
@@ -1943,16 +1803,6 @@
       "team2": "FLERON BBC",
       "category": "U 12 - MM D",
       "location": "BC SPRIMONT B",
-      "other": ""
-    },
-    {
-      "code": "480145",
-      "date": "2026-12-05",
-      "time": "13:30",
-      "team1": "CRISTAL SGH A",
-      "team2": "BC SPRIMONT B",
-      "category": "U 14 - ELITES MM A",
-      "location": "CRISTAL SGH A",
       "other": ""
     },
     {
@@ -2076,16 +1926,6 @@
       "other": ""
     },
     {
-      "code": "481145",
-      "date": "2026-12-05",
-      "time": "10:45",
-      "team1": "ROYAL ANS BC",
-      "team2": "BC SPRIMONT A",
-      "category": "U 14 - ELITES MM B",
-      "location": "ROYAL ANS BC",
-      "other": ""
-    },
-    {
       "code": "481153",
       "date": "2026-12-13",
       "time": "9:30",
@@ -2206,16 +2046,6 @@
       "other": ""
     },
     {
-      "code": "AW134028",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "team1": "BC SPRIMONT",
-      "team2": "BC CENTRE GAUME",
-      "category": "U 14 - SILVER REGIONAUX C",
-      "location": "BC SPRIMONT",
-      "other": ""
-    },
-    {
       "code": "AW134016",
       "date": "2026-12-12",
       "time": "11:00",
@@ -2226,16 +2056,6 @@
       "other": ""
     },
     {
-      "code": "AW128028",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "team1": "BC SPRIMONT",
-      "team2": "BBC LIBRAMONT",
-      "category": "U 16 - BRONZE REGIONAUX B",
-      "location": "BC SPRIMONT",
-      "other": ""
-    },
-    {
       "code": "AW128016",
       "date": "2026-12-13",
       "time": "15:00",
@@ -2243,16 +2063,6 @@
       "team2": "BC SPRIMONT",
       "category": "U 16 - BRONZE REGIONAUX B",
       "location": "OLYMPIC MSM",
-      "other": ""
-    },
-    {
-      "code": "450141",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "team1": "ROYAL SPA BC A",
-      "team2": "BC SPRIMONT",
-      "category": "U 16 - ELITES MM A",
-      "location": "ROYAL SPA BC A",
       "other": ""
     },
     {
@@ -2376,16 +2186,6 @@
       "other": ""
     },
     {
-      "code": "AW121030",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "team1": "UCCLE EUROPE",
-      "team2": "BC SPRIMONT",
-      "category": "U 16 - GOLD REGIONAUX A",
-      "location": "UCCLE EUROPE",
-      "other": ""
-    },
-    {
       "code": "AW121016",
       "date": "2026-12-12",
       "time": "15:00",
@@ -2393,16 +2193,6 @@
       "team2": "SPIROU BASKET",
       "category": "U 16 - GOLD REGIONAUX A",
       "location": "BC SPRIMONT",
-      "other": ""
-    },
-    {
-      "code": "AW113028",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "team1": "ATLAS A JUPILLE",
-      "team2": "BC SPRIMONT",
-      "category": "U 18 - GOLD REGIONAUX A",
-      "location": "ATLAS A JUPILLE",
       "other": ""
     },
     {
@@ -2416,32 +2206,12 @@
       "other": ""
     },
     {
-      "code": "AW116028",
-      "date": "2026-12-06",
-      "time": "14:00",
-      "team1": "SPIROU BASKET",
-      "team2": "BC SPRIMONT",
-      "category": "U 18 - SILVER REGIONAUX B",
-      "location": "SPIROU BASKET",
-      "other": ""
-    },
-    {
       "code": "AW116018",
       "date": "2026-12-20",
       "time": "18:00",
       "team1": "BC SPRIMONT",
       "team2": "JS ENTITE ENGHIEN",
       "category": "U 18 - SILVER REGIONAUX B",
-      "location": "BC SPRIMONT",
-      "other": ""
-    },
-    {
-      "code": "420146",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "team1": "BC SPRIMONT",
-      "team2": "HENRI-CHAPELLE",
-      "category": "U 21 - MM",
       "location": "BC SPRIMONT",
       "other": ""
     },
@@ -2606,16 +2376,6 @@
       "other": ""
     },
     {
-      "code": "552146",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "BC SPRIMONT A",
-      "team2": "RBC AWANS",
-      "category": "U 7 - MM C",
-      "location": "BC SPRIMONT A",
-      "other": ""
-    },
-    {
       "code": "552151",
       "date": "2026-12-12",
       "time": "13:00",
@@ -2723,16 +2483,6 @@
       "team2": "BC SPRIMONT A",
       "category": "U 7 - MM C",
       "location": "RBC AWANS",
-      "other": ""
-    },
-    {
-      "code": "553146",
-      "date": "2026-12-06",
-      "time": "10:30",
-      "team1": "BC SPRIMONT B",
-      "team2": "RSW LIEGE BASKET",
-      "category": "U 7 - MM D",
-      "location": "BC SPRIMONT B",
       "other": ""
     },
     {

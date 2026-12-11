@@ -6,26 +6,6 @@
   },
   "events": [
     {
-      "code": "417145",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "team1": "BCM HERSTAL",
-      "team2": "ATLAS A JUPILLE B",
-      "category": "DD - DIVISION 3 B",
-      "location": "BCM HERSTAL",
-      "other": ""
-    },
-    {
-      "code": "417055",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "team1": "BCM HERSTAL",
-      "team2": "HENRI-CHAPELLE C",
-      "category": "DD - DIVISION 3 B",
-      "location": "BCM HERSTAL",
-      "other": ""
-    },
-    {
       "code": "417165",
       "date": "2026-12-19",
       "time": "17:30",
@@ -153,16 +133,6 @@
       "team2": "RBC ESNEUX C",
       "category": "DD - DIVISION 3 B",
       "location": "BCM HERSTAL",
-      "other": ""
-    },
-    {
-      "code": "404142",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "team1": "HARIMALIA BC B",
-      "team2": "BCM HERSTAL A",
-      "category": "MM - DIVISION 3 A",
-      "location": "HARIMALIA BC B",
       "other": ""
     },
     {
@@ -316,16 +286,6 @@
       "other": ""
     },
     {
-      "code": "410142",
-      "date": "2026-12-06",
-      "time": "14:00",
-      "team1": "BC BELLEFLAMME E",
-      "team2": "BCM HERSTAL B",
-      "category": "MM - DIVISION 4 D",
-      "location": "BC BELLEFLAMME E",
-      "other": ""
-    },
-    {
       "code": "410165",
       "date": "2026-12-20",
       "time": "10:00",
@@ -466,16 +426,6 @@
       "other": ""
     },
     {
-      "code": "412142",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "team1": "RBC WELKENRAEDT B",
-      "team2": "BCM HERSTAL C",
-      "category": "MM - DIVISION 4 F",
-      "location": "RBC WELKENRAEDT B",
-      "other": ""
-    },
-    {
       "code": "412153",
       "date": "2026-12-13",
       "time": "11:00",
@@ -488,7 +438,7 @@
     {
       "code": "412165",
       "date": "2026-12-19",
-      "time": "18:30",
+      "time": "19:30",
       "team1": "BCM HERSTAL C",
       "team2": "ROYAL SPA BC E",
       "category": "MM - DIVISION 4 F",
@@ -593,16 +543,6 @@
       "team2": "ROYAL ANS BC B",
       "category": "MM - DIVISION 4 F",
       "location": "BCM HERSTAL C",
-      "other": ""
-    },
-    {
-      "code": "501142",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "team1": "BC BELLEFLAMME B",
-      "team2": "BCM HERSTAL",
-      "category": "U 12 - MM B",
-      "location": "BC BELLEFLAMME B",
       "other": ""
     },
     {
@@ -748,12 +688,12 @@
     {
       "code": "492163",
       "date": "2026-12-19",
-      "time": "12:30",
+      "time": "11:30",
       "team1": "BCM HERSTAL",
       "team2": "PRAYON TROOZ",
       "category": "U 14 - PROV MM C",
       "location": "BCM HERSTAL",
-      "other": ""
+      "other": "(Ho rue de l'abattoir)"
     },
     {
       "code": "492191",
@@ -833,16 +773,6 @@
       "team2": "DF BC MALMEDY",
       "category": "U 14 - PROV MM C",
       "location": "BCM HERSTAL",
-      "other": ""
-    },
-    {
-      "code": "590142",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "team1": "DF BC MALMEDY",
-      "team2": "BCM HERSTAL",
-      "category": "U 16 - DD A",
-      "location": "DF BC MALMEDY",
       "other": ""
     },
     {
@@ -943,16 +873,6 @@
       "team2": "DF BC MALMEDY",
       "category": "U 16 - DD A",
       "location": "BCM HERSTAL",
-      "other": ""
-    },
-    {
-      "code": "441143",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "RBC WELKENRAEDT",
-      "team2": "BCM HERSTAL",
-      "category": "U 18 - PROV MM B",
-      "location": "RBC WELKENRAEDT",
       "other": ""
     },
     {

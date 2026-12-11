@@ -6,26 +6,6 @@
   },
   "events": [
     {
-      "code": "416141",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "team1": "RBC AWANS A",
-      "team2": "ETOILE JUPILLE",
-      "category": "DD - DIVISION 3 A",
-      "location": "RBC AWANS A",
-      "other": ""
-    },
-    {
-      "code": "416151",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "RBC AWANS A",
-      "team2": "R REN. MONTEGNEE",
-      "category": "DD - DIVISION 3 A",
-      "location": "RBC AWANS A",
-      "other": ""
-    },
-    {
       "code": "416165",
       "date": "2026-12-19",
       "time": "21:00",
@@ -136,16 +116,6 @@
       "other": ""
     },
     {
-      "code": "417151",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "team1": "RBC AWANS B",
-      "team2": "RBC DISON-ANDRIMONT B",
-      "category": "DD - DIVISION 3 B",
-      "location": "RBC AWANS B",
-      "other": ""
-    },
-    {
       "code": "417165",
       "date": "2026-12-19",
       "time": "17:30",
@@ -253,16 +223,6 @@
       "team2": "BCM HERSTAL",
       "category": "DD - DIVISION 3 B",
       "location": "RBC AWANS B",
-      "other": ""
-    },
-    {
-      "code": "403146",
-      "date": "2026-12-06",
-      "time": "18:00",
-      "team1": "ESL UNITED D",
-      "team2": "RBC AWANS A",
-      "category": "MM - DIVISION 2 B",
-      "location": "ESL UNITED D",
       "other": ""
     },
     {
@@ -423,16 +383,6 @@
       "team2": "RBC AWANS A",
       "category": "MM - DIVISION 2 B",
       "location": "BC SPRIMONT C",
-      "other": ""
-    },
-    {
-      "code": "409146",
-      "date": "2026-12-05",
-      "time": "21:00",
-      "team1": "ALL. FLEMALLE C",
-      "team2": "RBC AWANS C",
-      "category": "MM - DIVISION 4 C",
-      "location": "ALL. FLEMALLE C",
       "other": ""
     },
     {
@@ -676,16 +626,6 @@
       "other": ""
     },
     {
-      "code": "412146",
-      "date": "2026-12-05",
-      "time": "18:00",
-      "team1": "R HT-PRE OUGREE B",
-      "team2": "RBC AWANS B",
-      "category": "MM - DIVISION 4 F",
-      "location": "R HT-PRE OUGREE B",
-      "other": ""
-    },
-    {
       "code": "412161",
       "date": "2026-12-18",
       "time": "21:00",
@@ -793,16 +733,6 @@
       "team2": "RBC AWANS B",
       "category": "MM - DIVISION 4 F",
       "location": "ABC WAREMME C",
-      "other": ""
-    },
-    {
-      "code": "524146",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "BC SPRIMONT C",
-      "team2": "RBC AWANS",
-      "category": "U 10 - MM E",
-      "location": "BC SPRIMONT C",
       "other": ""
     },
     {
@@ -1026,16 +956,6 @@
       "other": ""
     },
     {
-      "code": "600141",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "team1": "RBC AWANS",
-      "team2": "R HT-PRE OUGREE",
-      "category": "U 14 - DD A",
-      "location": "RBC AWANS",
-      "other": ""
-    },
-    {
       "code": "600151",
       "date": "2026-12-12",
       "time": "11:00",
@@ -1133,16 +1053,6 @@
       "team2": "RBC AWANS",
       "category": "U 14 - DD A",
       "location": "R HT-PRE OUGREE",
-      "other": ""
-    },
-    {
-      "code": "491146",
-      "date": "2026-12-05",
-      "time": "13:00",
-      "team1": "R 4A AYWAILLE-HAMOIR",
-      "team2": "RBC AWANS B",
-      "category": "U 14 - PROV MM B",
-      "location": "R 4A AYWAILLE-HAMOIR",
       "other": ""
     },
     {
@@ -1336,16 +1246,6 @@
       "other": ""
     },
     {
-      "code": "451146",
-      "date": "2026-12-05",
-      "time": "16:30",
-      "team1": "RBC ALLEUR",
-      "team2": "RBC AWANS A",
-      "category": "U 16 - ELITES MM B",
-      "location": "RBC ALLEUR",
-      "other": ""
-    },
-    {
       "code": "451156",
       "date": "2026-12-12",
       "time": "9:00",
@@ -1443,16 +1343,6 @@
       "team2": "RBC ALLEUR",
       "category": "U 16 - ELITES MM B",
       "location": "RBC AWANS A",
-      "other": ""
-    },
-    {
-      "code": "431146",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "team1": "RABC ENSIVAL",
-      "team2": "RBC AWANS",
-      "category": "U 18 - ELITES MM B",
-      "location": "RABC ENSIVAL",
       "other": ""
     },
     {
@@ -1693,26 +1583,6 @@
       "team2": "UN HUY BASKET",
       "category": "U 18 - PROV MM B",
       "location": "RBC AWANS",
-      "other": ""
-    },
-    {
-      "code": "580147",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "LA VILLERSOISE",
-      "team2": "RBC AWANS A",
-      "category": "U 19 - DD",
-      "location": "LA VILLERSOISE",
-      "other": ""
-    },
-    {
-      "code": "580143",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "team1": "RBC WELKENRAEDT",
-      "team2": "RBC AWANS B",
-      "category": "U 19 - DD",
-      "location": "RBC WELKENRAEDT",
       "other": ""
     },
     {
@@ -2036,16 +1906,6 @@
       "other": ""
     },
     {
-      "code": "420143",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "team1": "ROYAL ANS BC",
-      "team2": "RBC AWANS",
-      "category": "U 21 - MM",
-      "location": "ROYAL ANS BC",
-      "other": ""
-    },
-    {
       "code": "420156",
       "date": "2026-12-12",
       "time": "15:00",
@@ -2206,16 +2066,6 @@
       "other": ""
     },
     {
-      "code": "552146",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "BC SPRIMONT A",
-      "team2": "RBC AWANS",
-      "category": "U 7 - MM C",
-      "location": "BC SPRIMONT A",
-      "other": ""
-    },
-    {
       "code": "552161",
       "date": "2026-12-20",
       "time": "9:00",
@@ -2313,16 +2163,6 @@
       "team2": "BC SPRIMONT A",
       "category": "U 7 - MM C",
       "location": "RBC AWANS",
-      "other": ""
-    },
-    {
-      "code": "542146",
-      "date": "2026-12-05",
-      "time": "10:15",
-      "team1": "R 4A AYWAILLE-HAMOIR A",
-      "team2": "RBC AWANS",
-      "category": "U 8 - MM C",
-      "location": "R 4A AYWAILLE-HAMOIR A",
       "other": ""
     },
     {

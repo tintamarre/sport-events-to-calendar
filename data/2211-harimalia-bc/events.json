@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "403142",
-      "date": "2026-12-06",
-      "time": "13:30",
-      "team1": "HARIMALIA BC A",
-      "team2": "ABC WAREMME B",
-      "category": "MM - DIVISION 2 B",
-      "location": "HARIMALIA BC A",
-      "other": ""
-    },
-    {
       "code": "403152",
       "date": "2026-12-13",
       "time": "13:30",
@@ -176,26 +166,6 @@
       "other": ""
     },
     {
-      "code": "404142",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "team1": "HARIMALIA BC B",
-      "team2": "BCM HERSTAL A",
-      "category": "MM - DIVISION 3 A",
-      "location": "HARIMALIA BC B",
-      "other": ""
-    },
-    {
-      "code": "404072",
-      "date": "2026-12-09",
-      "time": "20:30",
-      "team1": "HARIMALIA BC B",
-      "team2": "R 4A AYWAILLE-HAMOIR B",
-      "category": "MM - DIVISION 3 A",
-      "location": "HARIMALIA BC B",
-      "other": ""
-    },
-    {
       "code": "404152",
       "date": "2026-12-12",
       "time": "19:00",
@@ -243,6 +213,16 @@
       "team2": "HARIMALIA BC B",
       "category": "MM - DIVISION 3 A",
       "location": "R 4A AYWAILLE-HAMOIR B",
+      "other": ""
+    },
+    {
+      "code": "404112",
+      "date": "2027-01-27",
+      "time": "20:30",
+      "team1": "HARIMALIA BC B",
+      "team2": "THEUX BC B",
+      "category": "MM - DIVISION 3 A",
+      "location": "HARIMALIA BC B",
       "other": ""
     },
     {
@@ -343,16 +323,6 @@
       "team2": "ESL UNITED F",
       "category": "MM - DIVISION 3 A",
       "location": "HARIMALIA BC B",
-      "other": ""
-    },
-    {
-      "code": "405143",
-      "date": "2026-12-05",
-      "time": "21:00",
-      "team1": "HARIMALIA BC C",
-      "team2": "BC COINTE B",
-      "category": "MM - DIVISION 3 B",
-      "location": "HARIMALIA BC C",
       "other": ""
     },
     {
@@ -516,16 +486,6 @@
       "other": ""
     },
     {
-      "code": "408142",
-      "date": "2026-12-06",
-      "time": "15:30",
-      "team1": "HARIMALIA BC D",
-      "team2": "ROYAL MOSA AC 1941 B",
-      "category": "MM - DIVISION 4 B",
-      "location": "HARIMALIA BC D",
-      "other": ""
-    },
-    {
       "code": "408152",
       "date": "2026-12-13",
       "time": "15:30",
@@ -656,16 +616,6 @@
       "other": ""
     },
     {
-      "code": "523142",
-      "date": "2026-12-05",
-      "time": "13:00",
-      "team1": "HARIMALIA BC",
-      "team2": "BC VERLAINE A",
-      "category": "U 10 - MM D",
-      "location": "HARIMALIA BC",
-      "other": ""
-    },
-    {
       "code": "523152",
       "date": "2026-12-12",
       "time": "13:00",
@@ -773,16 +723,6 @@
       "team2": "HARIMALIA BC",
       "category": "U 10 - MM D",
       "location": "BC VERLAINE A",
-      "other": ""
-    },
-    {
-      "code": "503142",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "HARIMALIA BC A",
-      "team2": "PEPINSTER EAST BELG B",
-      "category": "U 12 - MM D",
-      "location": "HARIMALIA BC A",
       "other": ""
     },
     {
@@ -996,16 +936,6 @@
       "other": ""
     },
     {
-      "code": "490142",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "team1": "HARIMALIA BC",
-      "team2": "ABC WAREMME B",
-      "category": "U 14 - PROV MM A",
-      "location": "HARIMALIA BC",
-      "other": ""
-    },
-    {
       "code": "490166",
       "date": "2026-12-19",
       "time": "13:00",
@@ -1093,16 +1023,6 @@
       "team2": "HARIMALIA BC",
       "category": "U 14 - PROV MM A",
       "location": "ABC WAREMME B",
-      "other": ""
-    },
-    {
-      "code": "431142",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "team1": "HARIMALIA BC",
-      "team2": "ABC WAREMME B",
-      "category": "U 18 - ELITES MM B",
-      "location": "HARIMALIA BC",
       "other": ""
     },
     {
@@ -1236,16 +1156,6 @@
       "other": ""
     },
     {
-      "code": "440144",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "team1": "HARIMALIA BC",
-      "team2": "LA VILLERSOISE",
-      "category": "U 18 - PROV MM A",
-      "location": "HARIMALIA BC",
-      "other": ""
-    },
-    {
       "code": "440161",
       "date": "2026-12-20",
       "time": "9:00",
@@ -1333,16 +1243,6 @@
       "team2": "HARIMALIA BC",
       "category": "U 18 - PROV MM A",
       "location": "LA VILLERSOISE",
-      "other": ""
-    },
-    {
-      "code": "541142",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "team1": "HARIMALIA BC",
-      "team2": "RBC AUBEL B",
-      "category": "U 8 - MM B",
-      "location": "HARIMALIA BC",
       "other": ""
     },
     {

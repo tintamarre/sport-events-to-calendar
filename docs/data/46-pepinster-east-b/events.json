@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "414142",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "team1": "PEPINSTER EAST BELG B",
-      "team2": "CRISTAL SGH A",
-      "category": "DD - DIVISION 2 A",
-      "location": "PEPINSTER EAST BELG B",
-      "other": ""
-    },
-    {
       "code": "414152",
       "date": "2026-12-13",
       "time": "13:00",
@@ -156,16 +146,6 @@
       "other": ""
     },
     {
-      "code": "AW104056",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "team1": "PEPINSTER EAST BELG A",
-      "team2": "RE PONT-DE-LOUP",
-      "category": "DD - REGIONALE 1",
-      "location": "PEPINSTER EAST BELG A",
-      "other": ""
-    },
-    {
       "code": "AW104032",
       "date": "2026-12-13",
       "time": "11:00",
@@ -293,16 +273,6 @@
       "team2": "CENTRE GAUME RULLES",
       "category": "DD - REGIONALE 1",
       "location": "PEPINSTER EAST BELG A",
-      "other": ""
-    },
-    {
-      "code": "402142",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "team1": "PEPINSTER EAST BELG C",
-      "team2": "ROYAL MOSA AC 1941 A",
-      "category": "MM - DIVISION 2 A",
-      "location": "PEPINSTER EAST BELG C",
       "other": ""
     },
     {
@@ -876,16 +846,6 @@
       "other": ""
     },
     {
-      "code": "520142",
-      "date": "2026-12-05",
-      "time": "9:00",
-      "team1": "PEPINSTER EAST BELG A",
-      "team2": "RBC AUBEL A",
-      "category": "U 10 - MM A",
-      "location": "PEPINSTER EAST BELG A",
-      "other": ""
-    },
-    {
       "code": "520152",
       "date": "2026-12-12",
       "time": "9:00",
@@ -1003,16 +963,6 @@
       "team2": "PEPINSTER EAST BELG A",
       "category": "U 10 - MM A",
       "location": "RBC AUBEL A",
-      "other": ""
-    },
-    {
-      "code": "521144",
-      "date": "2026-12-05",
-      "time": "11:30",
-      "team1": "CRISTAL SGH A",
-      "team2": "PEPINSTER EAST BELG B",
-      "category": "U 10 - MM B",
-      "location": "CRISTAL SGH A",
       "other": ""
     },
     {
@@ -1223,16 +1173,6 @@
       "team2": "BC VERVIERS",
       "category": "U 10 - MM E",
       "location": "PEPINSTER EAST BELG C",
-      "other": ""
-    },
-    {
-      "code": "503142",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "HARIMALIA BC A",
-      "team2": "PEPINSTER EAST BELG B",
-      "category": "U 12 - MM D",
-      "location": "HARIMALIA BC A",
       "other": ""
     },
     {
@@ -1476,16 +1416,6 @@
       "other": ""
     },
     {
-      "code": "480146",
-      "date": "2026-12-05",
-      "time": "9:00",
-      "team1": "GIANTS BRAIVES B",
-      "team2": "PEPINSTER EAST BELG A",
-      "category": "U 14 - ELITES MM A",
-      "location": "GIANTS BRAIVES B",
-      "other": ""
-    },
-    {
       "code": "480156",
       "date": "2026-12-13",
       "time": "9:00",
@@ -1596,16 +1526,6 @@
       "other": ""
     },
     {
-      "code": "490143",
-      "date": "2026-12-05",
-      "time": "13:00",
-      "team1": "PEPINSTER EAST BELG B",
-      "team2": "RJS GRIVEGNEE",
-      "category": "U 14 - PROV MM A",
-      "location": "PEPINSTER EAST BELG B",
-      "other": "(Ho du Paire)"
-    },
-    {
       "code": "490153",
       "date": "2026-12-12",
       "time": "13:00",
@@ -1704,16 +1624,6 @@
       "category": "U 14 - PROV MM A",
       "location": "RJS GRIVEGNEE",
       "other": ""
-    },
-    {
-      "code": "450145",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "team1": "PEPINSTER EAST BELG A",
-      "team2": "THEUX BC",
-      "category": "U 16 - ELITES MM A",
-      "location": "PEPINSTER EAST BELG A",
-      "other": "(Ho du Paire)"
     },
     {
       "code": "450154",
@@ -1836,16 +1746,6 @@
       "other": ""
     },
     {
-      "code": "471142",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "team1": "PEPINSTER EAST BELG B",
-      "team2": "MAIL. COMBLAIN",
-      "category": "U 16 - PROV MM B",
-      "location": "PEPINSTER EAST BELG B",
-      "other": "(Ho du Paire)"
-    },
-    {
       "code": "471192",
       "date": "2027-01-09",
       "time": "15:00",
@@ -1923,16 +1823,6 @@
       "team2": "PEPINSTER EAST BELG B",
       "category": "U 16 - PROV MM B",
       "location": "MAIL. COMBLAIN",
-      "other": ""
-    },
-    {
-      "code": "431144",
-      "date": "2026-12-05",
-      "time": "15:30",
-      "team1": "BC VERVIERS A",
-      "team2": "PEPINSTER EAST BELG",
-      "category": "U 18 - ELITES MM B",
-      "location": "BC VERVIERS A",
       "other": ""
     },
     {
@@ -2066,16 +1956,6 @@
       "other": ""
     },
     {
-      "code": "AW141039",
-      "date": "2026-12-05",
-      "time": "13:30",
-      "team1": "RCS NATOYE",
-      "team2": "PEPINSTER EAST BELG",
-      "category": "U 19 - SILVER REGIONALES A",
-      "location": "RCS NATOYE",
-      "other": ""
-    },
-    {
       "code": "AW141021",
       "date": "2026-12-12",
       "time": "14:30",
@@ -2093,16 +1973,6 @@
       "team2": "RE PONT-DE-LOUP",
       "category": "U 19 - SILVER REGIONALES A",
       "location": "PEPINSTER EAST BELG",
-      "other": ""
-    },
-    {
-      "code": "550144",
-      "date": "2026-12-05",
-      "time": "10:00",
-      "team1": "VAIL. JUPILLE",
-      "team2": "PEPINSTER EAST BELG A",
-      "category": "U 7 - MM A",
-      "location": "VAIL. JUPILLE",
       "other": ""
     },
     {
@@ -2203,16 +2073,6 @@
       "team2": "VAIL. JUPILLE",
       "category": "U 7 - MM A",
       "location": "PEPINSTER EAST BELG A",
-      "other": ""
-    },
-    {
-      "code": "551144",
-      "date": "2026-12-05",
-      "time": "9:30",
-      "team1": "CRISTAL SGH B",
-      "team2": "PEPINSTER EAST BELG B",
-      "category": "U 7 - MM B",
-      "location": "CRISTAL SGH B",
       "other": ""
     },
     {
@@ -2336,16 +2196,6 @@
       "other": ""
     },
     {
-      "code": "540144",
-      "date": "2026-12-05",
-      "time": "10:00",
-      "team1": "VAIL. JUPILLE A",
-      "team2": "PEPINSTER EAST BELG A",
-      "category": "U 8 - MM A",
-      "location": "VAIL. JUPILLE A",
-      "other": ""
-    },
-    {
       "code": "540152",
       "date": "2026-12-12",
       "time": "9:00",
@@ -2463,16 +2313,6 @@
       "team2": "VAIL. JUPILLE A",
       "category": "U 8 - MM A",
       "location": "PEPINSTER EAST BELG A",
-      "other": ""
-    },
-    {
-      "code": "541144",
-      "date": "2026-12-05",
-      "time": "9:30",
-      "team1": "CRISTAL SGH B",
-      "team2": "PEPINSTER EAST BELG B",
-      "category": "U 8 - MM B",
-      "location": "CRISTAL SGH B",
       "other": ""
     },
     {

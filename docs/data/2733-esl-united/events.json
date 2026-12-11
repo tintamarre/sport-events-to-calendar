@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "401142",
-      "date": "2026-12-04",
-      "time": "21:00",
-      "team1": "HANNUT BC A",
-      "team2": "ESL UNITED C",
-      "category": "MM - DIVISION 1",
-      "location": "HANNUT BC A",
-      "other": ""
-    },
-    {
       "code": "401153",
       "date": "2026-12-11",
       "time": "19:00",
@@ -163,16 +153,6 @@
       "team2": "THEUX BC A",
       "category": "MM - DIVISION 1",
       "location": "ESL UNITED C",
-      "other": ""
-    },
-    {
-      "code": "402146",
-      "date": "2026-12-06",
-      "time": "10:00",
-      "team1": "ESL UNITED E",
-      "team2": "ATLAS A JUPILLE B",
-      "category": "MM - DIVISION 2 A",
-      "location": "ESL UNITED E",
       "other": ""
     },
     {
@@ -326,16 +306,6 @@
       "other": ""
     },
     {
-      "code": "403146",
-      "date": "2026-12-06",
-      "time": "18:00",
-      "team1": "ESL UNITED D",
-      "team2": "RBC AWANS A",
-      "category": "MM - DIVISION 2 B",
-      "location": "ESL UNITED D",
-      "other": ""
-    },
-    {
       "code": "403156",
       "date": "2026-12-13",
       "time": "14:00",
@@ -486,16 +456,6 @@
       "other": ""
     },
     {
-      "code": "404146",
-      "date": "2026-12-04",
-      "time": "21:00",
-      "team1": "ESL UNITED F",
-      "team2": "ROYAL HERVE-BATTICE B",
-      "category": "MM - DIVISION 3 A",
-      "location": "ESL UNITED F",
-      "other": ""
-    },
-    {
       "code": "404156",
       "date": "2026-12-12",
       "time": "19:00",
@@ -643,16 +603,6 @@
       "team2": "ESL UNITED F",
       "category": "MM - DIVISION 3 A",
       "location": "HARIMALIA BC B",
-      "other": ""
-    },
-    {
-      "code": "AW100077",
-      "date": "2026-12-06",
-      "time": "16:00",
-      "team1": "ESL UNITED A",
-      "team2": "BCJS ESTAIMPUIS",
-      "category": "MM - REGIONALE 1",
-      "location": "ESL UNITED A",
       "other": ""
     },
     {
@@ -836,16 +786,6 @@
       "other": ""
     },
     {
-      "code": "AW101065",
-      "date": "2026-12-05",
-      "time": "21:00",
-      "team1": "ROYAL GALLIA BEEZ",
-      "team2": "ESL UNITED B",
-      "category": "MM - REGIONALE 2 A",
-      "location": "ROYAL GALLIA BEEZ",
-      "other": ""
-    },
-    {
       "code": "AW101173",
       "date": "2026-12-11",
       "time": "21:00",
@@ -986,16 +926,6 @@
       "other": ""
     },
     {
-      "code": "AW130030",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "team1": "UCCLE EUROPE",
-      "team2": "ESL UNITED",
-      "category": "U 14 - GOLD REGIONAUX A",
-      "location": "UCCLE EUROPE",
-      "other": ""
-    },
-    {
       "code": "AW130016",
       "date": "2026-12-12",
       "time": "15:00",
@@ -1006,33 +936,13 @@
       "other": ""
     },
     {
-      "code": "AW122028",
-      "date": "2026-12-05",
-      "time": "14:45",
-      "team1": "ESL UNITED",
-      "team2": "DPK CARNIERES",
-      "category": "U 16 - GOLD REGIONAUX B",
-      "location": "ESL UNITED",
-      "other": ""
-    },
-    {
       "code": "AW122016",
       "date": "2026-12-12",
-      "time": "11:00",
+      "time": "13:00",
       "team1": "R.B.C. BELGRADE",
       "team2": "ESL UNITED",
       "category": "U 16 - GOLD REGIONAUX B",
       "location": "R.B.C. BELGRADE",
-      "other": ""
-    },
-    {
-      "code": "AW126028",
-      "date": "2026-12-05",
-      "time": "12:45",
-      "team1": "ESL UNITED",
-      "team2": "RBC ALLEUR",
-      "category": "U 16 - SILVER REGIONAUX D",
-      "location": "ESL UNITED",
       "other": ""
     },
     {
@@ -1046,32 +956,12 @@
       "other": ""
     },
     {
-      "code": "AW114030",
-      "date": "2026-12-05",
-      "time": "10:00",
-      "team1": "B55 ACADEMY XL",
-      "team2": "ESL UNITED",
-      "category": "U 18 - GOLD REGIONAUX B",
-      "location": "B55 ACADEMY XL",
-      "other": ""
-    },
-    {
       "code": "AW114016",
       "date": "2026-12-13",
       "time": "11:30",
       "team1": "ESL UNITED",
       "team2": "UNITED B WOLUWE",
       "category": "U 18 - GOLD REGIONAUX B",
-      "location": "ESL UNITED",
-      "other": ""
-    },
-    {
-      "code": "AW108028",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "team1": "ESL UNITED",
-      "team2": "R LINTHOUT BC",
-      "category": "U 21 - GOLD REGIONAUX B",
       "location": "ESL UNITED",
       "other": ""
     },

@@ -6,26 +6,6 @@
   },
   "events": [
     {
-      "code": "414142",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "team1": "PEPINSTER EAST BELG B",
-      "team2": "CRISTAL SGH A",
-      "category": "DD - DIVISION 2 A",
-      "location": "PEPINSTER EAST BELG B",
-      "other": ""
-    },
-    {
-      "code": "414153",
-      "date": "2026-12-12",
-      "time": "19:30",
-      "team1": "LA VILLERSOISE A",
-      "team2": "CRISTAL SGH A",
-      "category": "DD - DIVISION 2 A",
-      "location": "LA VILLERSOISE A",
-      "other": ""
-    },
-    {
       "code": "414165",
       "date": "2026-12-18",
       "time": "20:45",
@@ -156,16 +136,6 @@
       "other": ""
     },
     {
-      "code": "418145",
-      "date": "2026-12-05",
-      "time": "19:30",
-      "team1": "CRISTAL SGH B",
-      "team2": "REBOND NEUVILLE",
-      "category": "DD - DIVISION 3 C",
-      "location": "CRISTAL SGH B",
-      "other": ""
-    },
-    {
       "code": "418055",
       "date": "2026-12-16",
       "time": "20:00",
@@ -283,16 +253,6 @@
       "team2": "LA VILLERSOISE B",
       "category": "DD - DIVISION 3 C",
       "location": "CRISTAL SGH B",
-      "other": ""
-    },
-    {
-      "code": "AW110028",
-      "date": "2026-12-06",
-      "time": "15:30",
-      "team1": "CRISTAL SGH",
-      "team2": "RSW LIEGE BASKET",
-      "category": "Forfait visité",
-      "location": "CRISTAL SGH",
       "other": ""
     },
     {
@@ -446,16 +406,6 @@
       "other": ""
     },
     {
-      "code": "406144",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "team1": "CRISTAL SGH B",
-      "team2": "ROYAL BC NINANE C",
-      "category": "MM - DIVISION 3 C",
-      "location": "CRISTAL SGH B",
-      "other": "(Salle de la Renaissance)"
-    },
-    {
       "code": "406154",
       "date": "2026-12-13",
       "time": "13:00",
@@ -606,16 +556,6 @@
       "other": ""
     },
     {
-      "code": "410144",
-      "date": "2026-12-06",
-      "time": "17:30",
-      "team1": "CRISTAL SGH C",
-      "team2": "RBC VISE D",
-      "category": "MM - DIVISION 4 D",
-      "location": "CRISTAL SGH C",
-      "other": "(Salle de Tilff)"
-    },
-    {
       "code": "410154",
       "date": "2026-12-13",
       "time": "17:30",
@@ -756,16 +696,6 @@
       "other": ""
     },
     {
-      "code": "412144",
-      "date": "2026-12-05",
-      "time": "17:30",
-      "team1": "CRISTAL SGH D",
-      "team2": "ROYAL BC NINANE D",
-      "category": "MM - DIVISION 4 F",
-      "location": "CRISTAL SGH D",
-      "other": "(18 Bonniers)"
-    },
-    {
       "code": "412154",
       "date": "2026-12-12",
       "time": "17:30",
@@ -873,16 +803,6 @@
       "team2": "CRISTAL SGH D",
       "category": "MM - DIVISION 4 F",
       "location": "AVENIR JUPILLE B",
-      "other": ""
-    },
-    {
-      "code": "521144",
-      "date": "2026-12-05",
-      "time": "11:30",
-      "team1": "CRISTAL SGH A",
-      "team2": "PEPINSTER EAST BELG B",
-      "category": "U 10 - MM B",
-      "location": "CRISTAL SGH A",
       "other": ""
     },
     {
@@ -996,16 +916,6 @@
       "other": ""
     },
     {
-      "code": "525143",
-      "date": "2026-12-05",
-      "time": "14:45",
-      "team1": "RBC ALLEUR A",
-      "team2": "CRISTAL SGH D",
-      "category": "U 10 - MM F",
-      "location": "RBC ALLEUR A",
-      "other": ""
-    },
-    {
       "code": "525163",
       "date": "2026-12-20",
       "time": "12:00",
@@ -1104,16 +1014,6 @@
       "category": "U 10 - MM F",
       "location": "CRISTAL SGH D",
       "other": ""
-    },
-    {
-      "code": "527145",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "team1": "CRISTAL SGH B",
-      "team2": "RBC ALLEUR B",
-      "category": "U 10 - MM H",
-      "location": "CRISTAL SGH B",
-      "other": "(av du Centenaire )"
     },
     {
       "code": "527154",
@@ -1236,16 +1136,6 @@
       "other": ""
     },
     {
-      "code": "528141",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "team1": "ALL. FLEMALLE D",
-      "team2": "CRISTAL SGH C",
-      "category": "U 10 - MM I",
-      "location": "ALL. FLEMALLE D",
-      "other": ""
-    },
-    {
       "code": "528156",
       "date": "2026-12-12",
       "time": "11:30",
@@ -1344,16 +1234,6 @@
       "category": "U 10 - MM I",
       "location": "CRISTAL SGH C",
       "other": ""
-    },
-    {
-      "code": "500145",
-      "date": "2026-12-05",
-      "time": "13:00",
-      "team1": "CRISTAL SGH A",
-      "team2": "ALL. FLEMALLE A",
-      "category": "U 12 - MM A",
-      "location": "CRISTAL SGH A",
-      "other": "(av du Centenaire)"
     },
     {
       "code": "500161",
@@ -1473,16 +1353,6 @@
       "team2": "CRISTAL SGH A",
       "category": "U 12 - MM A",
       "location": "LA VILLERSOISE A",
-      "other": ""
-    },
-    {
-      "code": "501147",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "HENRI-CHAPELLE A",
-      "team2": "CRISTAL SGH B",
-      "category": "U 12 - MM B",
-      "location": "HENRI-CHAPELLE A",
       "other": ""
     },
     {
@@ -1626,16 +1496,6 @@
       "other": ""
     },
     {
-      "code": "503143",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "RBC ALLEUR B",
-      "team2": "CRISTAL SGH D",
-      "category": "U 12 - MM D",
-      "location": "RBC ALLEUR B",
-      "other": ""
-    },
-    {
       "code": "503155",
       "date": "2026-12-12",
       "time": "10:00",
@@ -1743,16 +1603,6 @@
       "team2": "RBC ALLEUR B",
       "category": "U 12 - MM D",
       "location": "CRISTAL SGH D",
-      "other": ""
-    },
-    {
-      "code": "505144",
-      "date": "2026-12-05",
-      "time": "15:30",
-      "team1": "CRISTAL SGH C",
-      "team2": "BC COINTE B",
-      "category": "U 12 - MM F",
-      "location": "CRISTAL SGH C",
       "other": ""
     },
     {
@@ -1976,16 +1826,6 @@
       "other": ""
     },
     {
-      "code": "480145",
-      "date": "2026-12-05",
-      "time": "13:30",
-      "team1": "CRISTAL SGH A",
-      "team2": "BC SPRIMONT B",
-      "category": "U 14 - ELITES MM A",
-      "location": "CRISTAL SGH A",
-      "other": ""
-    },
-    {
       "code": "480165",
       "date": "2026-12-20",
       "time": "15:00",
@@ -2094,16 +1934,6 @@
       "category": "U 14 - ELITES MM A",
       "location": "BC SPRIMONT B",
       "other": ""
-    },
-    {
-      "code": "490145",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "team1": "CRISTAL SGH B",
-      "team2": "THEUX BC",
-      "category": "U 14 - PROV MM A",
-      "location": "CRISTAL SGH B",
-      "other": "(av du Centenaire)"
     },
     {
       "code": "490154",
@@ -2406,16 +2236,6 @@
       "other": ""
     },
     {
-      "code": "472142",
-      "date": "2026-12-05",
-      "time": "13:30",
-      "team1": "ALL. FLEMALLE B",
-      "team2": "CRISTAL SGH B",
-      "category": "U 16 - PROV MM C",
-      "location": "ALL. FLEMALLE B",
-      "other": ""
-    },
-    {
       "code": "472195",
       "date": "2027-01-09",
       "time": "15:00",
@@ -2476,16 +2296,6 @@
       "other": ""
     },
     {
-      "code": "AW119028",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "team1": "CRISTAL SGH",
-      "team2": "BC MARCHE",
-      "category": "U 18 - BRONZE REGIONAUX A",
-      "location": "CRISTAL SGH",
-      "other": ""
-    },
-    {
       "code": "AW119016",
       "date": "2026-12-12",
       "time": "15:00",
@@ -2493,16 +2303,6 @@
       "team2": "CRISTAL SGH",
       "category": "U 18 - BRONZE REGIONAUX A",
       "location": "CASTORS BRAINE",
-      "other": ""
-    },
-    {
-      "code": "430142",
-      "date": "2026-12-06",
-      "time": "18:00",
-      "team1": "BC BELLEFLAMME B",
-      "team2": "CRISTAL SGH",
-      "category": "U 18 - ELITES MM A",
-      "location": "BC BELLEFLAMME B",
       "other": ""
     },
     {
@@ -2613,16 +2413,6 @@
       "team2": "BC BELLEFLAMME B",
       "category": "U 18 - ELITES MM A",
       "location": "CRISTAL SGH",
-      "other": ""
-    },
-    {
-      "code": "441142",
-      "date": "2026-12-05",
-      "time": "13:00",
-      "team1": "HANNUT BC",
-      "team2": "CRISTAL SGH",
-      "category": "U 18 - PROV MM B",
-      "location": "HANNUT BC",
       "other": ""
     },
     {
@@ -2756,16 +2546,6 @@
       "other": ""
     },
     {
-      "code": "AW110028",
-      "date": "2026-12-06",
-      "time": "15:30",
-      "team1": "CRISTAL SGH",
-      "team2": "RSW LIEGE BASKET",
-      "category": "U 21 - SILVER REGIONAUX B",
-      "location": "CRISTAL SGH",
-      "other": ""
-    },
-    {
       "code": "AW110016",
       "date": "2026-12-13",
       "time": "10:00",
@@ -2773,16 +2553,6 @@
       "team2": "CRISTAL SGH",
       "category": "U 21 - SILVER REGIONAUX B",
       "location": "UBCF QUAREGNON",
-      "other": ""
-    },
-    {
-      "code": "551144",
-      "date": "2026-12-05",
-      "time": "9:30",
-      "team1": "CRISTAL SGH B",
-      "team2": "PEPINSTER EAST BELG B",
-      "category": "U 7 - MM B",
-      "location": "CRISTAL SGH B",
       "other": ""
     },
     {
@@ -2906,16 +2676,6 @@
       "other": ""
     },
     {
-      "code": "552145",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "team1": "CRISTAL SGH A",
-      "team2": "ROYAL BC NINANE A",
-      "category": "U 7 - MM C",
-      "location": "CRISTAL SGH A",
-      "other": "(18 bonniers GH)"
-    },
-    {
       "code": "552154",
       "date": "2026-12-12",
       "time": "9:00",
@@ -3013,16 +2773,6 @@
       "team2": "CRISTAL SGH A",
       "category": "U 7 - MM C",
       "location": "ROYAL BC NINANE A",
-      "other": ""
-    },
-    {
-      "code": "541144",
-      "date": "2026-12-05",
-      "time": "9:30",
-      "team1": "CRISTAL SGH B",
-      "team2": "PEPINSTER EAST BELG B",
-      "category": "U 8 - MM B",
-      "location": "CRISTAL SGH B",
       "other": ""
     },
     {

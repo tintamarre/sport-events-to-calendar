@@ -6,26 +6,6 @@
   },
   "events": [
     {
-      "code": "416146",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "team1": "GIANTS BRAIVES",
-      "team2": "ALL. FLEMALLE C",
-      "category": "DD - DIVISION 3 A",
-      "location": "GIANTS BRAIVES",
-      "other": ""
-    },
-    {
-      "code": "416156",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "GIANTS BRAIVES",
-      "team2": "BC SPRIMONT C",
-      "category": "DD - DIVISION 3 A",
-      "location": "GIANTS BRAIVES",
-      "other": "(IPES)"
-    },
-    {
       "code": "416166",
       "date": "2026-12-19",
       "time": "17:00",
@@ -133,16 +113,6 @@
       "team2": "RBC AWANS A",
       "category": "DD - DIVISION 3 A",
       "location": "GIANTS BRAIVES",
-      "other": ""
-    },
-    {
-      "code": "409147",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "BC SPRIMONT E",
-      "team2": "GIANTS BRAIVES A",
-      "category": "MM - DIVISION 4 C",
-      "location": "BC SPRIMONT E",
       "other": ""
     },
     {
@@ -296,16 +266,6 @@
       "other": ""
     },
     {
-      "code": "410147",
-      "date": "2026-12-05",
-      "time": "18:30",
-      "team1": "HENRI-CHAPELLE C",
-      "team2": "GIANTS BRAIVES B",
-      "category": "MM - DIVISION 4 D",
-      "location": "HENRI-CHAPELLE C",
-      "other": ""
-    },
-    {
       "code": "410152",
       "date": "2026-12-13",
       "time": "11:00",
@@ -433,16 +393,6 @@
       "team2": "RBC BLEGNY C",
       "category": "MM - DIVISION 4 D",
       "location": "GIANTS BRAIVES B",
-      "other": ""
-    },
-    {
-      "code": "527146",
-      "date": "2026-12-05",
-      "time": "10:30",
-      "team1": "RBC ESNEUX A",
-      "team2": "GIANTS BRAIVES A",
-      "category": "U 10 - MM H",
-      "location": "RBC ESNEUX A",
       "other": ""
     },
     {
@@ -666,16 +616,6 @@
       "other": ""
     },
     {
-      "code": "500146",
-      "date": "2026-12-05",
-      "time": "9:00",
-      "team1": "RBC ESNEUX A",
-      "team2": "GIANTS BRAIVES A",
-      "category": "U 12 - MM A",
-      "location": "RBC ESNEUX A",
-      "other": ""
-    },
-    {
       "code": "500157",
       "date": "2026-12-12",
       "time": "9:00",
@@ -793,16 +733,6 @@
       "team2": "ALL. FLEMALLE A",
       "category": "U 12 - MM A",
       "location": "GIANTS BRAIVES A",
-      "other": ""
-    },
-    {
-      "code": "503144",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "team1": "GIANTS BRAIVES B",
-      "team2": "RBC VISE B",
-      "category": "U 12 - MM D",
-      "location": "GIANTS BRAIVES B",
       "other": ""
     },
     {
@@ -926,16 +856,6 @@
       "other": ""
     },
     {
-      "code": "507146",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "GIANTS BRAIVES C",
-      "team2": "R REN. MONTEGNEE B",
-      "category": "U 12 - MM H",
-      "location": "GIANTS BRAIVES C",
-      "other": ""
-    },
-    {
       "code": "507166",
       "date": "2026-12-19",
       "time": "13:00",
@@ -1026,16 +946,6 @@
       "other": ""
     },
     {
-      "code": "480146",
-      "date": "2026-12-05",
-      "time": "9:00",
-      "team1": "GIANTS BRAIVES B",
-      "team2": "PEPINSTER EAST BELG A",
-      "category": "U 14 - ELITES MM A",
-      "location": "GIANTS BRAIVES B",
-      "other": ""
-    },
-    {
       "code": "480151",
       "date": "2026-12-12",
       "time": "10:30",
@@ -1047,13 +957,13 @@
     },
     {
       "code": "480166",
-      "date": "2026-12-19",
-      "time": "9:00",
+      "date": "2026-12-20",
+      "time": "13:00",
       "team1": "GIANTS BRAIVES B",
       "team2": "RABC ENSIVAL A",
       "category": "U 14 - ELITES MM A",
       "location": "GIANTS BRAIVES B",
-      "other": ""
+      "other": "(Ipess de wremme)"
     },
     {
       "code": "480203",
@@ -1153,16 +1063,6 @@
       "team2": "GIANTS BRAIVES B",
       "category": "U 14 - ELITES MM A",
       "location": "PEPINSTER EAST BELG A",
-      "other": ""
-    },
-    {
-      "code": "481141",
-      "date": "2026-12-05",
-      "time": "16:30",
-      "team1": "HENRI-CHAPELLE A",
-      "team2": "GIANTS BRAIVES A",
-      "category": "U 14 - ELITES MM B",
-      "location": "HENRI-CHAPELLE A",
       "other": ""
     },
     {
@@ -1283,16 +1183,6 @@
       "team2": "HENRI-CHAPELLE A",
       "category": "U 14 - ELITES MM B",
       "location": "GIANTS BRAIVES A",
-      "other": ""
-    },
-    {
-      "code": "451141",
-      "date": "2026-12-05",
-      "time": "13:00",
-      "team1": "ABC WAREMME A",
-      "team2": "GIANTS BRAIVES A",
-      "category": "U 16 - ELITES MM B",
-      "location": "ABC WAREMME A",
       "other": ""
     },
     {
@@ -1476,16 +1366,6 @@
       "other": ""
     },
     {
-      "code": "AW119030",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "team1": "GIANTS BRAIVES",
-      "team2": "CASTORS BRAINE",
-      "category": "U 18 - BRONZE REGIONAUX A",
-      "location": "GIANTS BRAIVES",
-      "other": ""
-    },
-    {
       "code": "AW119017",
       "date": "2026-12-12",
       "time": "13:00",
@@ -1493,16 +1373,6 @@
       "team2": "GIANTS BRAIVES",
       "category": "U 18 - BRONZE REGIONAUX A",
       "location": "LA LOUVIERE AM",
-      "other": ""
-    },
-    {
-      "code": "544141",
-      "date": "2026-12-05",
-      "time": "9:00",
-      "team1": "LA VILLERSOISE A",
-      "team2": "GIANTS BRAIVES A",
-      "category": "U 8 - MM E",
-      "location": "LA VILLERSOISE A",
       "other": ""
     },
     {

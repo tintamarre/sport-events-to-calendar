@@ -6,21 +6,21 @@
   },
   "events": [
     {
-      "code": "415143",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "team1": "RBC WELKENRAEDT",
-      "team2": "ROYAL ANS BC",
-      "category": "DD - DIVISION 2 B",
-      "location": "RBC WELKENRAEDT",
-      "other": ""
-    },
-    {
       "code": "415153",
       "date": "2026-12-12",
       "time": "17:00",
       "team1": "RBC WELKENRAEDT",
       "team2": "RBC HANEFFE C",
+      "category": "DD - DIVISION 2 B",
+      "location": "RBC WELKENRAEDT",
+      "other": ""
+    },
+    {
+      "code": "415113",
+      "date": "2026-12-16",
+      "time": "19:30",
+      "team1": "RBC WELKENRAEDT",
+      "team2": "ALL. FLEMALLE B",
       "category": "DD - DIVISION 2 B",
       "location": "RBC WELKENRAEDT",
       "other": ""
@@ -153,16 +153,6 @@
       "team2": "BC VERLAINE A",
       "category": "DD - DIVISION 2 B",
       "location": "RBC WELKENRAEDT",
-      "other": ""
-    },
-    {
-      "code": "406142",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "team1": "RBC WELKENRAEDT A",
-      "team2": "RBC BLEGNY A",
-      "category": "MM - DIVISION 3 C",
-      "location": "RBC WELKENRAEDT A",
       "other": ""
     },
     {
@@ -313,16 +303,6 @@
       "team2": "BC REVEIL",
       "category": "MM - DIVISION 3 C",
       "location": "RBC WELKENRAEDT A",
-      "other": ""
-    },
-    {
-      "code": "412142",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "team1": "RBC WELKENRAEDT B",
-      "team2": "BCM HERSTAL C",
-      "category": "MM - DIVISION 4 F",
-      "location": "RBC WELKENRAEDT B",
       "other": ""
     },
     {
@@ -536,16 +516,6 @@
       "other": ""
     },
     {
-      "code": "441143",
-      "date": "2026-12-06",
-      "time": "9:00",
-      "team1": "RBC WELKENRAEDT",
-      "team2": "BCM HERSTAL",
-      "category": "U 18 - PROV MM B",
-      "location": "RBC WELKENRAEDT",
-      "other": ""
-    },
-    {
       "code": "441153",
       "date": "2026-12-12",
       "time": "13:00",
@@ -663,16 +633,6 @@
       "team2": "RBC WELKENRAEDT",
       "category": "U 18 - PROV MM B",
       "location": "BCM HERSTAL",
-      "other": ""
-    },
-    {
-      "code": "580143",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "team1": "RBC WELKENRAEDT",
-      "team2": "RBC AWANS B",
-      "category": "U 19 - DD",
-      "location": "RBC WELKENRAEDT",
       "other": ""
     },
     {
