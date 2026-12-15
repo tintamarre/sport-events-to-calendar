@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "AW104032",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "PEPINSTER EAST BELG A",
-      "team2": "BC COINTE A",
-      "category": "DD - REGIONALE 1",
-      "location": "PEPINSTER EAST BELG A",
-      "other": ""
-    },
-    {
       "code": "AW104038",
       "date": "2026-12-19",
       "time": "17:00",
@@ -143,16 +133,6 @@
       "team2": "RCS NATOYE",
       "category": "DD - REGIONALE 1",
       "location": "BC COINTE A",
-      "other": ""
-    },
-    {
-      "code": "401156",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "ALL. FLEMALLE A",
-      "team2": "BC COINTE A",
-      "category": "MM - DIVISION 1",
-      "location": "ALL. FLEMALLE A",
       "other": ""
     },
     {
@@ -306,16 +286,6 @@
       "other": ""
     },
     {
-      "code": "405155",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "team1": "RBC BLEGNY B",
-      "team2": "BC COINTE B",
-      "category": "MM - DIVISION 3 B",
-      "location": "RBC BLEGNY B",
-      "other": ""
-    },
-    {
       "code": "405163",
       "date": "2026-12-19",
       "time": "21:00",
@@ -466,16 +436,6 @@
       "other": ""
     },
     {
-      "code": "409156",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "team1": "ALL. FLEMALLE C",
-      "team2": "BC COINTE C",
-      "category": "MM - DIVISION 4 C",
-      "location": "ALL. FLEMALLE C",
-      "other": ""
-    },
-    {
       "code": "409162",
       "date": "2026-12-20",
       "time": "11:00",
@@ -596,16 +556,6 @@
       "other": ""
     },
     {
-      "code": "522154",
-      "date": "2026-12-13",
-      "time": "9:00",
-      "team1": "ROYAL BC WANZE A",
-      "team2": "BC COINTE A",
-      "category": "U 10 - MM C",
-      "location": "ROYAL BC WANZE A",
-      "other": ""
-    },
-    {
       "code": "522165",
       "date": "2026-12-19",
       "time": "9:00",
@@ -716,16 +666,6 @@
       "other": ""
     },
     {
-      "code": "525152",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "ROYAL HERVE-BATTICE D",
-      "team2": "BC COINTE B",
-      "category": "U 10 - MM F",
-      "location": "ROYAL HERVE-BATTICE D",
-      "other": ""
-    },
-    {
       "code": "525162",
       "date": "2026-12-19",
       "time": "9:00",
@@ -823,16 +763,6 @@
       "team2": "BC COINTE B",
       "category": "U 10 - MM F",
       "location": "RBC ALLEUR A",
-      "other": ""
-    },
-    {
-      "code": "527152",
-      "date": "2026-12-12",
-      "time": "11:30",
-      "team1": "BC COINTE C",
-      "team2": "BC CRISNEE",
-      "category": "U 10 - MM H",
-      "location": "BC COINTE C",
       "other": ""
     },
     {
@@ -943,16 +873,6 @@
       "team2": "RBC ALLEUR B",
       "category": "U 10 - MM H",
       "location": "BC COINTE C",
-      "other": ""
-    },
-    {
-      "code": "502152",
-      "date": "2026-12-12",
-      "time": "11:30",
-      "team1": "BC COINTE A",
-      "team2": "COLLEGE S LOUIS A",
-      "category": "U 12 - MM C",
-      "location": "BC COINTE A",
       "other": ""
     },
     {
@@ -1073,16 +993,6 @@
       "team2": "ROYAL HERVE-BATTICE C",
       "category": "U 12 - MM C",
       "location": "BC COINTE A",
-      "other": ""
-    },
-    {
-      "code": "505152",
-      "date": "2026-12-12",
-      "time": "13:30",
-      "team1": "BC BELLEFLAMME C",
-      "team2": "BC COINTE B",
-      "category": "U 12 - MM F",
-      "location": "BC BELLEFLAMME C",
       "other": ""
     },
     {
@@ -1273,16 +1183,6 @@
       "team2": "BC COINTE",
       "category": "U 14 - DD B",
       "location": "RBC AUBEL",
-      "other": ""
-    },
-    {
-      "code": "481152",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "RB TILFF A",
-      "team2": "BC COINTE A",
-      "category": "U 14 - ELITES MM B",
-      "location": "RB TILFF A",
       "other": ""
     },
     {
@@ -1586,16 +1486,6 @@
       "other": ""
     },
     {
-      "code": "420157",
-      "date": "2026-12-12",
-      "time": "16:30",
-      "team1": "HENRI-CHAPELLE",
-      "team2": "BC COINTE",
-      "category": "U 21 - MM",
-      "location": "HENRI-CHAPELLE",
-      "other": ""
-    },
-    {
       "code": "420162",
       "date": "2026-12-20",
       "time": "13:00",
@@ -1746,16 +1636,6 @@
       "other": ""
     },
     {
-      "code": "551152",
-      "date": "2026-12-12",
-      "time": "10:15",
-      "team1": "BC COINTE B",
-      "team2": "PEPINSTER EAST BELG B",
-      "category": "U 7 - MM B",
-      "location": "BC COINTE B",
-      "other": ""
-    },
-    {
       "code": "551166",
       "date": "2026-12-19",
       "time": "11:30",
@@ -1866,16 +1746,6 @@
       "other": ""
     },
     {
-      "code": "552152",
-      "date": "2026-12-13",
-      "time": "10:30",
-      "team1": "ROYAL BC WANZE",
-      "team2": "BC COINTE A",
-      "category": "U 7 - MM C",
-      "location": "ROYAL BC WANZE",
-      "other": ""
-    },
-    {
       "code": "552196",
       "date": "2027-01-10",
       "time": "10:30",
@@ -1963,16 +1833,6 @@
       "team2": "ABC WAREMME A",
       "category": "U 7 - MM C",
       "location": "BC COINTE A",
-      "other": ""
-    },
-    {
-      "code": "544152",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "HANNUT BC A",
-      "team2": "BC COINTE A",
-      "category": "U 8 - MM E",
-      "location": "HANNUT BC A",
       "other": ""
     },
     {
@@ -2073,16 +1933,6 @@
       "team2": "BC VERLAINE",
       "category": "U 8 - MM E",
       "location": "BC COINTE A",
-      "other": ""
-    },
-    {
-      "code": "545152",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "HANNUT BC B",
-      "team2": "BC COINTE B",
-      "category": "U 8 - MM F",
-      "location": "HANNUT BC B",
       "other": ""
     },
     {

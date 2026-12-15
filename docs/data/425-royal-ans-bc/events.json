@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "415155",
-      "date": "2026-12-13",
-      "time": "17:30",
-      "team1": "BC VERLAINE A",
-      "team2": "ROYAL ANS BC",
-      "category": "DD - DIVISION 2 B",
-      "location": "BC VERLAINE A",
-      "other": ""
-    },
-    {
       "code": "415163",
       "date": "2026-12-20",
       "time": "15:00",
@@ -51,6 +41,16 @@
       "time": "20:00",
       "team1": "ROYAL ANS BC",
       "team2": "R 4A AYWAILLE-HAMOIR A",
+      "category": "DD - DIVISION 2 B",
+      "location": "ROYAL ANS BC",
+      "other": ""
+    },
+    {
+      "code": "415123",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "team1": "ROYAL ANS BC",
+      "team2": "ROYAL BC WANZE",
       "category": "DD - DIVISION 2 B",
       "location": "ROYAL ANS BC",
       "other": ""
@@ -286,16 +286,6 @@
       "other": ""
     },
     {
-      "code": "412155",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "team1": "ABC WAREMME C",
-      "team2": "ROYAL ANS BC B",
-      "category": "MM - DIVISION 4 F",
-      "location": "ABC WAREMME C",
-      "other": ""
-    },
-    {
       "code": "412163",
       "date": "2026-12-19",
       "time": "20:00",
@@ -403,16 +393,6 @@
       "team2": "ROYAL ANS BC B",
       "category": "MM - DIVISION 4 F",
       "location": "BCM HERSTAL C",
-      "other": ""
-    },
-    {
-      "code": "522153",
-      "date": "2026-12-12",
-      "time": "13:30",
-      "team1": "CONDROZ MODAVE BB",
-      "team2": "ROYAL ANS BC A",
-      "category": "U 10 - MM C",
-      "location": "CONDROZ MODAVE BB",
       "other": ""
     },
     {
@@ -526,16 +506,6 @@
       "other": ""
     },
     {
-      "code": "523153",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "ROYAL ANS BC B",
-      "team2": "RBC VISE C",
-      "category": "U 10 - MM D",
-      "location": "ROYAL ANS BC B",
-      "other": ""
-    },
-    {
       "code": "523193",
       "date": "2027-01-09",
       "time": "9:00",
@@ -624,16 +594,6 @@
       "category": "U 10 - MM D",
       "location": "RB TILFF C",
       "other": ""
-    },
-    {
-      "code": "505153",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "PEPINSTER EAST BELG C",
-      "team2": "ROYAL ANS BC B",
-      "category": "U 12 - MM F",
-      "location": "PEPINSTER EAST BELG C",
-      "other": "(Ho du Paire)"
     },
     {
       "code": "505191",
@@ -736,19 +696,9 @@
       "other": ""
     },
     {
-      "code": "507154",
-      "date": "2026-12-12",
-      "time": "10:45",
-      "team1": "ROYAL ANS BC C",
-      "team2": "R HT-PRE OUGREE",
-      "category": "U 12 - MM H",
-      "location": "ROYAL ANS BC C",
-      "other": ""
-    },
-    {
       "code": "507161",
       "date": "2026-12-20",
-      "time": "15:00",
+      "time": "13:00",
       "team1": "R REN. MONTEGNEE B",
       "team2": "ROYAL ANS BC C",
       "category": "U 12 - MM H",
@@ -936,16 +886,6 @@
       "other": ""
     },
     {
-      "code": "471153",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "team1": "ROYAL ANS BC",
-      "team2": "UN HUY BASKET",
-      "category": "U 16 - PROV MM B",
-      "location": "ROYAL ANS BC",
-      "other": ""
-    },
-    {
       "code": "471165",
       "date": "2026-12-20",
       "time": "16:30",
@@ -1036,16 +976,6 @@
       "other": ""
     },
     {
-      "code": "440153",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "ROYAL ANS BC",
-      "team2": "THEUX BC",
-      "category": "U 18 - PROV MM A",
-      "location": "ROYAL ANS BC",
-      "other": ""
-    },
-    {
       "code": "440193",
       "date": "2027-01-10",
       "time": "13:00",
@@ -1133,26 +1063,6 @@
       "team2": "ROYAL ANS BC",
       "category": "U 18 - PROV MM A",
       "location": "MARCHIN BASKET",
-      "other": ""
-    },
-    {
-      "code": "420137",
-      "date": "2026-12-11",
-      "time": "19:00",
-      "team1": "R 4A AYWAILLE-HAMOIR",
-      "team2": "ROYAL ANS BC",
-      "category": "U 21 - MM",
-      "location": "R 4A AYWAILLE-HAMOIR",
-      "other": ""
-    },
-    {
-      "code": "420153",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "team1": "ROYAL ANS BC",
-      "team2": "RBC ESNEUX",
-      "category": "U 21 - MM",
-      "location": "ROYAL ANS BC",
       "other": ""
     },
     {
@@ -1293,16 +1203,6 @@
       "team2": "ROYAL ANS BC",
       "category": "U 21 - MM",
       "location": "RBC ESNEUX",
-      "other": ""
-    },
-    {
-      "code": "553155",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "ROYAL ANS BC",
-      "team2": "BC VERLAINE",
-      "category": "U 7 - MM D",
-      "location": "ROYAL ANS BC",
       "other": ""
     },
     {

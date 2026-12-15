@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "413156",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "RBC ALLEUR C",
-      "team2": "BC BELLEFLAMME B",
-      "category": "DD - DIVISION 1",
-      "location": "RBC ALLEUR C",
-      "other": ""
-    },
-    {
       "code": "413162",
       "date": "2026-12-20",
       "time": "17:00",
@@ -156,16 +146,6 @@
       "other": ""
     },
     {
-      "code": "AW105032",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "BC BELLEFLAMME A",
-      "team2": "T.E.F. KAIN",
-      "category": "DD - REGIONALE 2 A",
-      "location": "BC BELLEFLAMME A",
-      "other": ""
-    },
-    {
       "code": "AW105042",
       "date": "2026-12-19",
       "time": "19:15",
@@ -283,16 +263,6 @@
       "team2": "RB ALLIANCE ARLON",
       "category": "DD - REGIONALE 2 A",
       "location": "BC BELLEFLAMME A",
-      "other": ""
-    },
-    {
-      "code": "401153",
-      "date": "2026-12-11",
-      "time": "19:00",
-      "team1": "ESL UNITED C",
-      "team2": "BC BELLEFLAMME B",
-      "category": "MM - DIVISION 1",
-      "location": "ESL UNITED C",
       "other": ""
     },
     {
@@ -436,16 +406,6 @@
       "other": ""
     },
     {
-      "code": "402151",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "team1": "BC BELLEFLAMME C",
-      "team2": "RBC ALLEUR C",
-      "category": "MM - DIVISION 2 A",
-      "location": "BC BELLEFLAMME C",
-      "other": ""
-    },
-    {
       "code": "402165",
       "date": "2026-12-20",
       "time": "11:30",
@@ -583,16 +543,6 @@
       "team2": "RBC VISE A",
       "category": "MM - DIVISION 2 A",
       "location": "BC BELLEFLAMME C",
-      "other": ""
-    },
-    {
-      "code": "404156",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "ESL UNITED F",
-      "team2": "BC BELLEFLAMME D",
-      "category": "MM - DIVISION 3 A",
-      "location": "ESL UNITED F",
       "other": ""
     },
     {
@@ -736,16 +686,6 @@
       "other": ""
     },
     {
-      "code": "410152",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "BC BELLEFLAMME E",
-      "team2": "GIANTS BRAIVES B",
-      "category": "MM - DIVISION 4 D",
-      "location": "BC BELLEFLAMME E",
-      "other": ""
-    },
-    {
       "code": "410162",
       "date": "2026-12-20",
       "time": "17:00",
@@ -866,16 +806,6 @@
       "other": ""
     },
     {
-      "code": "411156",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "team1": "ROYAL HERVE-BATTICE C",
-      "team2": "BC BELLEFLAMME F",
-      "category": "MM - DIVISION 4 E",
-      "location": "ROYAL HERVE-BATTICE C",
-      "other": ""
-    },
-    {
       "code": "411162",
       "date": "2026-12-19",
       "time": "19:00",
@@ -993,16 +923,6 @@
       "team2": "BC BELLEFLAMME F",
       "category": "MM - DIVISION 4 E",
       "location": "R.UN.BELLAIRE C",
-      "other": ""
-    },
-    {
-      "code": "AW100210",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "team1": "BC BELLEFLAMME A",
-      "team2": "BB GEMBLOUX",
-      "category": "MM - REGIONALE 1",
-      "location": "BC BELLEFLAMME A",
       "other": ""
     },
     {
@@ -1186,16 +1106,6 @@
       "other": ""
     },
     {
-      "code": "520154",
-      "date": "2026-12-12",
-      "time": "09:00",
-      "team1": "BC BELLEFLAMME A",
-      "team2": "BC SPRIMONT A",
-      "category": "U 10 - MM A",
-      "location": "BC BELLEFLAMME A",
-      "other": ""
-    },
-    {
       "code": "520161",
       "date": "2026-12-19",
       "time": "11:00",
@@ -1228,7 +1138,7 @@
     {
       "code": "520215",
       "date": "2027-01-24",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC SPRIMONT A",
       "team2": "BC BELLEFLAMME A",
       "category": "U 10 - MM A",
@@ -1238,7 +1148,7 @@
     {
       "code": "520221",
       "date": "2027-01-30",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ROYAL SPA BC A",
       "team2": "BC BELLEFLAMME A",
       "category": "U 10 - MM A",
@@ -1248,7 +1158,7 @@
     {
       "code": "520233",
       "date": "2027-02-06",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "THEUX BC A",
       "team2": "BC BELLEFLAMME A",
       "category": "U 10 - MM A",
@@ -1258,7 +1168,7 @@
     {
       "code": "520244",
       "date": "2027-02-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "PEPINSTER EAST BELG A",
       "category": "U 10 - MM A",
@@ -1268,7 +1178,7 @@
     {
       "code": "520284",
       "date": "2027-03-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "RBC STAVELOT",
       "category": "U 10 - MM A",
@@ -1278,7 +1188,7 @@
     {
       "code": "520294",
       "date": "2027-03-21",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "ALL. FLEMALLE A",
       "category": "U 10 - MM A",
@@ -1288,7 +1198,7 @@
     {
       "code": "520324",
       "date": "2027-04-10",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "ROYAL HERVE-BATTICE A",
       "category": "U 10 - MM A",
@@ -1303,16 +1213,6 @@
       "team2": "BC BELLEFLAMME A",
       "category": "U 10 - MM A",
       "location": "RBC VISE A",
-      "other": ""
-    },
-    {
-      "code": "522152",
-      "date": "2026-12-12",
-      "time": "10:30",
-      "team1": "BC CRISNEE",
-      "team2": "BC BELLEFLAMME B",
-      "category": "U 10 - MM C",
-      "location": "BC CRISNEE",
       "other": ""
     },
     {
@@ -1368,7 +1268,7 @@
     {
       "code": "522242",
       "date": "2027-02-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME B",
       "team2": "ABC WAREMME A",
       "category": "U 10 - MM C",
@@ -1388,7 +1288,7 @@
     {
       "code": "522295",
       "date": "2027-03-20",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC COINTE A",
       "team2": "BC BELLEFLAMME B",
       "category": "U 10 - MM C",
@@ -1408,7 +1308,7 @@
     {
       "code": "522323",
       "date": "2027-04-10",
-      "time": "09:30",
+      "time": "9:30",
       "team1": "CONDROZ MODAVE BB",
       "team2": "BC BELLEFLAMME B",
       "category": "U 10 - MM C",
@@ -1458,7 +1358,7 @@
     {
       "code": "528231",
       "date": "2027-02-07",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "GIANTS BRAIVES B",
       "team2": "BC BELLEFLAMME C",
       "category": "U 10 - MM I",
@@ -1488,7 +1388,7 @@
     {
       "code": "528302",
       "date": "2027-03-27",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME C",
       "team2": "RBC ESNEUX B",
       "category": "U 10 - MM I",
@@ -1498,7 +1398,7 @@
     {
       "code": "528322",
       "date": "2027-04-10",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME C",
       "team2": "UN HUY BASKET A",
       "category": "U 10 - MM I",
@@ -1508,7 +1408,7 @@
     {
       "code": "528334",
       "date": "2027-04-17",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME B",
       "team2": "BC BELLEFLAMME C",
       "category": "U 10 - MM I",
@@ -1516,19 +1416,9 @@
       "other": ""
     },
     {
-      "code": "500154",
-      "date": "2026-12-12",
-      "time": "12:00",
-      "team1": "BC BELLEFLAMME",
-      "team2": "ETOILE JUPILLE",
-      "category": "U 12 - MM A",
-      "location": "BC BELLEFLAMME",
-      "other": ""
-    },
-    {
       "code": "500167",
       "date": "2026-12-19",
-      "time": "09:30",
+      "time": "9:30",
       "team1": "CONDROZ MODAVE BB",
       "team2": "BC BELLEFLAMME",
       "category": "U 12 - MM A",
@@ -1538,7 +1428,7 @@
     {
       "code": "500194",
       "date": "2027-01-09",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "RBC VISE A",
       "category": "U 12 - MM A",
@@ -1588,7 +1478,7 @@
     {
       "code": "500294",
       "date": "2027-03-20",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "RBC ESNEUX A",
       "category": "U 12 - MM A",
@@ -1598,7 +1488,7 @@
     {
       "code": "500303",
       "date": "2027-03-27",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "LA VILLERSOISE A",
       "team2": "BC BELLEFLAMME",
       "category": "U 12 - MM A",
@@ -1628,21 +1518,11 @@
     {
       "code": "500344",
       "date": "2027-04-24",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "ALL. FLEMALLE A",
       "category": "U 12 - MM A",
       "location": "BC BELLEFLAMME",
-      "other": ""
-    },
-    {
-      "code": "501152",
-      "date": "2026-12-12",
-      "time": "10:30",
-      "team1": "BC BELLEFLAMME B",
-      "team2": "CRISTAL SGH B",
-      "category": "U 12 - MM B",
-      "location": "BC BELLEFLAMME B",
       "other": ""
     },
     {
@@ -1688,7 +1568,7 @@
     {
       "code": "501222",
       "date": "2027-01-31",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME B",
       "team2": "UN HUY BASKET A",
       "category": "U 12 - MM B",
@@ -1773,16 +1653,6 @@
       "team2": "COLLEGE S LOUIS B",
       "category": "U 12 - MM B",
       "location": "BC BELLEFLAMME B",
-      "other": ""
-    },
-    {
-      "code": "505152",
-      "date": "2026-12-12",
-      "time": "13:30",
-      "team1": "BC BELLEFLAMME C",
-      "team2": "BC COINTE B",
-      "category": "U 12 - MM F",
-      "location": "BC BELLEFLAMME C",
       "other": ""
     },
     {
@@ -1886,16 +1756,6 @@
       "other": ""
     },
     {
-      "code": "480152",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "RABC ENSIVAL A",
-      "team2": "BC BELLEFLAMME",
-      "category": "U 14 - ELITES MM A",
-      "location": "RABC ENSIVAL A",
-      "other": ""
-    },
-    {
       "code": "480162",
       "date": "2026-12-19",
       "time": "13:00",
@@ -1908,7 +1768,7 @@
     {
       "code": "480202",
       "date": "2027-01-17",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "PEPINSTER EAST BELG A",
       "category": "U 14 - ELITES MM A",
@@ -1988,7 +1848,7 @@
     {
       "code": "480305",
       "date": "2027-03-28",
-      "time": "09:30",
+      "time": "9:30",
       "team1": "ROYAL MOSA AC 1941",
       "team2": "BC BELLEFLAMME",
       "category": "U 14 - ELITES MM A",
@@ -2006,73 +1866,13 @@
       "other": ""
     },
     {
-      "code": "AW151018",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "RBC ECLAIR",
-      "team2": "BC BELLEFLAMME",
-      "category": "U 14 - GOLD REGIONALES B",
-      "location": "RBC ECLAIR",
-      "other": ""
-    },
-    {
-      "code": "AW131016",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "team1": "SPIROU BASKET",
-      "team2": "BC BELLEFLAMME",
-      "category": "U 14 - GOLD REGIONAUX B",
-      "location": "SPIROU BASKET",
-      "other": ""
-    },
-    {
       "code": "AW154016",
       "date": "2026-12-19",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ABC WAREMME",
       "team2": "BC BELLEFLAMME",
       "category": "U 14 - SILVER REGIONALES C",
       "location": "ABC WAREMME",
-      "other": ""
-    },
-    {
-      "code": "AW149017",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "team1": "BC BELLEFLAMME",
-      "team2": "JS DOTTIGNIES",
-      "category": "U 16 - BRONZE REGIONALES B",
-      "location": "BC BELLEFLAMME",
-      "other": ""
-    },
-    {
-      "code": "AW144017",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "BC BELLEFLAMME",
-      "team2": "ROYAL BC CINEY",
-      "category": "U 16 - GOLD REGIONALES A",
-      "location": "BC BELLEFLAMME",
-      "other": ""
-    },
-    {
-      "code": "AW126018",
-      "date": "2026-12-12",
-      "time": "10:45",
-      "team1": "RBC ALLEUR",
-      "team2": "BC BELLEFLAMME",
-      "category": "U 16 - SILVER REGIONAUX D",
-      "location": "RBC ALLEUR",
-      "other": ""
-    },
-    {
-      "code": "430152",
-      "date": "2026-12-13",
-      "time": "09:00",
-      "team1": "BC BELLEFLAMME B",
-      "team2": "R 4A AYWAILLE-HAMOIR",
-      "category": "U 18 - ELITES MM A",
-      "location": "BC BELLEFLAMME B",
       "other": ""
     },
     {
@@ -2183,16 +1983,6 @@
       "team2": "BC BELLEFLAMME B",
       "category": "U 18 - ELITES MM A",
       "location": "CRISTAL SGH",
-      "other": ""
-    },
-    {
-      "code": "431151",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "BC BELLEFLAMME A",
-      "team2": "RABC ENSIVAL",
-      "category": "U 18 - ELITES MM B",
-      "location": "BC BELLEFLAMME A",
       "other": ""
     },
     {
@@ -2316,16 +2106,6 @@
       "other": ""
     },
     {
-      "code": "AW142022",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "BC BELLEFLAMME",
-      "team2": "BBC LIBRAMONT",
-      "category": "U 19 - SILVER REGIONALES B",
-      "location": "BC BELLEFLAMME",
-      "other": ""
-    },
-    {
       "code": "AW142041",
       "date": "2026-12-20",
       "time": "11:00",
@@ -2338,7 +2118,7 @@
     {
       "code": "551164",
       "date": "2026-12-19",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME B",
       "team2": "ALL. FLEMALLE",
       "category": "U 7 - MM B",
@@ -2348,7 +2128,7 @@
     {
       "code": "551195",
       "date": "2027-01-09",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "RBC BLEGNY",
       "team2": "BC BELLEFLAMME B",
       "category": "U 7 - MM B",
@@ -2358,7 +2138,7 @@
     {
       "code": "551204",
       "date": "2027-01-16",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME B",
       "team2": "CRISTAL SGH B",
       "category": "U 7 - MM B",
@@ -2368,7 +2148,7 @@
     {
       "code": "551224",
       "date": "2027-01-30",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME B",
       "team2": "RBC VISE B",
       "category": "U 7 - MM B",
@@ -2378,7 +2158,7 @@
     {
       "code": "551234",
       "date": "2027-02-06",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME B",
       "team2": "RBC ALLEUR",
       "category": "U 7 - MM B",
@@ -2408,7 +2188,7 @@
     {
       "code": "551296",
       "date": "2027-03-21",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "HENRI-CHAPELLE B",
       "team2": "BC BELLEFLAMME B",
       "category": "U 7 - MM B",
@@ -2418,7 +2198,7 @@
     {
       "code": "551304",
       "date": "2027-03-27",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME B",
       "team2": "ROYAL HERVE-BATTICE A",
       "category": "U 7 - MM B",
@@ -2438,7 +2218,7 @@
     {
       "code": "551334",
       "date": "2027-04-17",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME B",
       "team2": "BC COINTE B",
       "category": "U 7 - MM B",
@@ -2446,19 +2226,9 @@
       "other": ""
     },
     {
-      "code": "552155",
-      "date": "2026-12-13",
-      "time": "09:30",
-      "team1": "RB TILFF",
-      "team2": "BC BELLEFLAMME A",
-      "category": "U 7 - MM C",
-      "location": "RB TILFF",
-      "other": ""
-    },
-    {
       "code": "552164",
       "date": "2026-12-19",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "RBC HANEFFE B",
       "category": "U 7 - MM C",
@@ -2468,7 +2238,7 @@
     {
       "code": "552195",
       "date": "2027-01-09",
-      "time": "09:30",
+      "time": "9:30",
       "team1": "CRISTAL SGH A",
       "team2": "BC BELLEFLAMME A",
       "category": "U 7 - MM C",
@@ -2478,7 +2248,7 @@
     {
       "code": "552204",
       "date": "2027-01-16",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "ABC WAREMME A",
       "category": "U 7 - MM C",
@@ -2488,7 +2258,7 @@
     {
       "code": "552214",
       "date": "2027-01-23",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "RB TILFF",
       "category": "U 7 - MM C",
@@ -2498,7 +2268,7 @@
     {
       "code": "552224",
       "date": "2027-01-30",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "RBC AWANS",
       "category": "U 7 - MM C",
@@ -2528,7 +2298,7 @@
     {
       "code": "552304",
       "date": "2027-03-27",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "ROYAL BC NINANE A",
       "category": "U 7 - MM C",
@@ -2548,7 +2318,7 @@
     {
       "code": "552334",
       "date": "2027-04-17",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME A",
       "team2": "ROYAL BC WANZE",
       "category": "U 7 - MM C",
@@ -2556,19 +2326,9 @@
       "other": ""
     },
     {
-      "code": "542155",
-      "date": "2026-12-13",
-      "time": "09:30",
-      "team1": "RB TILFF A",
-      "team2": "BC BELLEFLAMME",
-      "category": "U 8 - MM C",
-      "location": "RB TILFF A",
-      "other": ""
-    },
-    {
       "code": "542164",
       "date": "2026-12-19",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "ROYAL HERVE-BATTICE B",
       "category": "U 8 - MM C",
@@ -2578,7 +2338,7 @@
     {
       "code": "542195",
       "date": "2027-01-09",
-      "time": "09:30",
+      "time": "9:30",
       "team1": "CRISTAL SGH A",
       "team2": "BC BELLEFLAMME",
       "category": "U 8 - MM C",
@@ -2588,7 +2348,7 @@
     {
       "code": "542204",
       "date": "2027-01-16",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "ABC WAREMME A",
       "category": "U 8 - MM C",
@@ -2598,7 +2358,7 @@
     {
       "code": "542214",
       "date": "2027-01-23",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "RB TILFF A",
       "category": "U 8 - MM C",
@@ -2608,7 +2368,7 @@
     {
       "code": "542224",
       "date": "2027-01-30",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "RBC AWANS",
       "category": "U 8 - MM C",
@@ -2618,7 +2378,7 @@
     {
       "code": "542234",
       "date": "2027-02-06",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "ROYAL ANS BC",
       "category": "U 8 - MM C",
@@ -2628,7 +2388,7 @@
     {
       "code": "542242",
       "date": "2027-02-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ROYAL BC NINANE",
       "team2": "BC BELLEFLAMME",
       "category": "U 8 - MM C",
@@ -2638,7 +2398,7 @@
     {
       "code": "542281",
       "date": "2027-03-13",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "ROYAL HERVE-BATTICE B",
       "team2": "BC BELLEFLAMME",
       "category": "U 8 - MM C",
@@ -2658,7 +2418,7 @@
     {
       "code": "542334",
       "date": "2027-04-17",
-      "time": "09:00",
+      "time": "9:00",
       "team1": "BC BELLEFLAMME",
       "team2": "BC CRISNEE",
       "category": "U 8 - MM C",

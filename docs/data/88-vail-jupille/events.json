@@ -26,6 +26,16 @@
       "other": "(IPES)"
     },
     {
+      "code": "416154",
+      "date": "2027-01-03",
+      "time": "16:00",
+      "team1": "VAIL. JUPILLE",
+      "team2": "BC VERLAINE B",
+      "category": "DD - DIVISION 3 A",
+      "location": "VAIL. JUPILLE",
+      "other": ""
+    },
+    {
       "code": "416194",
       "date": "2027-01-10",
       "time": "12:00",
@@ -133,16 +143,6 @@
       "team2": "UN HUY BASKET C",
       "category": "DD - DIVISION 3 A",
       "location": "VAIL. JUPILLE",
-      "other": ""
-    },
-    {
-      "code": "402154",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "team1": "VAIL. JUPILLE A",
-      "team2": "RABC ENSIVAL A",
-      "category": "MM - DIVISION 2 A",
-      "location": "VAIL. JUPILLE A",
       "other": ""
     },
     {
@@ -296,6 +296,16 @@
       "other": ""
     },
     {
+      "code": "404154",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "VAIL. JUPILLE B",
+      "team2": "ETOILE JUPILLE B",
+      "category": "MM - DIVISION 3 A",
+      "location": "VAIL. JUPILLE B",
+      "other": ""
+    },
+    {
       "code": "404194",
       "date": "2027-01-09",
       "time": "19:00",
@@ -426,16 +436,6 @@
       "other": ""
     },
     {
-      "code": "411154",
-      "date": "2026-12-13",
-      "time": "12:00",
-      "team1": "VAIL. JUPILLE C",
-      "team2": "PRAYON TROOZ C",
-      "category": "MM - DIVISION 4 E",
-      "location": "VAIL. JUPILLE C",
-      "other": ""
-    },
-    {
       "code": "411167",
       "date": "2026-12-19",
       "time": "19:00",
@@ -556,16 +556,6 @@
       "other": ""
     },
     {
-      "code": "524154",
-      "date": "2026-12-12",
-      "time": "11:30",
-      "team1": "VAIL. JUPILLE",
-      "team2": "RBC DISON-ANDRIMONT B",
-      "category": "U 10 - MM E",
-      "location": "VAIL. JUPILLE",
-      "other": ""
-    },
-    {
       "code": "524161",
       "date": "2026-12-20",
       "time": "13:00",
@@ -663,16 +653,6 @@
       "team2": "VAIL. JUPILLE",
       "category": "U 10 - MM E",
       "location": "ROYAL BC NINANE B",
-      "other": ""
-    },
-    {
-      "code": "501154",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "team1": "VAIL. JUPILLE",
-      "team2": "ETOILE JUPILLE B",
-      "category": "U 12 - MM B",
-      "location": "VAIL. JUPILLE",
       "other": ""
     },
     {
@@ -806,16 +786,6 @@
       "other": ""
     },
     {
-      "code": "490154",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "VAIL. JUPILLE",
-      "team2": "CRISTAL SGH B",
-      "category": "U 14 - PROV MM A",
-      "location": "VAIL. JUPILLE",
-      "other": ""
-    },
-    {
       "code": "490194",
       "date": "2027-01-09",
       "time": "13:00",
@@ -838,12 +808,12 @@
     {
       "code": "490215",
       "date": "2027-01-23",
-      "time": "17:00",
+      "time": "11:00",
       "team1": "CRISTAL SGH B",
       "team2": "VAIL. JUPILLE",
       "category": "U 14 - PROV MM A",
       "location": "CRISTAL SGH B",
-      "other": ""
+      "other": "(Ho 18 Bonniers GH)"
     },
     {
       "code": "490233",
@@ -892,16 +862,6 @@
       "team1": "VAIL. JUPILLE",
       "team2": "RABC ENSIVAL B",
       "category": "U 14 - PROV MM A",
-      "location": "VAIL. JUPILLE",
-      "other": ""
-    },
-    {
-      "code": "471154",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "VAIL. JUPILLE",
-      "team2": "MARCHIN BASKET",
-      "category": "U 16 - PROV MM B",
       "location": "VAIL. JUPILLE",
       "other": ""
     },
@@ -986,16 +946,6 @@
       "other": ""
     },
     {
-      "code": "430154",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "VAIL. JUPILLE",
-      "team2": "ORP JAUCHE",
-      "category": "U 18 - ELITES MM A",
-      "location": "VAIL. JUPILLE",
-      "other": ""
-    },
-    {
       "code": "430194",
       "date": "2027-01-09",
       "time": "17:00",
@@ -1026,16 +976,6 @@
       "other": ""
     },
     {
-      "code": "430233",
-      "date": "2027-02-06",
-      "time": "15:00",
-      "team1": "BC VERVIERS B",
-      "team2": "VAIL. JUPILLE",
-      "category": "U 18 - ELITES MM A",
-      "location": "BC VERVIERS B",
-      "other": ""
-    },
-    {
       "code": "430244",
       "date": "2027-02-13",
       "time": "17:00",
@@ -1043,6 +983,16 @@
       "team2": "BC BELLEFLAMME B",
       "category": "U 18 - ELITES MM A",
       "location": "VAIL. JUPILLE",
+      "other": ""
+    },
+    {
+      "code": "430233",
+      "date": "2027-02-20",
+      "time": "13:00",
+      "team1": "BC VERVIERS B",
+      "team2": "VAIL. JUPILLE",
+      "category": "U 18 - ELITES MM A",
+      "location": "BC VERVIERS B",
       "other": ""
     },
     {
@@ -1094,16 +1044,6 @@
       "category": "U 18 - ELITES MM A",
       "location": "R 4A AYWAILLE-HAMOIR",
       "other": "(HO Hamoir)"
-    },
-    {
-      "code": "550154",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "team1": "VAIL. JUPILLE",
-      "team2": "RBC VISE A",
-      "category": "U 7 - MM A",
-      "location": "VAIL. JUPILLE",
-      "other": ""
     },
     {
       "code": "550161",
@@ -1203,16 +1143,6 @@
       "team2": "VAIL. JUPILLE",
       "category": "U 7 - MM A",
       "location": "PEPINSTER EAST BELG A",
-      "other": ""
-    },
-    {
-      "code": "540154",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "team1": "VAIL. JUPILLE A",
-      "team2": "RBC BLEGNY",
-      "category": "U 8 - MM A",
-      "location": "VAIL. JUPILLE A",
       "other": ""
     },
     {
@@ -1323,16 +1253,6 @@
       "team2": "VAIL. JUPILLE A",
       "category": "U 8 - MM A",
       "location": "PEPINSTER EAST BELG A",
-      "other": ""
-    },
-    {
-      "code": "543151",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "VAIL. JUPILLE B",
-      "team2": "R 4A AYWAILLE-HAMOIR B",
-      "category": "U 8 - MM D",
-      "location": "VAIL. JUPILLE B",
       "other": ""
     },
     {

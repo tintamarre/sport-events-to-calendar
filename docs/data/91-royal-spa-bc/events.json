@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "418156",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "R HT-PRE OUGREE B",
-      "team2": "ROYAL SPA BC B",
-      "category": "DD - DIVISION 3 C",
-      "location": "R HT-PRE OUGREE B",
-      "other": ""
-    },
-    {
       "code": "418055",
       "date": "2026-12-16",
       "time": "20:00",
@@ -33,6 +23,16 @@
       "team2": "PRAYON TROOZ D",
       "category": "DD - DIVISION 3 C",
       "location": "ROYAL SPA BC B",
+      "other": ""
+    },
+    {
+      "code": "418144",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "RBC BLEGNY C",
+      "team2": "ROYAL SPA BC B",
+      "category": "DD - DIVISION 3 C",
+      "location": "RBC BLEGNY C",
       "other": ""
     },
     {
@@ -266,16 +266,6 @@
       "other": ""
     },
     {
-      "code": "402152",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "team1": "PEPINSTER EAST BELG C",
-      "team2": "ROYAL SPA BC C",
-      "category": "MM - DIVISION 2 A",
-      "location": "PEPINSTER EAST BELG C",
-      "other": ""
-    },
-    {
       "code": "402166",
       "date": "2026-12-20",
       "time": "14:00",
@@ -413,16 +403,6 @@
       "team2": "RABC ENSIVAL A",
       "category": "MM - DIVISION 2 A",
       "location": "ROYAL SPA BC C",
-      "other": ""
-    },
-    {
-      "code": "403151",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "team1": "ROYAL SPA BC B",
-      "team2": "BC SPRIMONT C",
-      "category": "MM - DIVISION 2 B",
-      "location": "ROYAL SPA BC B",
       "other": ""
     },
     {
@@ -566,16 +546,6 @@
       "other": ""
     },
     {
-      "code": "407151",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "team1": "ROYAL SPA BC D",
-      "team2": "R 4A AYWAILLE-HAMOIR D",
-      "category": "MM - DIVISION 4 A",
-      "location": "ROYAL SPA BC D",
-      "other": ""
-    },
-    {
       "code": "407165",
       "date": "2026-12-19",
       "time": "18:30",
@@ -583,6 +553,16 @@
       "team2": "ROYAL SPA BC D",
       "category": "MM - DIVISION 4 A",
       "location": "RB TILFF E",
+      "other": ""
+    },
+    {
+      "code": "407141",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "ROYAL SPA BC D",
+      "team2": "ETOILE JUPILLE D",
+      "category": "MM - DIVISION 4 A",
+      "location": "ROYAL SPA BC D",
       "other": ""
     },
     {
@@ -698,7 +678,7 @@
     {
       "code": "412165",
       "date": "2026-12-19",
-      "time": "19:30",
+      "time": "19:00",
       "team1": "BCM HERSTAL C",
       "team2": "ROYAL SPA BC E",
       "category": "MM - DIVISION 4 F",
@@ -803,16 +783,6 @@
       "team2": "ROYAL BC NINANE D",
       "category": "MM - DIVISION 4 F",
       "location": "ROYAL SPA BC E",
-      "other": ""
-    },
-    {
-      "code": "AW101078",
-      "date": "2026-12-11",
-      "time": "21:00",
-      "team1": "ROYAL SPA BC A",
-      "team2": "CHALET WOL ST PIERRE",
-      "category": "MM - REGIONALE 2 A",
-      "location": "ROYAL SPA BC A",
       "other": ""
     },
     {
@@ -946,16 +916,6 @@
       "other": ""
     },
     {
-      "code": "520151",
-      "date": "2026-12-13",
-      "time": "09:00",
-      "team1": "ROYAL SPA BC A",
-      "team2": "ALL. FLEMALLE A",
-      "category": "U 10 - MM A",
-      "location": "ROYAL SPA BC A",
-      "other": ""
-    },
-    {
       "code": "520164",
       "date": "2026-12-19",
       "time": "10:00",
@@ -1066,16 +1026,6 @@
       "other": ""
     },
     {
-      "code": "524151",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "ROYAL SPA BC B",
-      "team2": "BC SPRIMONT C",
-      "category": "U 10 - MM E",
-      "location": "ROYAL SPA BC B",
-      "other": ""
-    },
-    {
       "code": "524201",
       "date": "2027-01-16",
       "time": "13:00",
@@ -1166,16 +1116,6 @@
       "other": ""
     },
     {
-      "code": "525151",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "ROYAL SPA BC C",
-      "team2": "FLERON BBC",
-      "category": "U 10 - MM F",
-      "location": "ROYAL SPA BC C",
-      "other": ""
-    },
-    {
       "code": "525193",
       "date": "2027-01-09",
       "time": "16:45",
@@ -1263,16 +1203,6 @@
       "team2": "ROYAL SPA BC C",
       "category": "U 10 - MM F",
       "location": "RABC ENSIVAL B",
-      "other": ""
-    },
-    {
-      "code": "503151",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "ROYAL SPA BC",
-      "team2": "FLERON BBC",
-      "category": "U 12 - MM D",
-      "location": "ROYAL SPA BC",
       "other": ""
     },
     {
@@ -1386,16 +1316,6 @@
       "other": ""
     },
     {
-      "code": "590151",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "ROYAL SPA BC",
-      "team2": "RBC DISON-ANDRIMONT",
-      "category": "U 16 - DD A",
-      "location": "ROYAL SPA BC",
-      "other": ""
-    },
-    {
       "code": "590164",
       "date": "2026-12-19",
       "time": "13:30",
@@ -1483,16 +1403,6 @@
       "team2": "ROYAL SPA BC",
       "category": "U 16 - DD A",
       "location": "ALL. FLEMALLE C",
-      "other": ""
-    },
-    {
-      "code": "450151",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "team1": "ROYAL SPA BC A",
-      "team2": "COLLEGE S LOUIS",
-      "category": "U 16 - ELITES MM A",
-      "location": "ROYAL SPA BC A",
       "other": ""
     },
     {
@@ -1593,16 +1503,6 @@
       "team2": "ROYAL SPA BC A",
       "category": "U 16 - ELITES MM A",
       "location": "BC SPRIMONT",
-      "other": ""
-    },
-    {
-      "code": "470154",
-      "date": "2026-12-13",
-      "time": "09:00",
-      "team1": "ROYAL SPA BC B",
-      "team2": "ROYAL MOSA AC 1941",
-      "category": "U 16 - PROV MM A",
-      "location": "ROYAL SPA BC B",
       "other": ""
     },
     {
@@ -1776,16 +1676,6 @@
       "other": ""
     },
     {
-      "code": "AW143016",
-      "date": "2026-12-13",
-      "time": "12:00",
-      "team1": "ROYAL SPA BC",
-      "team2": "FLOREAL NEUFCHATEAU",
-      "category": "U 19 - BRONZE REGIONALES A",
-      "location": "ROYAL SPA BC",
-      "other": ""
-    },
-    {
       "code": "AW143015",
       "date": "2026-12-19",
       "time": "17:00",
@@ -1793,16 +1683,6 @@
       "team2": "ROYAL SPA BC",
       "category": "U 19 - BRONZE REGIONALES A",
       "location": "ALL. FLEMALLE",
-      "other": ""
-    },
-    {
-      "code": "420337",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "R 4A AYWAILLE-HAMOIR",
-      "team2": "ROYAL SPA BC",
-      "category": "U 21 - MM",
-      "location": "R 4A AYWAILLE-HAMOIR",
       "other": ""
     },
     {
@@ -1956,16 +1836,6 @@
       "other": ""
     },
     {
-      "code": "550151",
-      "date": "2026-12-13",
-      "time": "09:00",
-      "team1": "ROYAL SPA BC A",
-      "team2": "R 4A AYWAILLE-HAMOIR A",
-      "category": "U 7 - MM A",
-      "location": "ROYAL SPA BC A",
-      "other": ""
-    },
-    {
       "code": "550164",
       "date": "2026-12-19",
       "time": "09:00",
@@ -2063,16 +1933,6 @@
       "team2": "ROYAL SPA BC A",
       "category": "U 7 - MM A",
       "location": "HENRI-CHAPELLE A",
-      "other": ""
-    },
-    {
-      "code": "540151",
-      "date": "2026-12-13",
-      "time": "09:00",
-      "team1": "ROYAL SPA BC A",
-      "team2": "HENRI-CHAPELLE A",
-      "category": "U 8 - MM A",
-      "location": "ROYAL SPA BC A",
       "other": ""
     },
     {
@@ -2183,16 +2043,6 @@
       "team2": "ROYAL SPA BC A",
       "category": "U 8 - MM A",
       "location": "BBC EUPEN",
-      "other": ""
-    },
-    {
-      "code": "541151",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "team1": "ROYAL SPA BC B",
-      "team2": "RABC ENSIVAL",
-      "category": "U 8 - MM B",
-      "location": "ROYAL SPA BC B",
       "other": ""
     },
     {

@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "413151",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "ATLAS A JUPILLE A",
-      "team2": "RBC BLEGNY A",
-      "category": "DD - DIVISION 1",
-      "location": "ATLAS A JUPILLE A",
-      "other": ""
-    },
-    {
       "code": "413167",
       "date": "2026-12-19",
       "time": "18:30",
@@ -153,16 +143,6 @@
       "team2": "HENRI-CHAPELLE A",
       "category": "DD - DIVISION 1",
       "location": "RBC BLEGNY A",
-      "other": ""
-    },
-    {
-      "code": "414154",
-      "date": "2026-12-13",
-      "time": "16:00",
-      "team1": "PRAYON TROOZ B",
-      "team2": "RBC BLEGNY B",
-      "category": "DD - DIVISION 2 A",
-      "location": "PRAYON TROOZ B",
       "other": ""
     },
     {
@@ -306,6 +286,16 @@
       "other": ""
     },
     {
+      "code": "418144",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "RBC BLEGNY C",
+      "team2": "ROYAL SPA BC B",
+      "category": "DD - DIVISION 3 C",
+      "location": "RBC BLEGNY C",
+      "other": ""
+    },
+    {
       "code": "418194",
       "date": "2027-01-09",
       "time": "19:00",
@@ -393,16 +383,6 @@
       "team2": "RBC BLEGNY C",
       "category": "DD - DIVISION 3 C",
       "location": "ROYAL BC NINANE B",
-      "other": ""
-    },
-    {
-      "code": "405155",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "team1": "RBC BLEGNY B",
-      "team2": "BC COINTE B",
-      "category": "MM - DIVISION 3 B",
-      "location": "RBC BLEGNY B",
       "other": ""
     },
     {
@@ -546,16 +526,6 @@
       "other": ""
     },
     {
-      "code": "406153",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "team1": "RABC ENSIVAL C",
-      "team2": "RBC BLEGNY A",
-      "category": "MM - DIVISION 3 C",
-      "location": "RABC ENSIVAL C",
-      "other": ""
-    },
-    {
       "code": "406165",
       "date": "2026-12-18",
       "time": "21:00",
@@ -694,16 +664,6 @@
       "category": "MM - DIVISION 3 C",
       "location": "RBC BLEGNY A",
       "other": ""
-    },
-    {
-      "code": "410154",
-      "date": "2026-12-13",
-      "time": "17:30",
-      "team1": "CRISTAL SGH C",
-      "team2": "RBC BLEGNY C",
-      "category": "MM - DIVISION 4 D",
-      "location": "CRISTAL SGH C",
-      "other": "(Salle de Tilff)"
     },
     {
       "code": "410204",
@@ -1016,16 +976,6 @@
       "other": ""
     },
     {
-      "code": "506155",
-      "date": "2026-12-12",
-      "time": "10:45",
-      "team1": "RBC BLEGNY",
-      "team2": "RABC ENSIVAL B",
-      "category": "U 12 - MM G",
-      "location": "RBC BLEGNY",
-      "other": ""
-    },
-    {
       "code": "506205",
       "date": "2027-01-16",
       "time": "10:45",
@@ -1122,16 +1072,6 @@
       "team1": "RBC BLEGNY",
       "team2": "THEUX BC B",
       "category": "U 12 - MM G",
-      "location": "RBC BLEGNY",
-      "other": ""
-    },
-    {
-      "code": "601154",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "RBC BLEGNY",
-      "team2": "PRAYON TROOZ",
-      "category": "U 14 - DD B",
       "location": "RBC BLEGNY",
       "other": ""
     },
@@ -1236,16 +1176,6 @@
       "other": ""
     },
     {
-      "code": "491153",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "RB TILFF B",
-      "team2": "RBC BLEGNY",
-      "category": "U 14 - PROV MM B",
-      "location": "RB TILFF B",
-      "other": ""
-    },
-    {
       "code": "491163",
       "date": "2026-12-19",
       "time": "16:30",
@@ -1343,16 +1273,6 @@
       "team2": "RBC BLEGNY",
       "category": "U 14 - PROV MM B",
       "location": "BC COINTE B",
-      "other": ""
-    },
-    {
-      "code": "591154",
-      "date": "2026-12-13",
-      "time": "13:30",
-      "team1": "BC VERLAINE",
-      "team2": "RBC BLEGNY",
-      "category": "U 16 - DD B",
-      "location": "BC VERLAINE",
       "other": ""
     },
     {
@@ -1546,16 +1466,6 @@
       "other": ""
     },
     {
-      "code": "551154",
-      "date": "2026-12-12",
-      "time": "13:30",
-      "team1": "CRISTAL SGH B",
-      "team2": "RBC BLEGNY",
-      "category": "U 7 - MM B",
-      "location": "CRISTAL SGH B",
-      "other": ""
-    },
-    {
       "code": "551165",
       "date": "2026-12-19",
       "time": "9:00",
@@ -1663,16 +1573,6 @@
       "team2": "RBC BLEGNY",
       "category": "U 7 - MM B",
       "location": "ROYAL HERVE-BATTICE A",
-      "other": ""
-    },
-    {
-      "code": "540154",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "team1": "VAIL. JUPILLE A",
-      "team2": "RBC BLEGNY",
-      "category": "U 8 - MM A",
-      "location": "VAIL. JUPILLE A",
       "other": ""
     },
     {

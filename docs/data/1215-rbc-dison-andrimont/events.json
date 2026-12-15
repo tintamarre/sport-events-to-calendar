@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "414156",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "team1": "RBC DISON-ANDRIMONT A",
-      "team2": "ALL. FLEMALLE A",
-      "category": "DD - DIVISION 2 A",
-      "location": "RBC DISON-ANDRIMONT A",
-      "other": ""
-    },
-    {
       "code": "414196",
       "date": "2027-01-09",
       "time": "19:00",
@@ -28,7 +18,7 @@
     {
       "code": "414205",
       "date": "2027-01-16",
-      "time": "19:30",
+      "time": "21:00",
       "team1": "CRISTAL SGH A",
       "team2": "RBC DISON-ANDRIMONT A",
       "category": "DD - DIVISION 2 A",
@@ -146,6 +136,16 @@
       "other": ""
     },
     {
+      "code": "417151",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "RBC AWANS B",
+      "team2": "RBC DISON-ANDRIMONT B",
+      "category": "DD - DIVISION 3 B",
+      "location": "RBC AWANS B",
+      "other": ""
+    },
+    {
       "code": "417196",
       "date": "2027-01-09",
       "time": "17:00",
@@ -243,16 +243,6 @@
       "team2": "RBC DISON-ANDRIMONT B",
       "category": "DD - DIVISION 3 B",
       "location": "HENRI-CHAPELLE C",
-      "other": ""
-    },
-    {
-      "code": "403152",
-      "date": "2026-12-13",
-      "time": "13:30",
-      "team1": "HARIMALIA BC A",
-      "team2": "RBC DISON-ANDRIMONT A",
-      "category": "MM - DIVISION 2 B",
-      "location": "HARIMALIA BC A",
       "other": ""
     },
     {
@@ -406,16 +396,6 @@
       "other": ""
     },
     {
-      "code": "404152",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "HARIMALIA BC B",
-      "team2": "RBC DISON-ANDRIMONT B",
-      "category": "MM - DIVISION 3 A",
-      "location": "HARIMALIA BC B",
-      "other": ""
-    },
-    {
       "code": "404195",
       "date": "2027-01-10",
       "time": "15:00",
@@ -556,16 +536,6 @@
       "other": ""
     },
     {
-      "code": "408152",
-      "date": "2026-12-13",
-      "time": "15:30",
-      "team1": "HARIMALIA BC D",
-      "team2": "RBC DISON-ANDRIMONT C",
-      "category": "MM - DIVISION 4 B",
-      "location": "HARIMALIA BC D",
-      "other": ""
-    },
-    {
       "code": "408323",
       "date": "2026-12-19",
       "time": "18:00",
@@ -696,16 +666,6 @@
       "other": ""
     },
     {
-      "code": "524154",
-      "date": "2026-12-12",
-      "time": "11:30",
-      "team1": "VAIL. JUPILLE",
-      "team2": "RBC DISON-ANDRIMONT B",
-      "category": "U 10 - MM E",
-      "location": "VAIL. JUPILLE",
-      "other": ""
-    },
-    {
       "code": "524205",
       "date": "2027-01-16",
       "time": "9:00",
@@ -793,16 +753,6 @@
       "team2": "RBC DISON-ANDRIMONT B",
       "category": "U 10 - MM E",
       "location": "BC VERVIERS",
-      "other": ""
-    },
-    {
-      "code": "526155",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "team1": "RBC DISON-ANDRIMONT A",
-      "team2": "RBC AUBEL B",
-      "category": "U 10 - MM G",
-      "location": "RBC DISON-ANDRIMONT A",
       "other": ""
     },
     {
@@ -903,16 +853,6 @@
       "team2": "HENRI-CHAPELLE B",
       "category": "U 10 - MM G",
       "location": "RBC DISON-ANDRIMONT A",
-      "other": ""
-    },
-    {
-      "code": "505151",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "HENRI-CHAPELLE B",
-      "team2": "RBC DISON-ANDRIMONT A",
-      "category": "U 12 - MM F",
-      "location": "HENRI-CHAPELLE B",
       "other": ""
     },
     {
@@ -1226,16 +1166,6 @@
       "other": ""
     },
     {
-      "code": "491156",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "RBC DISON-ANDRIMONT",
-      "team2": "RBC AWANS B",
-      "category": "U 14 - PROV MM B",
-      "location": "RBC DISON-ANDRIMONT",
-      "other": ""
-    },
-    {
       "code": "491192",
       "date": "2027-01-09",
       "time": "15:30",
@@ -1323,16 +1253,6 @@
       "team2": "ROYAL HERVE-BATTICE",
       "category": "U 14 - PROV MM B",
       "location": "RBC DISON-ANDRIMONT",
-      "other": ""
-    },
-    {
-      "code": "590151",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "ROYAL SPA BC",
-      "team2": "RBC DISON-ANDRIMONT",
-      "category": "U 16 - DD A",
-      "location": "ROYAL SPA BC",
       "other": ""
     },
     {
@@ -1516,16 +1436,6 @@
       "other": ""
     },
     {
-      "code": "420158",
-      "date": "2026-12-13",
-      "time": "16:00",
-      "team1": "BBC EUPEN",
-      "team2": "RBC DISON-ANDRIMONT",
-      "category": "U 21 - MM",
-      "location": "BBC EUPEN",
-      "other": ""
-    },
-    {
       "code": "420196",
       "date": "2027-01-10",
       "time": "18:00",
@@ -1662,16 +1572,6 @@
       "team1": "RBC DISON-ANDRIMONT",
       "team2": "MAIL. COMBLAIN",
       "category": "U 21 - MM",
-      "location": "RBC DISON-ANDRIMONT",
-      "other": ""
-    },
-    {
-      "code": "540155",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "RBC DISON-ANDRIMONT",
-      "team2": "RBC AUBEL A",
-      "category": "U 8 - MM A",
       "location": "RBC DISON-ANDRIMONT",
       "other": ""
     },

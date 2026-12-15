@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "414151",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "team1": "ROYALE US AWANS",
-      "team2": "RBC VISE A",
-      "category": "DD - DIVISION 2 A",
-      "location": "ROYALE US AWANS",
-      "other": ""
-    },
-    {
       "code": "414167",
       "date": "2026-12-19",
       "time": "21:00",
@@ -136,6 +126,16 @@
       "other": ""
     },
     {
+      "code": "416152",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "RBC VISE B",
+      "team2": "ALL. FLEMALLE C",
+      "category": "DD - DIVISION 3 A",
+      "location": "RBC VISE B",
+      "other": ""
+    },
+    {
       "code": "416192",
       "date": "2027-01-09",
       "time": "19:00",
@@ -233,16 +233,6 @@
       "team2": "RBC VISE B",
       "category": "DD - DIVISION 3 A",
       "location": "ETOILE JUPILLE",
-      "other": ""
-    },
-    {
-      "code": "402156",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "team1": "ESL UNITED E",
-      "team2": "RBC VISE A",
-      "category": "MM - DIVISION 2 A",
-      "location": "ESL UNITED E",
       "other": ""
     },
     {
@@ -373,16 +363,6 @@
       "team2": "RBC VISE A",
       "category": "MM - DIVISION 2 A",
       "location": "BC BELLEFLAMME C",
-      "other": ""
-    },
-    {
-      "code": "403156",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "team1": "ESL UNITED D",
-      "team2": "RBC VISE B",
-      "category": "MM - DIVISION 2 B",
-      "location": "ESL UNITED D",
       "other": ""
     },
     {
@@ -523,16 +503,6 @@
       "team2": "RBC VISE B",
       "category": "MM - DIVISION 2 B",
       "location": "ROYAL SPA BC B",
-      "other": ""
-    },
-    {
-      "code": "405157",
-      "date": "2026-12-12",
-      "time": "18:30",
-      "team1": "RB UNION LIEGE B",
-      "team2": "RBC VISE C",
-      "category": "MM - DIVISION 3 B",
-      "location": "RB UNION LIEGE B",
       "other": ""
     },
     {
@@ -796,16 +766,6 @@
       "other": ""
     },
     {
-      "code": "520152",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "PEPINSTER EAST BELG A",
-      "team2": "RBC VISE A",
-      "category": "U 10 - MM A",
-      "location": "PEPINSTER EAST BELG A",
-      "other": "(Ho du Paire)"
-    },
-    {
       "code": "520162",
       "date": "2026-12-19",
       "time": "9:00",
@@ -916,16 +876,6 @@
       "other": ""
     },
     {
-      "code": "523153",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "ROYAL ANS BC B",
-      "team2": "RBC VISE C",
-      "category": "U 10 - MM D",
-      "location": "ROYAL ANS BC B",
-      "other": ""
-    },
-    {
       "code": "523163",
       "date": "2026-12-20",
       "time": "13:30",
@@ -1026,16 +976,6 @@
       "other": ""
     },
     {
-      "code": "525153",
-      "date": "2026-12-12",
-      "time": "16:30",
-      "team1": "RBC ALLEUR A",
-      "team2": "RBC VISE B",
-      "category": "U 10 - MM F",
-      "location": "RBC ALLEUR A",
-      "other": ""
-    },
-    {
       "code": "525163",
       "date": "2026-12-20",
       "time": "12:00",
@@ -1098,7 +1038,7 @@
     {
       "code": "525285",
       "date": "2027-03-13",
-      "time": "9:30",
+      "time": "11:00",
       "team1": "CRISTAL SGH D",
       "team2": "RBC VISE B",
       "category": "U 10 - MM F",
@@ -1123,16 +1063,6 @@
       "team2": "RBC BLEGNY B",
       "category": "U 10 - MM F",
       "location": "RBC VISE B",
-      "other": ""
-    },
-    {
-      "code": "500153",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "LA VILLERSOISE A",
-      "team2": "RBC VISE A",
-      "category": "U 12 - MM A",
-      "location": "LA VILLERSOISE A",
       "other": ""
     },
     {
@@ -1256,16 +1186,6 @@
       "other": ""
     },
     {
-      "code": "503152",
-      "date": "2026-12-13",
-      "time": "9:00",
-      "team1": "HARIMALIA BC A",
-      "team2": "RBC VISE B",
-      "category": "U 12 - MM D",
-      "location": "HARIMALIA BC A",
-      "other": ""
-    },
-    {
       "code": "503196",
       "date": "2027-01-10",
       "time": "12:00",
@@ -1338,12 +1258,12 @@
     {
       "code": "503305",
       "date": "2027-03-27",
-      "time": "11:30",
+      "time": "11:00",
       "team1": "CRISTAL SGH D",
       "team2": "RBC VISE B",
       "category": "U 12 - MM D",
       "location": "CRISTAL SGH D",
-      "other": ""
+      "other": "(Ho 18 bonniers GH)"
     },
     {
       "code": "503323",
@@ -1363,16 +1283,6 @@
       "team2": "GIANTS BRAIVES B",
       "category": "U 12 - MM D",
       "location": "RBC VISE B",
-      "other": ""
-    },
-    {
-      "code": "480153",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "RBC VISE A",
-      "team2": "BC SPRIMONT B",
-      "category": "U 14 - ELITES MM A",
-      "location": "RBC VISE A",
       "other": ""
     },
     {
@@ -1586,26 +1496,6 @@
       "other": ""
     },
     {
-      "code": "AW132016",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "team1": "RE PONT-DE-LOUP",
-      "team2": "RBC VISE",
-      "category": "U 14 - SILVER REGIONAUX A",
-      "location": "RE PONT-DE-LOUP",
-      "other": ""
-    },
-    {
-      "code": "591153",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "UN HUY BASKET",
-      "team2": "RBC VISE",
-      "category": "U 16 - DD B",
-      "location": "UN HUY BASKET",
-      "other": ""
-    },
-    {
       "code": "591163",
       "date": "2026-12-19",
       "time": "15:00",
@@ -1693,16 +1583,6 @@
       "team2": "RBC VISE",
       "category": "U 16 - DD B",
       "location": "BC VERLAINE",
-      "other": ""
-    },
-    {
-      "code": "450154",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "RBC VISE",
-      "team2": "PEPINSTER EAST BELG A",
-      "category": "U 16 - ELITES MM A",
-      "location": "RBC VISE",
       "other": ""
     },
     {
@@ -1816,26 +1696,6 @@
       "other": ""
     },
     {
-      "code": "AW124017",
-      "date": "2026-12-12",
-      "time": "15:30",
-      "team1": "ASTE KAIN",
-      "team2": "RBC VISE",
-      "category": "U 16 - SILVER REGIONAUX B",
-      "location": "ASTE KAIN",
-      "other": ""
-    },
-    {
-      "code": "441154",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "RBC VISE",
-      "team2": "UN HUY BASKET",
-      "category": "U 18 - PROV MM B",
-      "location": "RBC VISE",
-      "other": ""
-    },
-    {
       "code": "441194",
       "date": "2027-01-09",
       "time": "13:00",
@@ -1933,26 +1793,6 @@
       "team2": "RBC VISE",
       "category": "U 18 - PROV MM B",
       "location": "ALL. FLEMALLE B",
-      "other": ""
-    },
-    {
-      "code": "AW115017",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "ASTE KAIN",
-      "team2": "RBC VISE",
-      "category": "U 18 - SILVER REGIONAUX A",
-      "location": "ASTE KAIN",
-      "other": ""
-    },
-    {
-      "code": "580152",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "RBC VISE",
-      "team2": "RBC AUBEL",
-      "category": "U 19 - DD",
-      "location": "RBC VISE",
       "other": ""
     },
     {
@@ -2116,26 +1956,6 @@
       "other": ""
     },
     {
-      "code": "AW109017",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "BC RANSART CHARLEROI",
-      "team2": "RBC VISE",
-      "category": "U 21 - SILVER REGIONAUX A",
-      "location": "BC RANSART CHARLEROI",
-      "other": ""
-    },
-    {
-      "code": "550154",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "team1": "VAIL. JUPILLE",
-      "team2": "RBC VISE A",
-      "category": "U 7 - MM A",
-      "location": "VAIL. JUPILLE",
-      "other": ""
-    },
-    {
       "code": "550165",
       "date": "2026-12-20",
       "time": "9:00",
@@ -2246,16 +2066,6 @@
       "other": ""
     },
     {
-      "code": "551156",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "HENRI-CHAPELLE B",
-      "team2": "RBC VISE B",
-      "category": "U 7 - MM B",
-      "location": "HENRI-CHAPELLE B",
-      "other": ""
-    },
-    {
       "code": "551161",
       "date": "2026-12-20",
       "time": "10:45",
@@ -2363,16 +2173,6 @@
       "team2": "R 4A AYWAILLE-HAMOIR B",
       "category": "U 7 - MM B",
       "location": "RBC VISE B",
-      "other": ""
-    },
-    {
-      "code": "541154",
-      "date": "2026-12-12",
-      "time": "13:30",
-      "team1": "CRISTAL SGH B",
-      "team2": "RBC VISE",
-      "category": "U 8 - MM B",
-      "location": "CRISTAL SGH B",
       "other": ""
     },
     {

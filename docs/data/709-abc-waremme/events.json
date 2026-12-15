@@ -16,16 +16,6 @@
       "other": ""
     },
     {
-      "code": "413155",
-      "date": "2026-12-13",
-      "time": "16:00",
-      "team1": "ABC WAREMME A",
-      "team2": "R.UN.BELLAIRE A",
-      "category": "DD - DIVISION 1",
-      "location": "ABC WAREMME A",
-      "other": "(Coll Ste Croix - Hannut)"
-    },
-    {
       "code": "413161",
       "date": "2026-12-20",
       "time": "11:00",
@@ -296,16 +286,6 @@
       "other": ""
     },
     {
-      "code": "417154",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "team1": "MAIL. COMBLAIN",
-      "team2": "ABC WAREMME C",
-      "category": "DD - DIVISION 3 B",
-      "location": "MAIL. COMBLAIN",
-      "other": ""
-    },
-    {
       "code": "417161",
       "date": "2026-12-19",
       "time": "20:30",
@@ -423,16 +403,6 @@
       "team2": "ABC WAREMME C",
       "category": "DD - DIVISION 3 B",
       "location": "ATLAS A JUPILLE B",
-      "other": ""
-    },
-    {
-      "code": "401155",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "team1": "ABC WAREMME A",
-      "team2": "THEUX BC A",
-      "category": "MM - DIVISION 1",
-      "location": "ABC WAREMME A",
       "other": ""
     },
     {
@@ -576,16 +546,6 @@
       "other": ""
     },
     {
-      "code": "403153",
-      "date": "2026-12-12",
-      "time": "17:30",
-      "team1": "BC VERVIERS C",
-      "team2": "ABC WAREMME B",
-      "category": "MM - DIVISION 2 B",
-      "location": "BC VERVIERS C",
-      "other": ""
-    },
-    {
       "code": "403194",
       "date": "2027-01-09",
       "time": "18:30",
@@ -726,21 +686,21 @@
       "other": ""
     },
     {
-      "code": "409153",
-      "date": "2026-12-11",
-      "time": "20:30",
-      "team1": "RBC ALLEUR D",
-      "team2": "ABC WAREMME D",
-      "category": "MM - DIVISION 4 C",
-      "location": "RBC ALLEUR D",
-      "other": ""
-    },
-    {
       "code": "409165",
       "date": "2026-12-19",
       "time": "19:00",
       "team1": "ABC WAREMME D",
       "team2": "ROYALE US AWANS B",
+      "category": "MM - DIVISION 4 C",
+      "location": "ABC WAREMME D",
+      "other": ""
+    },
+    {
+      "code": "409125",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "ABC WAREMME D",
+      "team2": "ORP JAUCHE A",
       "category": "MM - DIVISION 4 C",
       "location": "ABC WAREMME D",
       "other": ""
@@ -856,16 +816,6 @@
       "other": ""
     },
     {
-      "code": "412155",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "team1": "ABC WAREMME C",
-      "team2": "ROYAL ANS BC B",
-      "category": "MM - DIVISION 4 F",
-      "location": "ABC WAREMME C",
-      "other": ""
-    },
-    {
       "code": "412161",
       "date": "2026-12-18",
       "time": "21:00",
@@ -973,16 +923,6 @@
       "team2": "ABC WAREMME C",
       "category": "MM - DIVISION 4 F",
       "location": "LA VILLERSOISE D",
-      "other": ""
-    },
-    {
-      "code": "522155",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "RB TILFF B",
-      "team2": "ABC WAREMME A",
-      "category": "U 10 - MM C",
-      "location": "RB TILFF B",
       "other": ""
     },
     {
@@ -1196,16 +1136,6 @@
       "other": ""
     },
     {
-      "code": "528155",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "ORP JAUCHE",
-      "team2": "ABC WAREMME B",
-      "category": "U 10 - MM I",
-      "location": "ORP JAUCHE",
-      "other": ""
-    },
-    {
       "code": "528164",
       "date": "2026-12-19",
       "time": "11:00",
@@ -1306,16 +1236,6 @@
       "other": ""
     },
     {
-      "code": "503154",
-      "date": "2026-12-13",
-      "time": "9:00",
-      "team1": "GIANTS BRAIVES B",
-      "team2": "ABC WAREMME B",
-      "category": "U 12 - MM D",
-      "location": "GIANTS BRAIVES B",
-      "other": ""
-    },
-    {
       "code": "503165",
       "date": "2026-12-19",
       "time": "11:00",
@@ -1338,12 +1258,12 @@
     {
       "code": "503205",
       "date": "2027-01-16",
-      "time": "11:30",
+      "time": "11:00",
       "team1": "CRISTAL SGH D",
       "team2": "ABC WAREMME B",
       "category": "U 12 - MM D",
       "location": "CRISTAL SGH D",
-      "other": ""
+      "other": "(Ho 18 bonniers GH)"
     },
     {
       "code": "503215",
@@ -1423,16 +1343,6 @@
       "team2": "ABC WAREMME B",
       "category": "U 12 - MM D",
       "location": "RBC HANEFFE",
-      "other": ""
-    },
-    {
-      "code": "504154",
-      "date": "2026-12-13",
-      "time": "10:30",
-      "team1": "ROYAL BC WANZE B",
-      "team2": "ABC WAREMME C",
-      "category": "U 12 - MM E",
-      "location": "ROYAL BC WANZE B",
       "other": ""
     },
     {
@@ -1558,12 +1468,12 @@
     {
       "code": "600205",
       "date": "2027-01-16",
-      "time": "13:30",
+      "time": "14:30",
       "team1": "CRISTAL SGH",
       "team2": "ABC WAREMME",
       "category": "U 14 - DD A",
       "location": "CRISTAL SGH",
-      "other": ""
+      "other": "(Ho tilf)"
     },
     {
       "code": "600226",
@@ -1623,16 +1533,6 @@
       "team2": "ABC WAREMME",
       "category": "U 14 - DD A",
       "location": "BC VERLAINE",
-      "other": ""
-    },
-    {
-      "code": "481155",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "RBC ESNEUX A",
-      "team2": "ABC WAREMME A",
-      "category": "U 14 - ELITES MM B",
-      "location": "RBC ESNEUX A",
       "other": ""
     },
     {
@@ -1746,16 +1646,6 @@
       "other": ""
     },
     {
-      "code": "490155",
-      "date": "2026-12-13",
-      "time": "11:30",
-      "team1": "RJS GRIVEGNEE",
-      "team2": "ABC WAREMME B",
-      "category": "U 14 - PROV MM A",
-      "location": "RJS GRIVEGNEE",
-      "other": ""
-    },
-    {
       "code": "490195",
       "date": "2027-01-09",
       "time": "17:00",
@@ -1846,26 +1736,6 @@
       "other": ""
     },
     {
-      "code": "AW133016",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "ABC WAREMME",
-      "team2": "R.B.C. BELGRADE",
-      "category": "U 14 - SILVER REGIONAUX B",
-      "location": "ABC WAREMME",
-      "other": ""
-    },
-    {
-      "code": "590154",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "ABC WAREMME",
-      "team2": "PRAYON TROOZ",
-      "category": "U 16 - DD A",
-      "location": "ABC WAREMME",
-      "other": ""
-    },
-    {
       "code": "590194",
       "date": "2027-01-09",
       "time": "11:00",
@@ -1943,16 +1813,6 @@
       "team2": "ALL. FLEMALLE C",
       "category": "U 16 - DD A",
       "location": "ABC WAREMME",
-      "other": ""
-    },
-    {
-      "code": "451151",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "ABC WAREMME A",
-      "team2": "RBC ALLEUR",
-      "category": "U 16 - ELITES MM B",
-      "location": "ABC WAREMME A",
       "other": ""
     },
     {
@@ -2036,16 +1896,6 @@
       "other": ""
     },
     {
-      "code": "430155",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "ABC WAREMME A",
-      "team2": "CRISTAL SGH",
-      "category": "U 18 - ELITES MM A",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
       "code": "430163",
       "date": "2026-12-19",
       "time": "15:00",
@@ -2078,12 +1928,12 @@
     {
       "code": "430214",
       "date": "2027-01-23",
-      "time": "15:00",
+      "time": "14:30",
       "team1": "CRISTAL SGH",
       "team2": "ABC WAREMME A",
       "category": "U 18 - ELITES MM A",
       "location": "CRISTAL SGH",
-      "other": ""
+      "other": "(Ho de Montegnee)"
     },
     {
       "code": "430225",
@@ -2153,16 +2003,6 @@
       "team2": "ATLAS A JUPILLE",
       "category": "U 18 - ELITES MM A",
       "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
-      "code": "431155",
-      "date": "2026-12-13",
-      "time": "12:00",
-      "team1": "RBC ESNEUX",
-      "team2": "ABC WAREMME B",
-      "category": "U 18 - ELITES MM B",
-      "location": "RBC ESNEUX",
       "other": ""
     },
     {
@@ -2283,26 +2123,6 @@
       "team2": "HARIMALIA BC",
       "category": "U 18 - ELITES MM B",
       "location": "ABC WAREMME B",
-      "other": ""
-    },
-    {
-      "code": "580158",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "ABC WAREMME A",
-      "team2": "RBC AWANS A",
-      "category": "U 19 - DD",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
-      "code": "580154",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "ROYAL BC WANZE",
-      "team2": "ABC WAREMME B",
-      "category": "U 19 - DD",
-      "location": "ROYAL BC WANZE",
       "other": ""
     },
     {
@@ -2616,16 +2436,6 @@
       "other": ""
     },
     {
-      "code": "552154",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "ABC WAREMME A",
-      "team2": "CRISTAL SGH A",
-      "category": "U 7 - MM C",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
       "code": "552161",
       "date": "2026-12-20",
       "time": "9:00",
@@ -2726,16 +2536,6 @@
       "other": ""
     },
     {
-      "code": "553154",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "ABC WAREMME B",
-      "team2": "RBC ESNEUX",
-      "category": "U 7 - MM D",
-      "location": "ABC WAREMME B",
-      "other": ""
-    },
-    {
       "code": "553161",
       "date": "2026-12-19",
       "time": "9:00",
@@ -2806,6 +2606,16 @@
       "other": ""
     },
     {
+      "code": "553154",
+      "date": "2027-02-20",
+      "time": "11:00",
+      "team1": "ABC WAREMME B",
+      "team2": "RBC ESNEUX",
+      "category": "U 7 - MM D",
+      "location": "ABC WAREMME B",
+      "other": ""
+    },
+    {
       "code": "553284",
       "date": "2027-03-13",
       "time": "9:00",
@@ -2843,16 +2653,6 @@
       "team2": "ABC WAREMME B",
       "category": "U 7 - MM D",
       "location": "ROYAL BC NINANE B",
-      "other": ""
-    },
-    {
-      "code": "542154",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "ABC WAREMME A",
-      "team2": "CRISTAL SGH A",
-      "category": "U 8 - MM C",
-      "location": "ABC WAREMME A",
       "other": ""
     },
     {
@@ -2953,16 +2753,6 @@
       "team2": "ABC WAREMME A",
       "category": "U 8 - MM C",
       "location": "ROYAL BC NINANE",
-      "other": ""
-    },
-    {
-      "code": "543154",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "ABC WAREMME B",
-      "team2": "BC SPRIMONT A",
-      "category": "U 8 - MM D",
-      "location": "ABC WAREMME B",
       "other": ""
     },
     {

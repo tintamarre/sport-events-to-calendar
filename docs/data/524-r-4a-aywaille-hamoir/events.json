@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "415157",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "R 4A AYWAILLE-HAMOIR A",
-      "team2": "RBC STAVELOT",
-      "category": "DD - DIVISION 2 B",
-      "location": "R 4A AYWAILLE-HAMOIR A",
-      "other": ""
-    },
-    {
       "code": "415164",
       "date": "2026-12-19",
       "time": "19:00",
@@ -296,26 +286,6 @@
       "other": ""
     },
     {
-      "code": "403067",
-      "date": "2026-12-11",
-      "time": "21:00",
-      "team1": "R 4A AYWAILLE-HAMOIR A",
-      "team2": "BC SPRIMONT C",
-      "category": "MM - DIVISION 2 B",
-      "location": "R 4A AYWAILLE-HAMOIR A",
-      "other": ""
-    },
-    {
-      "code": "403157",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "R 4A AYWAILLE-HAMOIR A",
-      "team2": "RBC AWANS A",
-      "category": "MM - DIVISION 2 B",
-      "location": "R 4A AYWAILLE-HAMOIR A",
-      "other": ""
-    },
-    {
       "code": "403072",
       "date": "2026-12-16",
       "time": "20:30",
@@ -323,6 +293,16 @@
       "team2": "R 4A AYWAILLE-HAMOIR A",
       "category": "MM - DIVISION 2 B",
       "location": "HARIMALIA BC A",
+      "other": ""
+    },
+    {
+      "code": "403127",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "R 4A AYWAILLE-HAMOIR A",
+      "team2": "ESL UNITED D",
+      "category": "MM - DIVISION 2 B",
+      "location": "R 4A AYWAILLE-HAMOIR A",
       "other": ""
     },
     {
@@ -466,6 +446,16 @@
       "other": ""
     },
     {
+      "code": "404157",
+      "date": "2027-01-08",
+      "time": "20:30",
+      "team1": "R 4A AYWAILLE-HAMOIR B",
+      "team2": "ROYAL HERVE-BATTICE B",
+      "category": "MM - DIVISION 3 A",
+      "location": "R 4A AYWAILLE-HAMOIR B",
+      "other": ""
+    },
+    {
       "code": "404197",
       "date": "2027-01-09",
       "time": "19:00",
@@ -596,16 +586,6 @@
       "other": ""
     },
     {
-      "code": "407151",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "team1": "ROYAL SPA BC D",
-      "team2": "R 4A AYWAILLE-HAMOIR D",
-      "category": "MM - DIVISION 4 A",
-      "location": "ROYAL SPA BC D",
-      "other": ""
-    },
-    {
       "code": "407192",
       "date": "2027-01-08",
       "time": "20:30",
@@ -724,16 +704,6 @@
       "category": "MM - DIVISION 4 A",
       "location": "R 4A AYWAILLE-HAMOIR D",
       "other": "(Hall d'Hamoir)"
-    },
-    {
-      "code": "411151",
-      "date": "2026-12-12",
-      "time": "18:00",
-      "team1": "R.UN.BELLAIRE C",
-      "team2": "R 4A AYWAILLE-HAMOIR C",
-      "category": "MM - DIVISION 4 E",
-      "location": "R.UN.BELLAIRE C",
-      "other": ""
     },
     {
       "code": "411167",
@@ -866,16 +836,6 @@
       "other": ""
     },
     {
-      "code": "522156",
-      "date": "2026-12-12",
-      "time": "10:30",
-      "team1": "R 4A AYWAILLE-HAMOIR C",
-      "team2": "LA VILLERSOISE A",
-      "category": "U 10 - MM C",
-      "location": "R 4A AYWAILLE-HAMOIR C",
-      "other": ""
-    },
-    {
       "code": "522162",
       "date": "2026-12-19",
       "time": "10:15",
@@ -986,16 +946,6 @@
       "other": ""
     },
     {
-      "code": "523156",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "R 4A AYWAILLE-HAMOIR A",
-      "team2": "R REN. MONTEGNEE",
-      "category": "U 10 - MM D",
-      "location": "R 4A AYWAILLE-HAMOIR A",
-      "other": "(ho Hamoir rue du mouli"
-    },
-    {
       "code": "523162",
       "date": "2026-12-19",
       "time": "14:00",
@@ -1094,16 +1044,6 @@
       "category": "U 10 - MM D",
       "location": "R 4A AYWAILLE-HAMOIR A",
       "other": "(ho Hamoir rue du mouli"
-    },
-    {
-      "code": "527156",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "R 4A AYWAILLE-HAMOIR B",
-      "team2": "GIANTS BRAIVES A",
-      "category": "U 10 - MM H",
-      "location": "R 4A AYWAILLE-HAMOIR B",
-      "other": "(Ho Aywaille)"
     },
     {
       "code": "527162",
@@ -1213,16 +1153,6 @@
       "team2": "R 4A AYWAILLE-HAMOIR B",
       "category": "U 10 - MM H",
       "location": "BC VERLAINE B",
-      "other": ""
-    },
-    {
-      "code": "491151",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "ROYAL HERVE-BATTICE",
-      "team2": "R 4A AYWAILLE-HAMOIR",
-      "category": "U 14 - PROV MM B",
-      "location": "ROYAL HERVE-BATTICE",
       "other": ""
     },
     {
@@ -1406,16 +1336,6 @@
       "other": "(ho Hamoir rue du mouli"
     },
     {
-      "code": "430152",
-      "date": "2026-12-13",
-      "time": "9:00",
-      "team1": "BC BELLEFLAMME B",
-      "team2": "R 4A AYWAILLE-HAMOIR",
-      "category": "U 18 - ELITES MM A",
-      "location": "BC BELLEFLAMME B",
-      "other": ""
-    },
-    {
       "code": "430162",
       "date": "2026-12-19",
       "time": "15:00",
@@ -1524,26 +1444,6 @@
       "category": "U 18 - ELITES MM A",
       "location": "R 4A AYWAILLE-HAMOIR",
       "other": "(HO Hamoir)"
-    },
-    {
-      "code": "420137",
-      "date": "2026-12-11",
-      "time": "19:00",
-      "team1": "R 4A AYWAILLE-HAMOIR",
-      "team2": "ROYAL ANS BC",
-      "category": "U 21 - MM",
-      "location": "R 4A AYWAILLE-HAMOIR",
-      "other": ""
-    },
-    {
-      "code": "420337",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "R 4A AYWAILLE-HAMOIR",
-      "team2": "ROYAL SPA BC",
-      "category": "U 21 - MM",
-      "location": "R 4A AYWAILLE-HAMOIR",
-      "other": ""
     },
     {
       "code": "420167",
@@ -1686,16 +1586,6 @@
       "other": ""
     },
     {
-      "code": "550151",
-      "date": "2026-12-13",
-      "time": "9:00",
-      "team1": "ROYAL SPA BC A",
-      "team2": "R 4A AYWAILLE-HAMOIR A",
-      "category": "U 7 - MM A",
-      "location": "ROYAL SPA BC A",
-      "other": ""
-    },
-    {
       "code": "550196",
       "date": "2027-01-09",
       "time": "11:30",
@@ -1783,16 +1673,6 @@
       "team2": "R 4A AYWAILLE-HAMOIR A",
       "category": "U 7 - MM A",
       "location": "ROYAL HERVE-BATTICE B",
-      "other": ""
-    },
-    {
-      "code": "551151",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "ALL. FLEMALLE",
-      "team2": "R 4A AYWAILLE-HAMOIR B",
-      "category": "U 7 - MM B",
-      "location": "ALL. FLEMALLE",
       "other": ""
     },
     {
@@ -1906,16 +1786,6 @@
       "other": ""
     },
     {
-      "code": "542151",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "ROYAL HERVE-BATTICE B",
-      "team2": "R 4A AYWAILLE-HAMOIR A",
-      "category": "U 8 - MM C",
-      "location": "ROYAL HERVE-BATTICE B",
-      "other": ""
-    },
-    {
       "code": "542166",
       "date": "2026-12-19",
       "time": "10:15",
@@ -2013,16 +1883,6 @@
       "team2": "R 4A AYWAILLE-HAMOIR A",
       "category": "U 8 - MM C",
       "location": "RBC AWANS",
-      "other": ""
-    },
-    {
-      "code": "543151",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "VAIL. JUPILLE B",
-      "team2": "R 4A AYWAILLE-HAMOIR B",
-      "category": "U 8 - MM D",
-      "location": "VAIL. JUPILLE B",
       "other": ""
     },
     {

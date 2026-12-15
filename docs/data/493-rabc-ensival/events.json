@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "413154",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "team1": "RBC CROATIA OUPEYE",
-      "team2": "RABC ENSIVAL",
-      "category": "DD - DIVISION 1",
-      "location": "RBC CROATIA OUPEYE",
-      "other": ""
-    },
-    {
       "code": "413164",
       "date": "2026-12-19",
       "time": "17:00",
@@ -153,16 +143,6 @@
       "team2": "RABC ENSIVAL",
       "category": "DD - DIVISION 1",
       "location": "ROYAL HERVE-BATTICE C",
-      "other": ""
-    },
-    {
-      "code": "402154",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "team1": "VAIL. JUPILLE A",
-      "team2": "RABC ENSIVAL A",
-      "category": "MM - DIVISION 2 A",
-      "location": "VAIL. JUPILLE A",
       "other": ""
     },
     {
@@ -306,16 +286,6 @@
       "other": ""
     },
     {
-      "code": "404153",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "RABC ENSIVAL B",
-      "team2": "BCM HERSTAL A",
-      "category": "MM - DIVISION 3 A",
-      "location": "RABC ENSIVAL B",
-      "other": ""
-    },
-    {
       "code": "404193",
       "date": "2027-01-09",
       "time": "19:00",
@@ -453,16 +423,6 @@
       "team2": "RABC ENSIVAL B",
       "category": "MM - DIVISION 3 A",
       "location": "ROYAL BC WANZE C",
-      "other": ""
-    },
-    {
-      "code": "406153",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "team1": "RABC ENSIVAL C",
-      "team2": "RBC BLEGNY A",
-      "category": "MM - DIVISION 3 C",
-      "location": "RABC ENSIVAL C",
       "other": ""
     },
     {
@@ -606,16 +566,6 @@
       "other": ""
     },
     {
-      "code": "407154",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "RABC ENSIVAL D",
-      "team2": "ETOILE JUPILLE D",
-      "category": "MM - DIVISION 4 A",
-      "location": "RABC ENSIVAL D",
-      "other": ""
-    },
-    {
       "code": "407194",
       "date": "2027-01-09",
       "time": "17:00",
@@ -736,16 +686,6 @@
       "other": ""
     },
     {
-      "code": "525156",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "RABC ENSIVAL B",
-      "team2": "HENRI-CHAPELLE A",
-      "category": "U 10 - MM F",
-      "location": "RABC ENSIVAL B",
-      "other": ""
-    },
-    {
       "code": "525162",
       "date": "2026-12-19",
       "time": "9:00",
@@ -798,12 +738,12 @@
     {
       "code": "525235",
       "date": "2027-02-06",
-      "time": "13:30",
+      "time": "12:00",
       "team1": "CRISTAL SGH D",
       "team2": "RABC ENSIVAL B",
       "category": "U 10 - MM F",
       "location": "CRISTAL SGH D",
-      "other": ""
+      "other": "(Ho av de la centeanaire)"
     },
     {
       "code": "525243",
@@ -936,16 +876,6 @@
       "other": ""
     },
     {
-      "code": "505156",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "RABC ENSIVAL A",
-      "team2": "R.UN.BELLAIRE",
-      "category": "U 12 - MM F",
-      "location": "RABC ENSIVAL A",
-      "other": ""
-    },
-    {
       "code": "505162",
       "date": "2026-12-19",
       "time": "10:15",
@@ -1056,16 +986,6 @@
       "other": ""
     },
     {
-      "code": "506155",
-      "date": "2026-12-12",
-      "time": "10:45",
-      "team1": "RBC BLEGNY",
-      "team2": "RABC ENSIVAL B",
-      "category": "U 12 - MM G",
-      "location": "RBC BLEGNY",
-      "other": ""
-    },
-    {
       "code": "506164",
       "date": "2026-12-19",
       "time": "13:00",
@@ -1166,16 +1086,6 @@
       "other": ""
     },
     {
-      "code": "601153",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "ROYAL HERVE-BATTICE",
-      "team2": "RABC ENSIVAL",
-      "category": "U 14 - DD B",
-      "location": "ROYAL HERVE-BATTICE",
-      "other": ""
-    },
-    {
       "code": "601191",
       "date": "2027-01-09",
       "time": "13:00",
@@ -1253,16 +1163,6 @@
       "team2": "PRAYON TROOZ",
       "category": "U 14 - DD B",
       "location": "RABC ENSIVAL",
-      "other": ""
-    },
-    {
-      "code": "480152",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "RABC ENSIVAL A",
-      "team2": "BC BELLEFLAMME",
-      "category": "U 14 - ELITES MM A",
-      "location": "RABC ENSIVAL A",
       "other": ""
     },
     {
@@ -1456,16 +1356,6 @@
       "other": ""
     },
     {
-      "code": "431151",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "BC BELLEFLAMME A",
-      "team2": "RABC ENSIVAL",
-      "category": "U 18 - ELITES MM B",
-      "location": "BC BELLEFLAMME A",
-      "other": ""
-    },
-    {
       "code": "431166",
       "date": "2026-12-19",
       "time": "15:00",
@@ -1586,16 +1476,6 @@
       "other": ""
     },
     {
-      "code": "441153",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "RBC WELKENRAEDT",
-      "team2": "RABC ENSIVAL",
-      "category": "U 18 - PROV MM B",
-      "location": "RBC WELKENRAEDT",
-      "other": ""
-    },
-    {
       "code": "441163",
       "date": "2026-12-19",
       "time": "11:00",
@@ -1617,7 +1497,7 @@
     },
     {
       "code": "441213",
-      "date": "2027-01-24",
+      "date": "2027-01-23",
       "time": "13:00",
       "team1": "RABC ENSIVAL",
       "team2": "RBC WELKENRAEDT",
@@ -1658,7 +1538,7 @@
     {
       "code": "441285",
       "date": "2027-03-13",
-      "time": "16:30",
+      "time": "10:30",
       "team1": "BCM HERSTAL",
       "team2": "RABC ENSIVAL",
       "category": "U 18 - PROV MM B",
@@ -1703,16 +1583,6 @@
       "team2": "UN HUY BASKET",
       "category": "U 18 - PROV MM B",
       "location": "RABC ENSIVAL",
-      "other": ""
-    },
-    {
-      "code": "541151",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "team1": "ROYAL SPA BC B",
-      "team2": "RABC ENSIVAL",
-      "category": "U 8 - MM B",
-      "location": "ROYAL SPA BC B",
       "other": ""
     },
     {

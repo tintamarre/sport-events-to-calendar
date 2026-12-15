@@ -16,6 +16,16 @@
       "other": "(Salle de Tilff)"
     },
     {
+      "code": "414153",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "LA VILLERSOISE A",
+      "team2": "CRISTAL SGH A",
+      "category": "DD - DIVISION 2 A",
+      "location": "LA VILLERSOISE A",
+      "other": ""
+    },
+    {
       "code": "414194",
       "date": "2027-01-10",
       "time": "14:00",
@@ -28,7 +38,7 @@
     {
       "code": "414205",
       "date": "2027-01-16",
-      "time": "19:30",
+      "time": "21:00",
       "team1": "CRISTAL SGH A",
       "team2": "RBC DISON-ANDRIMONT A",
       "category": "DD - DIVISION 2 A",
@@ -48,12 +58,12 @@
     {
       "code": "414225",
       "date": "2027-01-29",
-      "time": "20:30",
+      "time": "20:45",
       "team1": "CRISTAL SGH A",
       "team2": "BC SPRIMONT B",
       "category": "DD - DIVISION 2 A",
       "location": "CRISTAL SGH A",
-      "other": ""
+      "other": "(Tilff)"
     },
     {
       "code": "414241",
@@ -78,12 +88,12 @@
     {
       "code": "414275",
       "date": "2027-03-05",
-      "time": "20:30",
+      "time": "20:45",
       "team1": "CRISTAL SGH A",
       "team2": "PEPINSTER EAST BELG B",
       "category": "DD - DIVISION 2 A",
       "location": "CRISTAL SGH A",
-      "other": ""
+      "other": "(Tilff)"
     },
     {
       "code": "414285",
@@ -188,7 +198,7 @@
     {
       "code": "418225",
       "date": "2027-01-30",
-      "time": "17:30",
+      "time": "17:00",
       "team1": "CRISTAL SGH B",
       "team2": "ROYAL HERVE-BATTICE E",
       "category": "DD - DIVISION 3 C",
@@ -228,7 +238,7 @@
     {
       "code": "418305",
       "date": "2027-03-27",
-      "time": "17:30",
+      "time": "19:00",
       "team1": "CRISTAL SGH B",
       "team2": "ROYAL BC NINANE B",
       "category": "DD - DIVISION 3 C",
@@ -254,16 +264,6 @@
       "category": "DD - DIVISION 3 C",
       "location": "CRISTAL SGH B",
       "other": ""
-    },
-    {
-      "code": "401154",
-      "date": "2026-12-12",
-      "time": "19:30",
-      "team1": "CRISTAL SGH A",
-      "team2": "ETOILE JUPILLE A",
-      "category": "MM - DIVISION 1",
-      "location": "CRISTAL SGH A",
-      "other": "(18 Bonniers)"
     },
     {
       "code": "401194",
@@ -406,16 +406,6 @@
       "other": ""
     },
     {
-      "code": "406154",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "CRISTAL SGH B",
-      "team2": "RBC AUBEL",
-      "category": "MM - DIVISION 3 C",
-      "location": "CRISTAL SGH B",
-      "other": "(Salle de Tilff)"
-    },
-    {
       "code": "406167",
       "date": "2026-12-18",
       "time": "21:00",
@@ -424,6 +414,16 @@
       "category": "MM - DIVISION 3 C",
       "location": "RBC SANKT VITH",
       "other": ""
+    },
+    {
+      "code": "406144",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "CRISTAL SGH B",
+      "team2": "ROYAL BC NINANE C",
+      "category": "MM - DIVISION 3 C",
+      "location": "CRISTAL SGH B",
+      "other": "(Salle de la Renaissance)"
     },
     {
       "code": "406194",
@@ -456,6 +456,16 @@
       "other": ""
     },
     {
+      "code": "406154",
+      "date": "2027-01-30",
+      "time": "19:30",
+      "team1": "CRISTAL SGH B",
+      "team2": "RBC AUBEL",
+      "category": "MM - DIVISION 3 C",
+      "location": "CRISTAL SGH B",
+      "other": "(Salle de Tilff)"
+    },
+    {
       "code": "406221",
       "date": "2027-02-06",
       "time": "18:00",
@@ -468,7 +478,7 @@
     {
       "code": "406244",
       "date": "2027-02-13",
-      "time": "19:00",
+      "time": "19:30",
       "team1": "CRISTAL SGH B",
       "team2": "RBC WELKENRAEDT A",
       "category": "MM - DIVISION 3 C",
@@ -488,12 +498,12 @@
     {
       "code": "406284",
       "date": "2027-03-14",
-      "time": "13:00",
+      "time": "11:00",
       "team1": "CRISTAL SGH B",
       "team2": "BC VERVIERS D",
       "category": "MM - DIVISION 3 C",
       "location": "CRISTAL SGH B",
-      "other": ""
+      "other": "(Renaissance)"
     },
     {
       "code": "406294",
@@ -554,16 +564,6 @@
       "category": "MM - DIVISION 3 C",
       "location": "CRISTAL SGH B",
       "other": ""
-    },
-    {
-      "code": "410154",
-      "date": "2026-12-13",
-      "time": "17:30",
-      "team1": "CRISTAL SGH C",
-      "team2": "RBC BLEGNY C",
-      "category": "MM - DIVISION 4 D",
-      "location": "CRISTAL SGH C",
-      "other": "(Salle de Tilff)"
     },
     {
       "code": "410194",
@@ -696,16 +696,6 @@
       "other": ""
     },
     {
-      "code": "412154",
-      "date": "2026-12-12",
-      "time": "17:30",
-      "team1": "CRISTAL SGH D",
-      "team2": "AVENIR JUPILLE B",
-      "category": "MM - DIVISION 4 F",
-      "location": "CRISTAL SGH D",
-      "other": "(18 Bonniers)"
-    },
-    {
       "code": "412194",
       "date": "2027-01-10",
       "time": "15:00",
@@ -733,6 +723,16 @@
       "team2": "CRISTAL SGH D",
       "category": "MM - DIVISION 4 F",
       "location": "ROYAL SPA BC E",
+      "other": ""
+    },
+    {
+      "code": "412114",
+      "date": "2027-02-06",
+      "time": "21:00",
+      "team1": "CRISTAL SGH D",
+      "team2": "RBC AWANS B",
+      "category": "MM - DIVISION 4 F",
+      "location": "CRISTAL SGH D",
       "other": ""
     },
     {
@@ -803,16 +803,6 @@
       "team2": "CRISTAL SGH D",
       "category": "MM - DIVISION 4 F",
       "location": "AVENIR JUPILLE B",
-      "other": ""
-    },
-    {
-      "code": "521154",
-      "date": "2026-12-12",
-      "time": "11:30",
-      "team1": "CRISTAL SGH A",
-      "team2": "BC SPRIMONT D",
-      "category": "U 10 - MM B",
-      "location": "CRISTAL SGH A",
       "other": ""
     },
     {
@@ -948,12 +938,12 @@
     {
       "code": "525235",
       "date": "2027-02-06",
-      "time": "13:30",
+      "time": "12:00",
       "team1": "CRISTAL SGH D",
       "team2": "RABC ENSIVAL B",
       "category": "U 10 - MM F",
       "location": "CRISTAL SGH D",
-      "other": ""
+      "other": "(Ho av de la centeanaire)"
     },
     {
       "code": "525241",
@@ -968,7 +958,7 @@
     {
       "code": "525285",
       "date": "2027-03-13",
-      "time": "9:30",
+      "time": "11:00",
       "team1": "CRISTAL SGH D",
       "team2": "RBC VISE B",
       "category": "U 10 - MM F",
@@ -1008,22 +998,12 @@
     {
       "code": "525335",
       "date": "2027-04-17",
-      "time": "13:30",
+      "time": "16:00",
       "team1": "CRISTAL SGH D",
       "team2": "RBC ALLEUR A",
       "category": "U 10 - MM F",
       "location": "CRISTAL SGH D",
-      "other": ""
-    },
-    {
-      "code": "527154",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "BC VERLAINE B",
-      "team2": "CRISTAL SGH B",
-      "category": "U 10 - MM H",
-      "location": "BC VERLAINE B",
-      "other": ""
+      "other": "(Ho av de la ,centenaire)"
     },
     {
       "code": "527165",
@@ -1136,16 +1116,6 @@
       "other": ""
     },
     {
-      "code": "528156",
-      "date": "2026-12-12",
-      "time": "11:30",
-      "team1": "CRISTAL SGH C",
-      "team2": "GIANTS BRAIVES B",
-      "category": "U 10 - MM I",
-      "location": "CRISTAL SGH C",
-      "other": "(Ho 18 bonniers GH)"
-    },
-    {
       "code": "528192",
       "date": "2027-01-09",
       "time": "13:30",
@@ -1248,12 +1218,12 @@
     {
       "code": "500195",
       "date": "2027-01-09",
-      "time": "13:00",
+      "time": "11:30",
       "team1": "CRISTAL SGH A",
       "team2": "ROYAL HERVE-BATTICE A",
       "category": "U 12 - MM A",
       "location": "CRISTAL SGH A",
-      "other": ""
+      "other": "(av des 18 bonniers Gh)"
     },
     {
       "code": "500204",
@@ -1353,16 +1323,6 @@
       "team2": "CRISTAL SGH A",
       "category": "U 12 - MM A",
       "location": "LA VILLERSOISE A",
-      "other": ""
-    },
-    {
-      "code": "501152",
-      "date": "2026-12-12",
-      "time": "10:30",
-      "team1": "BC BELLEFLAMME B",
-      "team2": "CRISTAL SGH B",
-      "category": "U 12 - MM B",
-      "location": "BC BELLEFLAMME B",
       "other": ""
     },
     {
@@ -1496,16 +1456,6 @@
       "other": ""
     },
     {
-      "code": "503155",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "team1": "CRISTAL SGH D",
-      "team2": "PEPINSTER EAST BELG B",
-      "category": "U 12 - MM D",
-      "location": "CRISTAL SGH D",
-      "other": "(Ho av de la centenaire)"
-    },
-    {
       "code": "503194",
       "date": "2027-01-09",
       "time": "15:00",
@@ -1518,12 +1468,12 @@
     {
       "code": "503205",
       "date": "2027-01-16",
-      "time": "11:30",
+      "time": "11:00",
       "team1": "CRISTAL SGH D",
       "team2": "ABC WAREMME B",
       "category": "U 12 - MM D",
       "location": "CRISTAL SGH D",
-      "other": ""
+      "other": "(Ho 18 bonniers GH)"
     },
     {
       "code": "503214",
@@ -1538,12 +1488,12 @@
     {
       "code": "503225",
       "date": "2027-01-30",
-      "time": "9:30",
+      "time": "9:00",
       "team1": "CRISTAL SGH D",
       "team2": "FLERON BBC",
       "category": "U 12 - MM D",
       "location": "CRISTAL SGH D",
-      "other": ""
+      "other": "(Ho 18 Bonniers GH)"
     },
     {
       "code": "503241",
@@ -1558,12 +1508,12 @@
     {
       "code": "503285",
       "date": "2027-03-13",
-      "time": "11:30",
+      "time": "10:00",
       "team1": "CRISTAL SGH D",
       "team2": "RBC HANEFFE",
       "category": "U 12 - MM D",
       "location": "CRISTAL SGH D",
-      "other": ""
+      "other": "(Ho av de la centenaire)"
     },
     {
       "code": "503292",
@@ -1578,12 +1528,12 @@
     {
       "code": "503305",
       "date": "2027-03-27",
-      "time": "11:30",
+      "time": "11:00",
       "team1": "CRISTAL SGH D",
       "team2": "RBC VISE B",
       "category": "U 12 - MM D",
       "location": "CRISTAL SGH D",
-      "other": ""
+      "other": "(Ho 18 bonniers GH)"
     },
     {
       "code": "503321",
@@ -1598,22 +1548,12 @@
     {
       "code": "503335",
       "date": "2027-04-17",
-      "time": "11:30",
+      "time": "11:00",
       "team1": "CRISTAL SGH D",
       "team2": "RBC ALLEUR B",
       "category": "U 12 - MM D",
       "location": "CRISTAL SGH D",
-      "other": ""
-    },
-    {
-      "code": "505154",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "CRISTAL SGH C",
-      "team2": "PRAYON TROOZ B",
-      "category": "U 12 - MM F",
-      "location": "CRISTAL SGH C",
-      "other": ""
+      "other": "(Ho 18 Bonniers GH)"
     },
     {
       "code": "505161",
@@ -1726,16 +1666,6 @@
       "other": ""
     },
     {
-      "code": "600155",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "CRISTAL SGH",
-      "team2": "MAIL. COMBLAIN",
-      "category": "U 14 - DD A",
-      "location": "CRISTAL SGH",
-      "other": "(Ho Tilf)"
-    },
-    {
       "code": "600163",
       "date": "2026-12-20",
       "time": "15:00",
@@ -1748,12 +1678,12 @@
     {
       "code": "600205",
       "date": "2027-01-16",
-      "time": "13:30",
+      "time": "14:30",
       "team1": "CRISTAL SGH",
       "team2": "ABC WAREMME",
       "category": "U 14 - DD A",
       "location": "CRISTAL SGH",
-      "other": ""
+      "other": "(Ho tilf)"
     },
     {
       "code": "600214",
@@ -1778,7 +1708,7 @@
     {
       "code": "600235",
       "date": "2027-02-06",
-      "time": "11:30",
+      "time": "11:00",
       "team1": "CRISTAL SGH",
       "team2": "R HT-PRE OUGREE",
       "category": "U 14 - DD A",
@@ -1808,12 +1738,12 @@
     {
       "code": "600305",
       "date": "2027-03-27",
-      "time": "13:30",
+      "time": "12:00",
       "team1": "CRISTAL SGH",
       "team2": "R REN. MONTEGNEE",
       "category": "U 14 - DD A",
       "location": "CRISTAL SGH",
-      "other": ""
+      "other": "(Ho av de la centernaire)"
     },
     {
       "code": "600321",
@@ -1936,16 +1866,6 @@
       "other": ""
     },
     {
-      "code": "490154",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "VAIL. JUPILLE",
-      "team2": "CRISTAL SGH B",
-      "category": "U 14 - PROV MM A",
-      "location": "VAIL. JUPILLE",
-      "other": ""
-    },
-    {
       "code": "490165",
       "date": "2026-12-19",
       "time": "13:00",
@@ -1978,12 +1898,12 @@
     {
       "code": "490215",
       "date": "2027-01-23",
-      "time": "17:00",
+      "time": "11:00",
       "team1": "CRISTAL SGH B",
       "team2": "VAIL. JUPILLE",
       "category": "U 14 - PROV MM A",
       "location": "CRISTAL SGH B",
-      "other": ""
+      "other": "(Ho 18 Bonniers GH)"
     },
     {
       "code": "490226",
@@ -2036,16 +1956,6 @@
       "other": ""
     },
     {
-      "code": "590155",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "CRISTAL SGH",
-      "team2": "BCM HERSTAL",
-      "category": "U 16 - DD A",
-      "location": "CRISTAL SGH",
-      "other": "(Ho tilf)"
-    },
-    {
       "code": "590163",
       "date": "2026-12-19",
       "time": "11:00",
@@ -2068,12 +1978,12 @@
     {
       "code": "590205",
       "date": "2027-01-16",
-      "time": "15:30",
+      "time": "16:30",
       "team1": "CRISTAL SGH",
       "team2": "PRAYON TROOZ",
       "category": "U 16 - DD A",
       "location": "CRISTAL SGH",
-      "other": ""
+      "other": "(Ho Tilf)"
     },
     {
       "code": "590225",
@@ -2108,12 +2018,12 @@
     {
       "code": "590285",
       "date": "2027-03-13",
-      "time": "15:30",
+      "time": "14:30",
       "team1": "CRISTAL SGH",
       "team2": "ROYAL HERVE-BATTICE",
       "category": "U 16 - DD A",
       "location": "CRISTAL SGH",
-      "other": ""
+      "other": "(Ho tilf)"
     },
     {
       "code": "590292",
@@ -2133,16 +2043,6 @@
       "team2": "CRISTAL SGH",
       "category": "U 16 - DD A",
       "location": "ROYAL SPA BC",
-      "other": ""
-    },
-    {
-      "code": "451154",
-      "date": "2026-12-13",
-      "time": "9:00",
-      "team1": "ROYAL BC WANZE A",
-      "team2": "CRISTAL SGH A",
-      "category": "U 16 - ELITES MM B",
-      "location": "ROYAL BC WANZE A",
       "other": ""
     },
     {
@@ -2296,26 +2196,6 @@
       "other": ""
     },
     {
-      "code": "AW119016",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "CASTORS BRAINE",
-      "team2": "CRISTAL SGH",
-      "category": "U 18 - BRONZE REGIONAUX A",
-      "location": "CASTORS BRAINE",
-      "other": ""
-    },
-    {
-      "code": "430155",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "ABC WAREMME A",
-      "team2": "CRISTAL SGH",
-      "category": "U 18 - ELITES MM A",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
       "code": "430195",
       "date": "2027-01-09",
       "time": "17:00",
@@ -2338,12 +2218,12 @@
     {
       "code": "430214",
       "date": "2027-01-23",
-      "time": "15:00",
+      "time": "14:30",
       "team1": "CRISTAL SGH",
       "team2": "ABC WAREMME A",
       "category": "U 18 - ELITES MM A",
       "location": "CRISTAL SGH",
-      "other": ""
+      "other": "(Ho de Montegnee)"
     },
     {
       "code": "430224",
@@ -2413,16 +2293,6 @@
       "team2": "BC BELLEFLAMME B",
       "category": "U 18 - ELITES MM A",
       "location": "CRISTAL SGH",
-      "other": ""
-    },
-    {
-      "code": "441155",
-      "date": "2026-12-12",
-      "time": "16:30",
-      "team1": "BCM HERSTAL",
-      "team2": "CRISTAL SGH",
-      "category": "U 18 - PROV MM B",
-      "location": "BCM HERSTAL",
       "other": ""
     },
     {
@@ -2546,26 +2416,6 @@
       "other": ""
     },
     {
-      "code": "AW110016",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "team1": "UBCF QUAREGNON",
-      "team2": "CRISTAL SGH",
-      "category": "U 21 - SILVER REGIONAUX B",
-      "location": "UBCF QUAREGNON",
-      "other": ""
-    },
-    {
-      "code": "551154",
-      "date": "2026-12-12",
-      "time": "13:30",
-      "team1": "CRISTAL SGH B",
-      "team2": "RBC BLEGNY",
-      "category": "U 7 - MM B",
-      "location": "CRISTAL SGH B",
-      "other": ""
-    },
-    {
       "code": "551161",
       "date": "2026-12-20",
       "time": "10:45",
@@ -2676,16 +2526,6 @@
       "other": ""
     },
     {
-      "code": "552154",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "ABC WAREMME A",
-      "team2": "CRISTAL SGH A",
-      "category": "U 7 - MM C",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
       "code": "552195",
       "date": "2027-01-09",
       "time": "9:30",
@@ -2758,12 +2598,12 @@
     {
       "code": "552325",
       "date": "2027-04-10",
-      "time": "9:30",
+      "time": "10:00",
       "team1": "CRISTAL SGH A",
       "team2": "RBC AWANS",
       "category": "U 7 - MM C",
       "location": "CRISTAL SGH A",
-      "other": ""
+      "other": "(Ho av de la centenaire)"
     },
     {
       "code": "552333",
@@ -2773,16 +2613,6 @@
       "team2": "CRISTAL SGH A",
       "category": "U 7 - MM C",
       "location": "ROYAL BC NINANE A",
-      "other": ""
-    },
-    {
-      "code": "541154",
-      "date": "2026-12-12",
-      "time": "13:30",
-      "team1": "CRISTAL SGH B",
-      "team2": "RBC VISE",
-      "category": "U 8 - MM B",
-      "location": "CRISTAL SGH B",
       "other": ""
     },
     {
@@ -2893,16 +2723,6 @@
       "team2": "CRISTAL SGH B",
       "category": "U 8 - MM B",
       "location": "PEPINSTER EAST BELG B",
-      "other": ""
-    },
-    {
-      "code": "542154",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "ABC WAREMME A",
-      "team2": "CRISTAL SGH A",
-      "category": "U 8 - MM C",
-      "location": "ABC WAREMME A",
       "other": ""
     },
     {

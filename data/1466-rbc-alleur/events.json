@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "413156",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "RBC ALLEUR C",
-      "team2": "BC BELLEFLAMME B",
-      "category": "DD - DIVISION 1",
-      "location": "RBC ALLEUR C",
-      "other": ""
-    },
-    {
       "code": "413163",
       "date": "2026-12-19",
       "time": "18:00",
@@ -23,6 +13,16 @@
       "team2": "RBC ALLEUR C",
       "category": "DD - DIVISION 1",
       "location": "R.UN.BELLAIRE A",
+      "other": ""
+    },
+    {
+      "code": "413127",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "RBC ALLEUR C",
+      "team2": "BC SPRIMONT A",
+      "category": "DD - DIVISION 1",
+      "location": "RBC ALLEUR C",
       "other": ""
     },
     {
@@ -306,16 +306,6 @@
       "other": ""
     },
     {
-      "code": "AW104033",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "UN HUY BASKET B",
-      "team2": "RBC ALLEUR A",
-      "category": "DD - REGIONALE 1",
-      "location": "UN HUY BASKET B",
-      "other": ""
-    },
-    {
       "code": "AW104039",
       "date": "2026-12-19",
       "time": "18:30",
@@ -446,16 +436,6 @@
       "other": ""
     },
     {
-      "code": "AW106033",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "CANTER SCHAERBEEK",
-      "team2": "RBC ALLEUR B",
-      "category": "DD - REGIONALE 2 B",
-      "location": "CANTER SCHAERBEEK",
-      "other": ""
-    },
-    {
       "code": "AW106039",
       "date": "2026-12-19",
       "time": "20:30",
@@ -573,16 +553,6 @@
       "team2": "RBC ALLEUR B",
       "category": "DD - REGIONALE 2 B",
       "location": "CEP FLEURUS",
-      "other": ""
-    },
-    {
-      "code": "402151",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "team1": "BC BELLEFLAMME C",
-      "team2": "RBC ALLEUR C",
-      "category": "MM - DIVISION 2 A",
-      "location": "BC BELLEFLAMME C",
       "other": ""
     },
     {
@@ -726,16 +696,6 @@
       "other": ""
     },
     {
-      "code": "403154",
-      "date": "2026-12-12",
-      "time": "18:30",
-      "team1": "RBC ALLEUR B",
-      "team2": "RBC HANEFFE A",
-      "category": "MM - DIVISION 2 B",
-      "location": "RBC ALLEUR B",
-      "other": ""
-    },
-    {
       "code": "403167",
       "date": "2026-12-20",
       "time": "12:00",
@@ -876,16 +836,6 @@
       "other": ""
     },
     {
-      "code": "409153",
-      "date": "2026-12-11",
-      "time": "20:30",
-      "team1": "RBC ALLEUR D",
-      "team2": "ABC WAREMME D",
-      "category": "MM - DIVISION 4 C",
-      "location": "RBC ALLEUR D",
-      "other": ""
-    },
-    {
       "code": "409166",
       "date": "2026-12-19",
       "time": "19:00",
@@ -1006,16 +956,6 @@
       "other": ""
     },
     {
-      "code": "410155",
-      "date": "2026-12-13",
-      "time": "11:30",
-      "team1": "BC VERLAINE",
-      "team2": "RBC ALLEUR E",
-      "category": "MM - DIVISION 4 D",
-      "location": "BC VERLAINE",
-      "other": ""
-    },
-    {
       "code": "410191",
       "date": "2027-01-10",
       "time": "11:00",
@@ -1123,16 +1063,6 @@
       "team2": "RBC ALLEUR E",
       "category": "MM - DIVISION 4 D",
       "location": "BCM HERSTAL B",
-      "other": ""
-    },
-    {
-      "code": "AW102080",
-      "date": "2026-12-12",
-      "time": "20:30",
-      "team1": "RBC ALLEUR A",
-      "team2": "CEP FLEURUS",
-      "category": "MM - REGIONALE 2 B",
-      "location": "RBC ALLEUR A",
       "other": ""
     },
     {
@@ -1266,16 +1196,6 @@
       "other": ""
     },
     {
-      "code": "525153",
-      "date": "2026-12-12",
-      "time": "16:30",
-      "team1": "RBC ALLEUR A",
-      "team2": "RBC VISE B",
-      "category": "U 10 - MM F",
-      "location": "RBC ALLEUR A",
-      "other": ""
-    },
-    {
       "code": "525165",
       "date": "2026-12-19",
       "time": "11:45",
@@ -1368,22 +1288,12 @@
     {
       "code": "525335",
       "date": "2027-04-17",
-      "time": "13:30",
+      "time": "16:00",
       "team1": "CRISTAL SGH D",
       "team2": "RBC ALLEUR A",
       "category": "U 10 - MM F",
       "location": "CRISTAL SGH D",
-      "other": ""
-    },
-    {
-      "code": "527153",
-      "date": "2026-12-12",
-      "time": "14:45",
-      "team1": "RBC ALLEUR B",
-      "team2": "RBC HANEFFE A",
-      "category": "U 10 - MM H",
-      "location": "RBC ALLEUR B",
-      "other": ""
+      "other": "(Ho av de la ,centenaire)"
     },
     {
       "code": "527163",
@@ -1482,16 +1392,6 @@
       "team1": "RBC ALLEUR B",
       "team2": "CRISTAL SGH B",
       "category": "U 10 - MM H",
-      "location": "RBC ALLEUR B",
-      "other": ""
-    },
-    {
-      "code": "503153",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "team1": "RBC ALLEUR B",
-      "team2": "RBC HANEFFE",
-      "category": "U 12 - MM D",
       "location": "RBC ALLEUR B",
       "other": ""
     },
@@ -1598,22 +1498,12 @@
     {
       "code": "503335",
       "date": "2027-04-17",
-      "time": "11:30",
+      "time": "11:00",
       "team1": "CRISTAL SGH D",
       "team2": "RBC ALLEUR B",
       "category": "U 12 - MM D",
       "location": "CRISTAL SGH D",
-      "other": ""
-    },
-    {
-      "code": "504152",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "ATLAS A JUPILLE",
-      "team2": "RBC ALLEUR A",
-      "category": "U 12 - MM E",
-      "location": "ATLAS A JUPILLE",
-      "other": ""
+      "other": "(Ho 18 Bonniers GH)"
     },
     {
       "code": "504196",
@@ -1716,16 +1606,6 @@
       "other": ""
     },
     {
-      "code": "507152",
-      "date": "2026-12-13",
-      "time": "9:00",
-      "team1": "HARIMALIA BC B",
-      "team2": "RBC ALLEUR D",
-      "category": "U 12 - MM H",
-      "location": "HARIMALIA BC B",
-      "other": ""
-    },
-    {
       "code": "507202",
       "date": "2027-01-17",
       "time": "9:00",
@@ -1783,16 +1663,6 @@
       "team2": "ROYAL ANS BC C",
       "category": "U 12 - MM H",
       "location": "RBC ALLEUR D",
-      "other": ""
-    },
-    {
-      "code": "480156",
-      "date": "2026-12-13",
-      "time": "9:00",
-      "team1": "RBC ALLEUR A",
-      "team2": "PEPINSTER EAST BELG A",
-      "category": "U 14 - ELITES MM A",
-      "location": "RBC ALLEUR A",
       "other": ""
     },
     {
@@ -1906,16 +1776,6 @@
       "other": ""
     },
     {
-      "code": "492151",
-      "date": "2026-12-12",
-      "time": "15:15",
-      "team1": "RBC SANKT VITH",
-      "team2": "RBC ALLEUR B",
-      "category": "U 14 - PROV MM C",
-      "location": "RBC SANKT VITH",
-      "other": ""
-    },
-    {
       "code": "492166",
       "date": "2026-12-20",
       "time": "9:00",
@@ -2006,26 +1866,6 @@
       "other": ""
     },
     {
-      "code": "AW152017",
-      "date": "2026-12-12",
-      "time": "9:30",
-      "team1": "BBC LIBRAMONT",
-      "team2": "RBC ALLEUR",
-      "category": "U 14 - SILVER REGIONALES A",
-      "location": "BBC LIBRAMONT",
-      "other": ""
-    },
-    {
-      "code": "451151",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "ABC WAREMME A",
-      "team2": "RBC ALLEUR",
-      "category": "U 16 - ELITES MM B",
-      "location": "ABC WAREMME A",
-      "other": ""
-    },
-    {
       "code": "451196",
       "date": "2027-01-10",
       "time": "16:00",
@@ -2103,36 +1943,6 @@
       "team2": "RBC ALLEUR",
       "category": "U 16 - ELITES MM B",
       "location": "RBC AWANS A",
-      "other": ""
-    },
-    {
-      "code": "AW146018",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "team1": "RBC ALLEUR",
-      "team2": "BC BONINNE",
-      "category": "U 16 - SILVER REGIONALES A",
-      "location": "RBC ALLEUR",
-      "other": ""
-    },
-    {
-      "code": "AW126018",
-      "date": "2026-12-12",
-      "time": "10:45",
-      "team1": "RBC ALLEUR",
-      "team2": "BC BELLEFLAMME",
-      "category": "U 16 - SILVER REGIONAUX D",
-      "location": "RBC ALLEUR",
-      "other": ""
-    },
-    {
-      "code": "430156",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "RBC ALLEUR",
-      "team2": "ROYAL BC WANZE",
-      "category": "U 18 - ELITES MM A",
-      "location": "RBC ALLEUR",
       "other": ""
     },
     {
@@ -2243,26 +2053,6 @@
       "team2": "RBC ALLEUR",
       "category": "U 18 - ELITES MM A",
       "location": "VAIL. JUPILLE",
-      "other": ""
-    },
-    {
-      "code": "AW139017",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "NAMUR CAPITALE",
-      "team2": "RBC ALLEUR",
-      "category": "U 19 - GOLD REGIONALES A",
-      "location": "NAMUR CAPITALE",
-      "other": ""
-    },
-    {
-      "code": "420154",
-      "date": "2026-12-12",
-      "time": "15:30",
-      "team1": "ROYAL BC WANZE",
-      "team2": "RBC ALLEUR",
-      "category": "U 21 - MM",
-      "location": "ROYAL BC WANZE",
       "other": ""
     },
     {
@@ -2413,26 +2203,6 @@
       "team2": "RBC ALLEUR",
       "category": "U 21 - MM",
       "location": "ROYAL SPA BC",
-      "other": ""
-    },
-    {
-      "code": "AW111018",
-      "date": "2026-12-12",
-      "time": "12:45",
-      "team1": "RBC ALLEUR",
-      "team2": "ROYAL WATERLOO",
-      "category": "U 21 - SILVER REGIONAUX C",
-      "location": "RBC ALLEUR",
-      "other": ""
-    },
-    {
-      "code": "551153",
-      "date": "2026-12-12",
-      "time": "9:00",
-      "team1": "RBC ALLEUR",
-      "team2": "ROYAL HERVE-BATTICE A",
-      "category": "U 7 - MM B",
-      "location": "RBC ALLEUR",
       "other": ""
     },
     {

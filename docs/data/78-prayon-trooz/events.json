@@ -6,16 +6,6 @@
   },
   "events": [
     {
-      "code": "414154",
-      "date": "2026-12-13",
-      "time": "16:00",
-      "team1": "PRAYON TROOZ B",
-      "team2": "RBC BLEGNY B",
-      "category": "DD - DIVISION 2 A",
-      "location": "PRAYON TROOZ B",
-      "other": ""
-    },
-    {
       "code": "414167",
       "date": "2026-12-19",
       "time": "21:00",
@@ -143,16 +133,6 @@
       "team2": "BC SPRIMONT B",
       "category": "DD - DIVISION 2 A",
       "location": "PRAYON TROOZ B",
-      "other": ""
-    },
-    {
-      "code": "415156",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "PRAYON TROOZ C",
-      "team2": "ALL. FLEMALLE B",
-      "category": "DD - DIVISION 2 B",
-      "location": "PRAYON TROOZ C",
       "other": ""
     },
     {
@@ -406,16 +386,6 @@
       "other": ""
     },
     {
-      "code": "AW104101",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "team1": "PRAYON TROOZ A",
-      "team2": "RCS NATOYE",
-      "category": "DD - REGIONALE 1",
-      "location": "PRAYON TROOZ A",
-      "other": ""
-    },
-    {
       "code": "AW104077",
       "date": "2027-01-09",
       "time": "19:00",
@@ -533,16 +503,6 @@
       "team2": "PRAYON TROOZ A",
       "category": "DD - REGIONALE 1",
       "location": "RBC ALLEUR A",
-      "other": ""
-    },
-    {
-      "code": "402155",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "PRAYON TROOZ A",
-      "team2": "BC VERVIERS B",
-      "category": "MM - DIVISION 2 A",
-      "location": "PRAYON TROOZ A",
       "other": ""
     },
     {
@@ -686,16 +646,6 @@
       "other": ""
     },
     {
-      "code": "407155",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "team1": "PRAYON TROOZ B",
-      "team2": "THEUX BC C",
-      "category": "MM - DIVISION 4 A",
-      "location": "PRAYON TROOZ B",
-      "other": ""
-    },
-    {
       "code": "407161",
       "date": "2026-12-20",
       "time": "11:00",
@@ -816,16 +766,6 @@
       "other": ""
     },
     {
-      "code": "411154",
-      "date": "2026-12-13",
-      "time": "12:00",
-      "team1": "VAIL. JUPILLE C",
-      "team2": "PRAYON TROOZ C",
-      "category": "MM - DIVISION 4 E",
-      "location": "VAIL. JUPILLE C",
-      "other": ""
-    },
-    {
       "code": "411084",
       "date": "2026-12-19",
       "time": "17:00",
@@ -853,6 +793,16 @@
       "team2": "RBC ESNEUX",
       "category": "MM - DIVISION 4 E",
       "location": "PRAYON TROOZ C",
+      "other": ""
+    },
+    {
+      "code": "411063",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "team1": "THEUX BC D",
+      "team2": "PRAYON TROOZ C",
+      "category": "MM - DIVISION 4 E",
+      "location": "THEUX BC D",
       "other": ""
     },
     {
@@ -1156,16 +1106,6 @@
       "other": ""
     },
     {
-      "code": "505154",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "CRISTAL SGH C",
-      "team2": "PRAYON TROOZ B",
-      "category": "U 12 - MM F",
-      "location": "CRISTAL SGH C",
-      "other": ""
-    },
-    {
       "code": "505165",
       "date": "2026-12-19",
       "time": "15:00",
@@ -1273,16 +1213,6 @@
       "team2": "PRAYON TROOZ B",
       "category": "U 12 - MM F",
       "location": "ROYAL ANS BC B",
-      "other": ""
-    },
-    {
-      "code": "601154",
-      "date": "2026-12-12",
-      "time": "17:00",
-      "team1": "RBC BLEGNY",
-      "team2": "PRAYON TROOZ",
-      "category": "U 14 - DD B",
-      "location": "RBC BLEGNY",
       "other": ""
     },
     {
@@ -1476,26 +1406,6 @@
       "other": ""
     },
     {
-      "code": "AW153018",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "team1": "LA VILLERSOISE",
-      "team2": "PRAYON TROOZ",
-      "category": "U 14 - SILVER REGIONALES B",
-      "location": "LA VILLERSOISE",
-      "other": ""
-    },
-    {
-      "code": "590154",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "ABC WAREMME",
-      "team2": "PRAYON TROOZ",
-      "category": "U 16 - DD A",
-      "location": "ABC WAREMME",
-      "other": ""
-    },
-    {
       "code": "590195",
       "date": "2027-01-09",
       "time": "9:00",
@@ -1508,12 +1418,12 @@
     {
       "code": "590205",
       "date": "2027-01-16",
-      "time": "15:30",
+      "time": "16:30",
       "team1": "CRISTAL SGH",
       "team2": "PRAYON TROOZ",
       "category": "U 16 - DD A",
       "location": "CRISTAL SGH",
-      "other": ""
+      "other": "(Ho Tilf)"
     },
     {
       "code": "590215",
@@ -1583,16 +1493,6 @@
       "team2": "PRAYON TROOZ",
       "category": "U 16 - DD A",
       "location": "ROYAL HERVE-BATTICE",
-      "other": ""
-    },
-    {
-      "code": "470155",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "team1": "PRAYON TROOZ",
-      "team2": "ETOILE JUPILLE",
-      "category": "U 16 - PROV MM A",
-      "location": "PRAYON TROOZ",
       "other": ""
     },
     {
@@ -1693,16 +1593,6 @@
       "team2": "RBC WELKENRAEDT",
       "category": "U 16 - PROV MM A",
       "location": "PRAYON TROOZ",
-      "other": ""
-    },
-    {
-      "code": "431156",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "RBC AWANS",
-      "team2": "PRAYON TROOZ",
-      "category": "U 18 - ELITES MM B",
-      "location": "RBC AWANS",
       "other": ""
     },
     {
@@ -1822,16 +1712,6 @@
       "team1": "PRAYON TROOZ",
       "team2": "BC BELLEFLAMME A",
       "category": "U 18 - ELITES MM B",
-      "location": "PRAYON TROOZ",
-      "other": ""
-    },
-    {
-      "code": "580156",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "team1": "PRAYON TROOZ",
-      "team2": "RBC AWANS B",
-      "category": "U 19 - DD",
       "location": "PRAYON TROOZ",
       "other": ""
     },
@@ -1992,16 +1872,6 @@
       "team1": "PRAYON TROOZ",
       "team2": "ROYAL BC WANZE",
       "category": "U 19 - DD",
-      "location": "PRAYON TROOZ",
-      "other": ""
-    },
-    {
-      "code": "AW142024",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "PRAYON TROOZ",
-      "team2": "TOURNAI WAPITI",
-      "category": "U 19 - SILVER REGIONALES B",
       "location": "PRAYON TROOZ",
       "other": ""
     }

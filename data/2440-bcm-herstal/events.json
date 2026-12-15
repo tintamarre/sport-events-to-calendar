@@ -8,9 +8,19 @@
     {
       "code": "417165",
       "date": "2026-12-19",
-      "time": "17:30",
+      "time": "17:00",
       "team1": "BCM HERSTAL",
       "team2": "RBC AWANS B",
+      "category": "DD - DIVISION 3 B",
+      "location": "BCM HERSTAL",
+      "other": ""
+    },
+    {
+      "code": "417055",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "team1": "BCM HERSTAL",
+      "team2": "HENRI-CHAPELLE C",
       "category": "DD - DIVISION 3 B",
       "location": "BCM HERSTAL",
       "other": ""
@@ -136,19 +146,9 @@
       "other": ""
     },
     {
-      "code": "404153",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "team1": "RABC ENSIVAL B",
-      "team2": "BCM HERSTAL A",
-      "category": "MM - DIVISION 3 A",
-      "location": "RABC ENSIVAL B",
-      "other": ""
-    },
-    {
       "code": "404165",
       "date": "2026-12-19",
-      "time": "20:30",
+      "time": "21:00",
       "team1": "BCM HERSTAL A",
       "team2": "ATLAS A JUPILLE C",
       "category": "MM - DIVISION 3 A",
@@ -426,19 +426,9 @@
       "other": ""
     },
     {
-      "code": "412153",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "team1": "LA VILLERSOISE D",
-      "team2": "BCM HERSTAL C",
-      "category": "MM - DIVISION 4 F",
-      "location": "LA VILLERSOISE D",
-      "other": ""
-    },
-    {
       "code": "412165",
       "date": "2026-12-19",
-      "time": "19:30",
+      "time": "19:00",
       "team1": "BCM HERSTAL C",
       "team2": "ROYAL SPA BC E",
       "category": "MM - DIVISION 4 F",
@@ -543,16 +533,6 @@
       "team2": "ROYAL ANS BC B",
       "category": "MM - DIVISION 4 F",
       "location": "BCM HERSTAL C",
-      "other": ""
-    },
-    {
-      "code": "501153",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "UN HUY BASKET A",
-      "team2": "BCM HERSTAL",
-      "category": "U 12 - MM B",
-      "location": "UN HUY BASKET A",
       "other": ""
     },
     {
@@ -776,16 +756,6 @@
       "other": ""
     },
     {
-      "code": "590155",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "team1": "CRISTAL SGH",
-      "team2": "BCM HERSTAL",
-      "category": "U 16 - DD A",
-      "location": "CRISTAL SGH",
-      "other": "(Ho tilf)"
-    },
-    {
       "code": "590164",
       "date": "2026-12-19",
       "time": "13:30",
@@ -876,16 +846,6 @@
       "other": ""
     },
     {
-      "code": "441155",
-      "date": "2026-12-12",
-      "time": "16:30",
-      "team1": "BCM HERSTAL",
-      "team2": "CRISTAL SGH",
-      "category": "U 18 - PROV MM B",
-      "location": "BCM HERSTAL",
-      "other": ""
-    },
-    {
       "code": "441163",
       "date": "2026-12-19",
       "time": "11:00",
@@ -948,7 +908,7 @@
     {
       "code": "441285",
       "date": "2027-03-13",
-      "time": "16:30",
+      "time": "10:30",
       "team1": "BCM HERSTAL",
       "team2": "RABC ENSIVAL",
       "category": "U 18 - PROV MM B",
